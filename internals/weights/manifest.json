@@ -1,0 +1,202 @@
+{
+  "rank16_fact_encoder": {
+    "source": "rank16_fact_encoder.pt",
+    "source_sha256": "5faeef143a4a446b7f5c4cb25ce3343d01c6d29b3d9b4adda768c972142b0560",
+    "sha256": "425543bf1809290df603eeb1f57f1c69e7ecda27aaca1b9237ed85c78a5d67fe",
+    "parameters": 69664,
+    "tensors": {
+      "attn_score.weight": [
+        1,
+        16
+      ],
+      "down.bias": [
+        16
+      ],
+      "down.weight": [
+        16,
+        2048
+      ],
+      "in_norm.bias": [
+        2048
+      ],
+      "in_norm.weight": [
+        2048
+      ],
+      "up.weight": [
+        2048,
+        16
+      ]
+    }
+  },
+  "e3r_writer": {
+    "source": "e3r_best.pt",
+    "source_sha256": "e61172faccd0c3e828120c5f91603cf7fdb1fe4885fa7faf877bb7e62320655f",
+    "sha256": "a7695882f8fcf323d7c46b0333ea7eca6b4a8061b2ad194847dd3105f2f7e830",
+    "parameters": 4138630,
+    "tensors": {
+      "gru.bias_hh_l0": [
+        384
+      ],
+      "gru.bias_ih_l0": [
+        384
+      ],
+      "gru.weight_hh_l0": [
+        384,
+        128
+      ],
+      "gru.weight_ih_l0": [
+        384,
+        2048
+      ],
+      "heads.0.bias": [
+        4096
+      ],
+      "heads.0.weight": [
+        4096,
+        128
+      ],
+      "heads.1.bias": [
+        4096
+      ],
+      "heads.1.weight": [
+        4096,
+        128
+      ],
+      "heads.2.bias": [
+        4096
+      ],
+      "heads.2.weight": [
+        4096,
+        128
+      ],
+      "heads.3.bias": [
+        4096
+      ],
+      "heads.3.weight": [
+        4096,
+        128
+      ],
+      "heads.4.bias": [
+        4096
+      ],
+      "heads.4.weight": [
+        4096,
+        128
+      ],
+      "heads.5.bias": [
+        4096
+      ],
+      "heads.5.weight": [
+        4096,
+        128
+      ],
+      "raw_gain": [
+        6
+      ],
+      "trunk.0.bias": [
+        512
+      ],
+      "trunk.0.weight": [
+        512,
+        128
+      ],
+      "trunk.2.bias": [
+        128
+      ],
+      "trunk.2.weight": [
+        128,
+        512
+      ],
+      "trunk.3.bias": [
+        128
+      ],
+      "trunk.3.weight": [
+        128
+      ]
+    }
+  },
+  "r1_reader": {
+    "source": "r1_best_reader.pt",
+    "source_sha256": "a314fd68abd1831465e546d34064bdfcb38783a090f986fd4bd04a8f1cdd0b23",
+    "sha256": "8ad7017f0242720834e8729c4e1090db7679fb79f600094f8eb1a7679422fc38",
+    "parameters": 567556,
+    "tensors": {
+      "arg1_q.bias": [
+        128
+      ],
+      "arg1_q.weight": [
+        128,
+        128
+      ],
+      "arg2_q.bias": [
+        128
+      ],
+      "arg2_q.weight": [
+        128,
+        128
+      ],
+      "c_mean": [
+        1,
+        1,
+        2048
+      ],
+      "c_proj.0.bias": [
+        2048
+      ],
+      "c_proj.0.weight": [
+        2048
+      ],
+      "c_proj.1.bias": [
+        128
+      ],
+      "c_proj.1.weight": [
+        128,
+        2048
+      ],
+      "c_proj.3.bias": [
+        128
+      ],
+      "c_proj.3.weight": [
+        128
+      ],
+      "no_arg1": [
+        1,
+        128
+      ],
+      "no_arg2": [
+        1,
+        128
+      ],
+      "op_head.bias": [
+        4
+      ],
+      "op_head.weight": [
+        4,
+        256
+      ],
+      "q_mean": [
+        1,
+        2048
+      ],
+      "q_proj.0.bias": [
+        2048
+      ],
+      "q_proj.0.weight": [
+        2048
+      ],
+      "q_proj.1.bias": [
+        128
+      ],
+      "q_proj.1.weight": [
+        128,
+        2048
+      ],
+      "q_proj.3.bias": [
+        128
+      ],
+      "q_proj.3.weight": [
+        128
+      ]
+    }
+  }
+}

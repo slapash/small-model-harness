@@ -9,3 +9,6 @@ __pycache__/
 *.pt
 *.gguf
 *.safetensors
+!/internals/weights/rank16_fact_encoder.safetensors
+!/internals/weights/e3r_writer.safetensors
+!/internals/weights/r1_reader.safetensors

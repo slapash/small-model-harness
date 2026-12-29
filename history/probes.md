@@ -1,5 +1,7 @@
 # Can we read a better answer from a frozen model?
 
+[Read a prefix and fit the E1 probes](../internals/README.md#read-a-prefix) · [Probe implementation](../internals/probe.py)
+
 A probe can rank answers by risk, select a different option, or recover an intermediate fact. Those are three different outcomes. Only the second one changes the answer here. None of these probes writes into the model.
 
 [Aggregate measurements](probes.json) · [Earlier reader and writer experiments](README.md) · [Agent results](../harness/README.md)
@@ -51,4 +53,4 @@ The underlying model got 64/64 training and 40/42 development tasks right. Both 
 
 No. [The follow-up experiment](receipts.md) withholds a stock update and compares supplying it as text with encoding it as a single change to a hidden state. This separates recovering information the model already had from supplying a fact it never saw.
 
-**Evidence boundary.** These are summaries from the AGY experiments, not a training reproduction. The repository includes per-fit metrics and controls, not the benchmark text, model weights or private generation traces.
+**Evidence boundary.** These are summaries from the AGY experiments, not a training reproduction. The repository includes per-fit metrics and controls, not the benchmark text, backbone weights, fitted E1 probes or private generation traces.

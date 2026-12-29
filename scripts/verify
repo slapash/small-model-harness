@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Replay saved predictions only; no model, network, or external services."""
+"""Check evidence and tensor files without running a model or using a network."""
 
 import argparse
 import csv
 import hashlib
 import json
+import math
 import subprocess
 import sys
 from pathlib import Path
@@ -19,6 +20,35 @@ def run(folder, *args):
         raise SystemExit(f'{folder} {args} failed: {result.stdout} {result.stderr}')
     print('PASS', folder, *args)
     return result.stdout
+
+
+def check_weights(seen):
+    """Validate the three tensor-only artifacts without importing Torch."""
+    root = 'internals/weights'
+    index = f'{root}/manifest.json'
+    assert index in seen, 'Missing weight manifest digest'
+    weights = json.loads((ROOT / index).read_text(encoding='utf-8'))
+    assert set(weights) == {'rank16_fact_encoder', 'e3r_writer', 'r1_reader'}
+    for name, entry in weights.items():
+        path = f'{root}/{name}.safetensors'
+        assert path in seen, f'Missing digest: {path}'
+        data = (ROOT / path).read_bytes()
+        assert hashlib.sha256(data).hexdigest() == entry['sha256'], path
+        length = int.from_bytes(data[:8], 'little')
+        assert 0 < length <= len(data) - 8, path
+        header = json.loads(data[8:8 + length])
+        header.pop('__metadata__', None)
+        assert {k: v['shape'] for k, v in header.items()} == entry['tensors'], path
+        cursor = params = 0
+        for key, tensor in sorted(header.items(), key=lambda item: item[1]['data_offsets']):
+            count = math.prod(tensor['shape'])
+            assert tensor['dtype'] == 'F32' and count > 0, path
+            assert tensor['data_offsets'] == [cursor, cursor + 4 * count], path
+            cursor += 4 * count
+            if key not in {'q_mean', 'c_mean'}:
+                params += count
+        assert params == entry['parameters'] and cursor + 8 + length == len(data), path
+    print('PASS reader, KV writer and rank-16 encoder: shapes, dtypes and byte ranges')
 
 
 def check_arithmetic_followups():
@@ -96,6 +126,7 @@ def main():
             raise SystemExit(f'Checksum mismatch: {name}')
         seen.add(name)
     assert seen, 'Empty digest list'
+    check_weights(seen)
     print(f'PASS {len(seen)} file digests')
     run('dispatch', '-m', 'unittest', '-q')
     decisions = json.loads(run('dispatch', 'recheck.py'))['dispatch']

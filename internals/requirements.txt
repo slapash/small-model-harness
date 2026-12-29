@@ -1,0 +1,5 @@
+# Optional CPU integration checks (Python 3.14); no base checkpoint required.
+torch==2.15.0
+transformers==5.24.1
+numpy==2.5.4
+safetensors==0.8.0

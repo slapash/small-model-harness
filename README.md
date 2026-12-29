@@ -4,6 +4,8 @@ Can a small, frozen language model use tools more reliably if a harness helps it
 
 The clearest gains came from giving the harness a narrow job it could check. In an inventory task, grammar alone solved 0/6 paired orders; grammar plus a stock rule solved 5/6. By contrast, adding a reviewer to a client that could already finish its answers fixed none of its errors. These are small, separate experiments, not a pooled benchmark.
 
+**[Run the internal read/write code](internals/README.md)** · [Trained weights](internals/weights/manifest.json). The optional Python package includes hidden-state probes, a reader, native KV injection, a gated KV writer and a rank-16 residual encoder. It is separate from the text harness and offline scoring scripts.
+
 ## Research guide
 
 | Question | Finding | Evidence |
@@ -56,6 +58,6 @@ The study pages explain the controls and what would change the conclusion. Evide
 - **Parsed answers, grades or votes:** the verifier can recount comparisons but cannot reconstruct the missing generations or private tests. See [client outcomes](harness/clients.json) and [receipt pairs](history/receipts.csv).
 - **Historical reports:** the [research history](history/README.md) preserves aggregate results, failed controls and limits on interpretation. Checking a file’s digest is not independent confirmation of a result.
 
-The repository contains selected code, synthetic examples and compact evidence, not conversation logs, model weights or third-party benchmark corpora.
+The repository contains selected code, synthetic examples, compact evidence and three trained auxiliary checkpoints. No conversation logs, base-model weights or third-party benchmark corpora are included.
 
 [MIT](LICENSE) covers the original code and documentation. References to other projects, datasets and model outputs do not relicense their source materials.

@@ -1,5 +1,7 @@
 # Can a model use a fact supplied during generation?
 
+[Run the residual write](../internals/README.md#write-a-receipt-once) · [Trained encoder](../internals/weights/rank16_fact_encoder.safetensors)
+
 **Text helped. The learned internal update did not beat the controls.** With a short stock revision in text, the model got both answers right on 6 of 8 development pairs. The learned update, a zero update and random noise each scored 2 of 8. The strongest evidence for using the text is the 5 of 6 pairs the model solved when the revision *required* a different answer.
 
 ## What changed between the two versions?
