@@ -1,22 +1,83 @@
 #!/usr/bin/env python3
 """Replay saved predictions only; no model, network, or external services."""
+
 import argparse
+import csv
 import hashlib
 import json
-from pathlib import Path
 import subprocess
 import sys
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(folder, *args):
     result = subprocess.run([sys.executable, '-B', *args], cwd=ROOT / folder,
-                            capture_output=True, text=True)
+                            capture_output=True, text=True, check=False)
     if result.returncode:
         raise SystemExit(f'{folder} {args} failed: {result.stdout} {result.stderr}')
     print('PASS', folder, *args)
     return result.stdout
+
+
+def check_arithmetic_followups():
+    folder = ROOT / 'arithmetic'
+    keys = json.loads((folder / 'keys.json').read_text())
+    with (folder / 'followups.csv').open(encoding='utf-8', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == 24 and {r['case_id'] for r in rows} == set(keys)
+    for variant, counts, pairs in [('multi', [13, 0, 0, 0, 13], [4, 0, 0, 0, 5]),
+                                   ('bias', [14, 6, 9, 6, 13], [5, 0, 1, 1, 5])]:
+        solved = {}
+        limits = valid_examples = 0
+        for arm in 'ABCDE':
+            solved[arm] = set()
+            for row in rows:
+                cid = row['case_id']
+                value = row[f'{variant}_{arm}']
+                limits += value == 'limit'
+                if value in ('limit', 'invalid'):
+                    continue
+                valid_examples += arm in 'BCD'
+                if int(value) == keys[cid]['answer']:
+                    solved[arm].add(cid)
+        assert limits == 44 and valid_examples == (0 if variant == 'multi' else 21)
+        assert [len(s) for s in solved.values()] == counts
+        assert [sum(c.endswith('_w0') and c[:-1] + '1' in s for c in s) for s in solved.values()] == pairs
+        if variant == 'bias':
+            rescued = solved['E'] - solved['A']
+            assert len(rescued) == 3 and len(rescued & solved['C']) == 2
+            assert len(solved['A'] - solved['C']) == 8
+    print('PASS arithmetic follow-ups: 44 cutoffs each; tag-biased repairs lost 8 correct drafts')
+
+
+def check_receipts():
+    with (ROOT / 'history/receipts.csv').open(encoding='utf-8', newline='') as stream:
+        pairs = list(csv.DictReader(stream))
+    expected = {(str(w), str(g)) for w in range(10000, 10004) for g in (0, 1)}
+    assert len(pairs) == 8 and {(r['world'], r['goal']) for r in pairs} == expected
+    changed = [r for r in pairs if r['target_0'] != r['target_1']]
+
+    def correct(row, side):
+        return row[f'answer_{side}'] == row[f'target_{side}']
+
+    def both(row):
+        return correct(row, 0) and correct(row, 1)
+
+    assert sum(correct(r, side) for r in pairs for side in (0, 1)) == 14
+    summary = json.loads((ROOT / 'history/receipt-summary.json').read_text())
+    assert summary['n_dev_pairs'] == len(pairs) and summary['seed'] == 17
+    totals = summary['both_world_pairs']
+    assert sum(map(both, pairs)) == totals['compact_text'] == 6
+    # Only text has paired predictions. The other numbers are archived totals.
+    other_arms = {'uninterrupted', 'carrier_only', 'internal_correct',
+                  'internal_alt_matches_alt', 'internal_zero', 'internal_noise'}
+    assert set(totals) == other_arms | {'compact_text'}
+    assert all(totals[arm] == 2 for arm in other_arms)
+    assert len(changed) == 6 and sum(map(both, changed)) == 5
+    assert all(max(int(r['tokens_0']), int(r['tokens_1'])) > 1024 for r in pairs if both(r))
+    print('PASS text: 6/8 pairs (5/6 changed targets); archived learned/zero/noise totals: 2/8 each')
 
 
 def main():
@@ -51,12 +112,31 @@ def main():
     assert [a['both'] for a in arms] == [4, 2, 1, 0, 5]
     assert sum(a['stops']['length'] for a in arms) == 66
     print('  arithmetic correct (out of 24):', *(a['correct'] for a in arms))
+    check_arithmetic_followups()
     tools = json.loads(run('tools', 'verify.py'))
     assert (tools['rows'], tools['unique_states'], tools['disjoint_state_components']) == (336, 42, 18)
     assert tools['arms']['rule']['first_pairs'] == 24
     assert [tools['arms'][a]['bad_bindings'] for a in 'BCD'] == [7, 44, 44]
     assert all(a['final_rows'] == 48 for a in tools['arms'].values())
     print('  tool decisions: rule 24/24 pairs; retrieval comparison invalid')
+    lab = json.loads(run('harness', 'replay.py'))
+    assert lab['d1']['caught'] == 16 and lab['d1']['false_alarms'] == 2
+    assert lab['d1']['complete'] == 4 and lab['d1']['screen'] == 'FAIL'
+    assert lab['d1']['abstained'] == 1
+    assert lab['d1']['fully_correct'] == ['case', 'extreme', 'join', 'mean']
+    for policy, n in [('rule', 8), ('hybrid', 16)]:
+        routes = lab['routes'][policy]
+        assert routes['swap'] == routes['support'] == routes['invented'] == n
+        assert routes['false_support'] == 0
+        assert routes['missing_abstained'] == routes['inactive_supported'] == 2
+    print('  SQL review: 16/24 caught, 2/24 false alarms; swaps caught: 8 -> 16 of 20')
+    clients = lab['clients']
+    assert clients['common_misses'] == ['streaks'] and clients['assistance'] == 'FAIL'
+    assert set(clients['solved'].values()) == {5}
+    assert clients['public_passed_all'] and not clients['any_cutoff']
+    assert clients['solver_passes'] == 3 and clients['solver_calls'] == 0
+    print('  clients: all policies 5/6; solver-first: 3/3 schedules, no model calls')
+    check_receipts()
     if args.full:
         run('tools_dev', 'check.py')
     print('Saved-row checks passed. Historical summaries are not inference reproductions.')

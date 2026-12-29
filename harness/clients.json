@@ -1,0 +1,345 @@
+{
+  "cases": [
+    {
+      "id": "invoices",
+      "results": {
+        "plain": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2473,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "check": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2473,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "retry": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2473,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "assisted": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2475,
+          "main": 1,
+          "reviewer": 1,
+          "cutoffs": 0
+        },
+        "routed": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2475,
+          "main": 1,
+          "reviewer": 1,
+          "cutoffs": 0
+        },
+        "hermes": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2434,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "id": "schedule-1",
+      "results": {
+        "plain": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 5262,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "check": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 5262,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "retry": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 5262,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "assisted": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 5262,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "routed": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 5262,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "hermes": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 8352,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "id": "revisions",
+      "results": {
+        "plain": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2323,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "check": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2323,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "retry": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2323,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "assisted": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2325,
+          "main": 1,
+          "reviewer": 1,
+          "cutoffs": 0
+        },
+        "routed": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 2325,
+          "main": 1,
+          "reviewer": 1,
+          "cutoffs": 0
+        },
+        "hermes": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 8169,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "id": "schedule-2",
+      "results": {
+        "plain": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 10463,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "check": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 10463,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "retry": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 10463,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "assisted": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 10463,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "routed": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 10463,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "hermes": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 5110,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "id": "streaks",
+      "results": {
+        "plain": {
+          "ok": false,
+          "public_pass": true,
+          "generated": 29973,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "check": {
+          "ok": false,
+          "public_pass": true,
+          "generated": 29973,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "retry": {
+          "ok": false,
+          "public_pass": true,
+          "generated": 29973,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "assisted": {
+          "ok": false,
+          "public_pass": true,
+          "generated": 29975,
+          "main": 1,
+          "reviewer": 1,
+          "cutoffs": 0
+        },
+        "routed": {
+          "ok": false,
+          "public_pass": true,
+          "generated": 29975,
+          "main": 1,
+          "reviewer": 1,
+          "cutoffs": 0
+        },
+        "hermes": {
+          "ok": false,
+          "public_pass": true,
+          "generated": 21034,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "id": "schedule-3",
+      "results": {
+        "plain": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 14921,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "check": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 14921,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "retry": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 14921,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "assisted": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 14921,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "routed": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 14921,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        },
+        "hermes": {
+          "ok": true,
+          "public_pass": true,
+          "generated": 9191,
+          "main": 1,
+          "reviewer": 0,
+          "cutoffs": 0
+        }
+      }
+    }
+  ],
+  "solver": [
+    {
+      "id": "schedule-1",
+      "seconds": 0.0973,
+      "expanded": 11,
+      "independent_pass": true,
+      "calls": []
+    },
+    {
+      "id": "schedule-2",
+      "seconds": 0.1277,
+      "expanded": 12,
+      "independent_pass": true,
+      "calls": []
+    },
+    {
+      "id": "schedule-3",
+      "seconds": 0.1115,
+      "expanded": 18,
+      "independent_pass": true,
+      "calls": []
+    }
+  ]
+}

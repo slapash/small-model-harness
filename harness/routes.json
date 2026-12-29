@@ -1,0 +1,450 @@
+[
+  {
+    "key": "en-direct",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "en-direct",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-direct",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-first",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "en-first",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-first",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-stop",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "en-stop",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-stop",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-multi",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "en-multi",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-multi",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "en-arrow",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "en-arrow",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-arrow",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-end",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "en-end",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-end",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-direction",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "en-direction",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-direction",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-label",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "en-label",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-label",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-one",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "en-one",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-one",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "en-change",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "rule"
+  },
+  {
+    "key": "en-change",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "rule"
+  },
+  {
+    "key": "en-change",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "rule"
+  },
+  {
+    "key": "en-incomplete",
+    "plan": "missing",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "en-quote",
+    "plan": "inactive",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "fr-direct",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "fr-direct",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-direct",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-first",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "fr-first",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-first",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-stop",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "fr-stop",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-stop",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-multi",
+    "plan": "route",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  },
+  {
+    "key": "fr-multi",
+    "plan": "swap",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-multi",
+    "plan": "invented",
+    "rule": "conflict",
+    "hybrid": "conflict",
+    "source": "rule"
+  },
+  {
+    "key": "fr-arrow",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-arrow",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-arrow",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-end",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-end",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-end",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-direction",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-direction",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-direction",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-label",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-label",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-label",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-one",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "support",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-one",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-one",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "conflict",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-change",
+    "plan": "route",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "rule"
+  },
+  {
+    "key": "fr-change",
+    "plan": "swap",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "rule"
+  },
+  {
+    "key": "fr-change",
+    "plan": "invented",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "rule"
+  },
+  {
+    "key": "fr-incomplete",
+    "plan": "missing",
+    "rule": "abstain",
+    "hybrid": "abstain",
+    "source": "extractor"
+  },
+  {
+    "key": "fr-cancel",
+    "plan": "inactive",
+    "rule": "support",
+    "hybrid": "support",
+    "source": "rule"
+  }
+]

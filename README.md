@@ -1,8 +1,22 @@
 # Small Model Harness
 
-A read-only Python harness for small local language models. The model picks **what to look up**. Code checks that the request is allowed, reads the selected record and applies a rule. An invalid proposal or missing record produces an abstention, not a guess.
+Can a small, frozen language model use tools more reliably if a harness helps it read, decide or check its work? We study that question with LFM3-1.7B and smaller or specialized assistants. The unit of success is **a correct task outcome**, not a legal tool call or a convincing critique.
 
-We built this to find out which parts of an agent loop a small model can handle. On six paired inventory orders, LFM3-1.7B solved **0/6** with ordinary decoding, **0/6** with a grammar alone and **5/6** with the grammar plus a deterministic stock check. We did not train the model. We moved the arithmetic into code. It could still pick the wrong item.
+The clearest gains came from giving the harness a narrow job it could check. In an inventory task, grammar alone solved 0/6 paired orders; grammar plus a stock rule solved 5/6. By contrast, adding a reviewer to a client that could already finish its answers fixed none of its errors. These are small, separate experiments, not a pooled benchmark.
+
+## Research guide
+
+| Question | Finding | Evidence |
+|---|---|---|
+| Does a valid tool call do the right thing? | All 16 calls in one probe were legal; only two were right. | [Dispatch and routing](dispatch/README.md) |
+| Does the model need to decide at all? | A rule solved all 24 tool pairs. They contain only 42 distinct states. | [Tool selection](tools/README.md) |
+| Can a second pass repair an answer? | Blind arithmetic review fixed four answers and broke four. | [Arithmetic](arithmetic/README.md) |
+| Does a different client or reviewer help? | Pi, assisted Pi and Hermes missed the same task after the output cap was corrected. | [Client comparison](harness/README.md) |
+| Can specialists catch mistakes? | d1 flagged two correct queries. Role extraction helped detect swapped arguments, but could not establish intent. | [SQL review and GLiNER](harness/review.md) |
+| Can a reader use internal state better than text? | A graph reader solved 512/512 cases against 505/512 for a strong text baseline. Other controls closed much of the gap. | [Graph study](history/graph.md) · [ARC and early reading](history/probes.md) |
+| Can the model use a fact supplied mid-answer? | Text solved 6/8 development pairs. A learned internal update solved 2/8, tied with zero and random updates. | [Text vs internal updates](history/receipts.md) · [Earlier writer studies](history/README.md) |
+
+**Open question:** [Can the harness learn when to intervene?](harness/calibration.md) This is a proposed experiment with independent feedback and a held-out evaluation, not a deployed learning loop. [Related work](history/related.md) distinguishes outside mechanisms from findings here.
 
 ## Try it offline
 
@@ -34,17 +48,14 @@ An order counts only if the route is right **and** both inventory versions get t
 
 This is a development pilot, not a model ranking. These orders are now public. Use fresh, independently constructed cases to test generalization.
 
-## Findings and evidence
+## How to read the evidence
 
-| Question | Finding | What you can inspect |
-|---|---|---|
-| Can constrained generation select the right action? | In a separate test, all 16 outputs were legal but only 2 were correct. | [Dispatch, controls and reader transfer](dispatch/README.md) · [scores](dispatch/metrics.json) |
-| Can a trained reader identify when to look something up? | It replayed 20/20 old rows but solved only 1/16 new three-case groups. A simple text rule solved all 16. | [Saved predictions](dispatch/reader/out/predictions.jsonl) · [controls](dispatch/integration.json) |
-| Can worked corrections replace a review turn? | Neither beat the first answer on individual accuracy. The output limit cut off 66 of 120 generations. | [Arithmetic recount](arithmetic/README.md) · [raw outputs](arithmetic/raw.jsonl) |
-| Did retrieved examples help tool selection? | The rule already solved every pair. A serialization bug invalidated the retrieval comparison. No LLM ran in this study. | [Tool policy audit](tools/README.md) · [development fix](tools_dev/README.md) |
-| Did learned internal messages help? | A graph specialist worked; a strong text control nearly matched it. Reliable delivery of a known answer did not establish understanding. | [Eight graph and cache studies](history/graph.md) · [reader, writer, routing and table audits](history/README.md) |
-| What motivated the follow-ups? | We separated supervised training results from inference claims and audited prompt overlap. | [HydraStream and Riemann-8K source review](history/related.md) |
+The study pages explain the controls and what would change the conclusion. Evidence comes in three forms:
 
-The historical studies are summaries and aggregate audits. For the later studies we include portable code, synthetic inputs, predictions and offline checks, not the original inference environments. We retain software versions and the hardware backend for context. Machine paths, server addresses, private sessions, third-party corpora, model weights and training checkpoints are not distributed. This is not a production agent or a plug-in that grants tool permissions.
+- **Saved predictions:** the verifier can score them again, as in [dispatch](dispatch/README.md) and the [arithmetic pilot](arithmetic/README.md).
+- **Parsed answers, grades or votes:** the verifier can recount comparisons but cannot reconstruct the missing generations or private tests. See [client outcomes](harness/clients.json) and [receipt pairs](history/receipts.csv).
+- **Historical reports:** the [research history](history/README.md) preserves aggregate results, failed controls and limits on interpretation. Checking a file’s digest is not independent confirmation of a result.
+
+The repository contains selected code, synthetic examples and compact evidence, not conversation logs, model weights or third-party benchmark corpora.
 
 [MIT](LICENSE) covers the original code and documentation. References to other projects, datasets and model outputs do not relicense their source materials.

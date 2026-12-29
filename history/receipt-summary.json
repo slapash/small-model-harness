@@ -1,0 +1,27 @@
+{
+  "seed": 17,
+  "n_dev_pairs": 8,
+  "both_world_pairs": {
+    "uninterrupted": 2,
+    "carrier_only": 2,
+    "compact_text": 6,
+    "internal_correct": 2,
+    "internal_alt_matches_alt": 2,
+    "internal_zero": 2,
+    "internal_noise": 2
+  },
+  "distill_kl_history": [
+    0.5104,
+    0.1548,
+    0.1123,
+    0.097,
+    0.0859,
+    0.0754,
+    0.0972,
+    0.0713,
+    0.0661,
+    0.0632,
+    0.0608,
+    0.0583
+  ]
+}

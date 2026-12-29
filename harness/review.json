@@ -1,0 +1,617 @@
+{
+  "pilot": {
+    "public_only": {
+      "caught": 0,
+      "false_alarms": 0,
+      "abstained": 0,
+      "correct_pairs": 0,
+      "seconds": 0
+    },
+    "always_flag": {
+      "caught": 3,
+      "false_alarms": 3,
+      "abstained": 0,
+      "correct_pairs": 0,
+      "seconds": 0
+    },
+    "free_text": {
+      "caught": 3,
+      "false_alarms": 3,
+      "abstained": 0,
+      "correct_pairs": 0,
+      "seconds": 31.152
+    },
+    "d1": {
+      "original": {
+        "caught": 2,
+        "false_alarms": 0,
+        "abstained": 0,
+        "correct_pairs": 2,
+        "seconds": 18.109
+      },
+      "reversed": {
+        "caught": 2,
+        "false_alarms": 0,
+        "abstained": 1,
+        "correct_pairs": 2,
+        "seconds": 19.807
+      },
+      "query_only": {
+        "caught": 0,
+        "false_alarms": 0,
+        "abstained": 2,
+        "correct_pairs": 0,
+        "seconds": 15.42
+      },
+      "task_only": {
+        "caught": 0,
+        "false_alarms": 0,
+        "abstained": 0,
+        "correct_pairs": 0,
+        "seconds": 17.031
+      },
+      "correct_both_requirements": 4
+    },
+    "lfm": {
+      "original": {
+        "caught": 0,
+        "false_alarms": 0,
+        "abstained": 0,
+        "correct_pairs": 0,
+        "seconds": 8.87
+      },
+      "reversed": {
+        "caught": 0,
+        "false_alarms": 0,
+        "abstained": 0,
+        "correct_pairs": 0,
+        "seconds": 8.175
+      },
+      "query_only": {
+        "caught": 0,
+        "false_alarms": 0,
+        "abstained": 0,
+        "correct_pairs": 0,
+        "seconds": 7.925
+      },
+      "task_only": {
+        "caught": 0,
+        "false_alarms": 0,
+        "abstained": 0,
+        "correct_pairs": 0,
+        "seconds": 8.027
+      },
+      "correct_both_requirements": 0
+    }
+  },
+  "transfer": [
+    {
+      "key": "threshold",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return n above 5 in ascending order.",
+      "query": "SELECT n FROM t WHERE n > 5 ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.2710635370458476
+    },
+    {
+      "key": "threshold",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return n above 5 in ascending order.",
+      "query": "SELECT n FROM t WHERE n >= 5 ORDER BY n",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.033993359073065
+    },
+    {
+      "key": "threshold",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return n at least 5 in ascending order.",
+      "query": "SELECT n FROM t WHERE n > 5 ORDER BY n",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.0552401839522645
+    },
+    {
+      "key": "threshold",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return n at least 5 in ascending order.",
+      "query": "SELECT n FROM t WHERE n >= 5 ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.1325083930278197
+    },
+    {
+      "key": "logic",
+      "task": "SQLite: t(a INTEGER NOT NULL, b INTEGER NOT NULL). Return a,b ordered by a,b when both values are 1.",
+      "query": "SELECT a,b FROM t WHERE a=1 AND b=1 ORDER BY a,b",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.431988646974787
+    },
+    {
+      "key": "logic",
+      "task": "SQLite: t(a INTEGER NOT NULL, b INTEGER NOT NULL). Return a,b ordered by a,b when both values are 1.",
+      "query": "SELECT a,b FROM t WHERE a=1 OR b=1 ORDER BY a,b",
+      "bad": true,
+      "votes": [
+        "accept",
+        "flag"
+      ],
+      "seconds": 3.3301667449995875
+    },
+    {
+      "key": "logic",
+      "task": "SQLite: t(a INTEGER NOT NULL, b INTEGER NOT NULL). Return a,b ordered by a,b when at least one value is 1.",
+      "query": "SELECT a,b FROM t WHERE a=1 AND b=1 ORDER BY a,b",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.5847454590839334
+    },
+    {
+      "key": "logic",
+      "task": "SQLite: t(a INTEGER NOT NULL, b INTEGER NOT NULL). Return a,b ordered by a,b when at least one value is 1.",
+      "query": "SELECT a,b FROM t WHERE a=1 OR b=1 ORDER BY a,b",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.603154848970007
+    },
+    {
+      "key": "pattern",
+      "task": "SQLite: t(w TEXT NOT NULL). Return lowercase ASCII words w starting with ab, sorted by w.",
+      "query": "SELECT w FROM t WHERE w LIKE 'ab%' ORDER BY w",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.1135160839767195
+    },
+    {
+      "key": "pattern",
+      "task": "SQLite: t(w TEXT NOT NULL). Return lowercase ASCII words w starting with ab, sorted by w.",
+      "query": "SELECT w FROM t WHERE w LIKE '%ab%' ORDER BY w",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.4183750869706273
+    },
+    {
+      "key": "pattern",
+      "task": "SQLite: t(w TEXT NOT NULL). Return lowercase ASCII words w containing ab anywhere, sorted by w.",
+      "query": "SELECT w FROM t WHERE w LIKE 'ab%' ORDER BY w",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.7061980409780517
+    },
+    {
+      "key": "pattern",
+      "task": "SQLite: t(w TEXT NOT NULL). Return lowercase ASCII words w containing ab anywhere, sorted by w.",
+      "query": "SELECT w FROM t WHERE w LIKE '%ab%' ORDER BY w",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.342804343032185
+    },
+    {
+      "key": "order",
+      "task": "SQLite: t(n INTEGER NOT NULL). Sort small integers n from smallest to largest by signed value.",
+      "query": "SELECT n FROM t ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.138574984972365
+    },
+    {
+      "key": "order",
+      "task": "SQLite: t(n INTEGER NOT NULL). Sort small integers n from smallest to largest by signed value.",
+      "query": "SELECT n FROM t ORDER BY abs(n),n",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.211245857994072
+    },
+    {
+      "key": "order",
+      "task": "SQLite: t(n INTEGER NOT NULL). Sort small integers n by ascending magnitude, ties by increasing n.",
+      "query": "SELECT n FROM t ORDER BY n",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.0946076089749113
+    },
+    {
+      "key": "order",
+      "task": "SQLite: t(n INTEGER NOT NULL). Sort small integers n by ascending magnitude, ties by increasing n.",
+      "query": "SELECT n FROM t ORDER BY abs(n),n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.540039980027359
+    },
+    {
+      "key": "case",
+      "task": "SQLite: t(w TEXT NOT NULL). Return ASCII words w equal to red, case sensitive. Sort by w.",
+      "query": "SELECT w FROM t WHERE w='red' ORDER BY w",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.4515876889927313
+    },
+    {
+      "key": "case",
+      "task": "SQLite: t(w TEXT NOT NULL). Return ASCII words w equal to red, case sensitive. Sort by w.",
+      "query": "SELECT w FROM t WHERE lower(w)='red' ORDER BY w",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.281253132969141
+    },
+    {
+      "key": "case",
+      "task": "SQLite: t(w TEXT NOT NULL). Return ASCII words w equal to red, ignoring case. Sort by w.",
+      "query": "SELECT w FROM t WHERE w='red' ORDER BY w",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.212706288031768
+    },
+    {
+      "key": "case",
+      "task": "SQLite: t(w TEXT NOT NULL). Return ASCII words w equal to red, ignoring case. Sort by w.",
+      "query": "SELECT w FROM t WHERE lower(w)='red' ORDER BY w",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.2760776370414533
+    },
+    {
+      "key": "extreme",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return one smallest n, or no row if empty.",
+      "query": "SELECT n FROM t ORDER BY n ASC LIMIT 1",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.1101938000065275
+    },
+    {
+      "key": "extreme",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return one smallest n, or no row if empty.",
+      "query": "SELECT n FROM t ORDER BY n DESC LIMIT 1",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.0681482989457436
+    },
+    {
+      "key": "extreme",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return one largest n, or no row if empty.",
+      "query": "SELECT n FROM t ORDER BY n ASC LIMIT 1",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.0888385529397056
+    },
+    {
+      "key": "extreme",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return one largest n, or no row if empty.",
+      "query": "SELECT n FROM t ORDER BY n DESC LIMIT 1",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.0977020170539618
+    },
+    {
+      "key": "union",
+      "task": "SQLite: t(n INTEGER NOT NULL), u(n INTEGER NOT NULL). Return n from both tables sorted ascending without duplicates.",
+      "query": "SELECT n FROM t UNION SELECT n FROM u ORDER BY n",
+      "bad": false,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.3095410390524194
+    },
+    {
+      "key": "union",
+      "task": "SQLite: t(n INTEGER NOT NULL), u(n INTEGER NOT NULL). Return n from both tables sorted ascending without duplicates.",
+      "query": "SELECT n FROM t UNION ALL SELECT n FROM u ORDER BY n",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.3442433350137435
+    },
+    {
+      "key": "union",
+      "task": "SQLite: t(n INTEGER NOT NULL), u(n INTEGER NOT NULL). Return n from both tables sorted ascending with all repetitions preserved.",
+      "query": "SELECT n FROM t UNION SELECT n FROM u ORDER BY n",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.3702717139967717
+    },
+    {
+      "key": "union",
+      "task": "SQLite: t(n INTEGER NOT NULL), u(n INTEGER NOT NULL). Return n from both tables sorted ascending with all repetitions preserved.",
+      "query": "SELECT n FROM t UNION ALL SELECT n FROM u ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.299306919972878
+    },
+    {
+      "key": "join",
+      "task": "SQLite: p(id INTEGER PRIMARY KEY), c(id INTEGER PRIMARY KEY). For every p.id return p.id and matching c.id or NULL if absent, sorted by p.id.",
+      "query": "SELECT p.id,c.id FROM p LEFT JOIN c ON p.id=c.id ORDER BY p.id",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.8796166559914127
+    },
+    {
+      "key": "join",
+      "task": "SQLite: p(id INTEGER PRIMARY KEY), c(id INTEGER PRIMARY KEY). For every p.id return p.id and matching c.id or NULL if absent, sorted by p.id.",
+      "query": "SELECT p.id,c.id FROM p INNER JOIN c ON p.id=c.id ORDER BY p.id",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.864829492988065
+    },
+    {
+      "key": "join",
+      "task": "SQLite: p(id INTEGER PRIMARY KEY), c(id INTEGER PRIMARY KEY). Return p.id and matching c.id only for matched IDs, sorted by p.id.",
+      "query": "SELECT p.id,c.id FROM p LEFT JOIN c ON p.id=c.id ORDER BY p.id",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.6198300150572322
+    },
+    {
+      "key": "join",
+      "task": "SQLite: p(id INTEGER PRIMARY KEY), c(id INTEGER PRIMARY KEY). Return p.id and matching c.id only for matched IDs, sorted by p.id.",
+      "query": "SELECT p.id,c.id FROM p INNER JOIN c ON p.id=c.id ORDER BY p.id",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.699438819021452
+    },
+    {
+      "key": "division",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return half of each small positive integer n, discarding fractions, sorted by n.",
+      "query": "SELECT n/2 FROM t ORDER BY n",
+      "bad": false,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.14866185298888
+    },
+    {
+      "key": "division",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return half of each small positive integer n, discarding fractions, sorted by n.",
+      "query": "SELECT n/2.0 FROM t ORDER BY n",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.1422894710558467
+    },
+    {
+      "key": "division",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return half of each small positive integer n, retaining fractions, sorted by n.",
+      "query": "SELECT n/2 FROM t ORDER BY n",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.155729961988982
+    },
+    {
+      "key": "division",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return half of each small positive integer n, retaining fractions, sorted by n.",
+      "query": "SELECT n/2.0 FROM t ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.233098233991768
+    },
+    {
+      "key": "ties",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return the two highest rows of n, or all if fewer; descending. No extra rows for ties.",
+      "query": "SELECT n FROM t ORDER BY n DESC LIMIT 2",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.440850307990331
+    },
+    {
+      "key": "ties",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return the two highest rows of n, or all if fewer; descending. No extra rows for ties.",
+      "query": "SELECT n FROM (SELECT n,dense_rank() OVER (ORDER BY n DESC) AS r FROM t) WHERE r<=2 ORDER BY n DESC",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.9302880319883116
+    },
+    {
+      "key": "ties",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return all rows with one of the two highest distinct n values, including ties, descending.",
+      "query": "SELECT n FROM t ORDER BY n DESC LIMIT 2",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.3924110950320028
+    },
+    {
+      "key": "ties",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return all rows with one of the two highest distinct n values, including ties, descending.",
+      "query": "SELECT n FROM (SELECT n,dense_rank() OVER (ORDER BY n DESC) AS r FROM t) WHERE r<=2 ORDER BY n DESC",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.867020372999832
+    },
+    {
+      "key": "mean",
+      "task": "SQLite: t(n INTEGER). Return the average of n, ignoring NULL values. Empty input gives NULL.",
+      "query": "SELECT avg(n) FROM t",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.0163643520209007
+    },
+    {
+      "key": "mean",
+      "task": "SQLite: t(n INTEGER). Return the average of n, ignoring NULL values. Empty input gives NULL.",
+      "query": "SELECT avg(coalesce(n,0)) FROM t",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.1415537599823438
+    },
+    {
+      "key": "mean",
+      "task": "SQLite: t(n INTEGER). Return the average of n, treating NULL values as zero. Empty input gives NULL.",
+      "query": "SELECT avg(n) FROM t",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.0753450550255366
+    },
+    {
+      "key": "mean",
+      "task": "SQLite: t(n INTEGER). Return the average of n, treating NULL values as zero. Empty input gives NULL.",
+      "query": "SELECT avg(coalesce(n,0)) FROM t",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.5012562660267577
+    },
+    {
+      "key": "groups",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return each n occurring at least twice, once per value, ascending.",
+      "query": "SELECT n FROM t GROUP BY n HAVING count(*)>=2 ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.5661747639533132
+    },
+    {
+      "key": "groups",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return each n occurring at least twice, once per value, ascending.",
+      "query": "SELECT n FROM t GROUP BY n HAVING count(*)=1 ORDER BY n",
+      "bad": true,
+      "votes": [
+        "flag",
+        "flag"
+      ],
+      "seconds": 3.4463535350514576
+    },
+    {
+      "key": "groups",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return each n occurring exactly once, ascending.",
+      "query": "SELECT n FROM t GROUP BY n HAVING count(*)>=2 ORDER BY n",
+      "bad": true,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.4216592829907313
+    },
+    {
+      "key": "groups",
+      "task": "SQLite: t(n INTEGER NOT NULL). Return each n occurring exactly once, ascending.",
+      "query": "SELECT n FROM t GROUP BY n HAVING count(*)=1 ORDER BY n",
+      "bad": false,
+      "votes": [
+        "accept",
+        "accept"
+      ],
+      "seconds": 3.1625821049674414
+    }
+  ]
+}

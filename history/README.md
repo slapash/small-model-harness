@@ -1,8 +1,10 @@
 # What helped, what failed, and what the controls ruled out
 
+[ARC answer selection and early hidden-state probes](probes.md) · [Giving the model a missing fact during generation](receipts.md)
+
 The original question was whether a small module could make a frozen language model a better decision maker. The most useful distinction turned out to be between **choosing the right operation**, **computing its answer**, and **communicating that answer**. A system can be perfect at the last two while failing the first.
 
-This directory contains historical reports and sanitized aggregate audits, **not** a replay of the original training or inference. Some entries refer to original experiment labels and file names for provenance. The root verifier checks the integrity of the included JSON, not the underlying historical runs. For replayable results, see [dispatch](../dispatch/README.md), [arithmetic](../arithmetic/README.md) and [tools](../tools/README.md). These are different experiments; do not pool the scores.
+This directory contains historical reports and sanitized aggregate audits, **not** a replay of the original training or inference. Some entries refer to original experiment labels and file names for provenance. The root verifier checks the integrity of the included data and recounts the compact-text receipt pairs, not the underlying historical runs. For replayable results, see [dispatch](../dispatch/README.md), [arithmetic](../arithmetic/README.md) and [tools](../tools/README.md). These are different experiments; do not pool the scores.
 
 ## Graphs, hidden states and cache interventions
 
