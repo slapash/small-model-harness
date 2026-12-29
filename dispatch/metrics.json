@@ -1,0 +1,165 @@
+{
+  "bridge": {
+    "free32": {
+      "n": 16,
+      "legal": 0,
+      "correct": 0,
+      "length": 12,
+      "pairs_of_8": {
+        "key": 0,
+        "map": 0,
+        "goal": 0
+      },
+      "tokens": 460,
+      "seconds": 20.05
+    },
+    "free96": {
+      "n": 16,
+      "legal": 0,
+      "correct": 0,
+      "length": 12,
+      "pairs_of_8": {
+        "key": 0,
+        "map": 0,
+        "goal": 0
+      },
+      "tokens": 1228,
+      "seconds": 49.59
+    },
+    "legal32": {
+      "n": 16,
+      "legal": 16,
+      "correct": 2,
+      "length": 0,
+      "pairs_of_8": {
+        "key": 0,
+        "map": 0,
+        "goal": 0
+      },
+      "tokens": 111,
+      "seconds": 6.87
+    }
+  },
+  "dispatch": {
+    "lfm3": {
+      "stock": {
+        "groups": 6,
+        "worlds": 12,
+        "valid": 5,
+        "route": 4,
+        "final_valid": 6,
+        "verified": 3,
+        "both": 0,
+        "calls": 16,
+        "length": 5,
+        "tokens": 203,
+        "seconds": 15.853,
+        "extra_requests_blocked": 5,
+        "delivery_changed": 5,
+        "max_context": 672,
+        "policy_correct": 8,
+        "policy_both": 4,
+        "policy_model_tokens": 57
+      },
+      "guard": {
+        "groups": 6,
+        "worlds": 12,
+        "valid": 6,
+        "route": 5,
+        "final_valid": 12,
+        "verified": 5,
+        "both": 0,
+        "calls": 18,
+        "length": 0,
+        "tokens": 66,
+        "seconds": 7.748,
+        "extra_requests_blocked": 0,
+        "delivery_changed": 0,
+        "max_context": 652,
+        "policy_correct": 10,
+        "policy_both": 5,
+        "policy_model_tokens": 30
+      }
+    },
+    "lfm2": {
+      "stock": {
+        "groups": 6,
+        "worlds": 12,
+        "valid": 3,
+        "route": 0,
+        "final_valid": 6,
+        "verified": 0,
+        "both": 0,
+        "calls": 12,
+        "length": 0,
+        "tokens": 55,
+        "seconds": 13.498,
+        "extra_requests_blocked": 0,
+        "delivery_changed": 0,
+        "max_context": 683,
+        "policy_correct": 0,
+        "policy_both": 0,
+        "policy_model_tokens": 31
+      },
+      "guard": {
+        "groups": 6,
+        "worlds": 12,
+        "valid": 6,
+        "route": 2,
+        "final_valid": 12,
+        "verified": 2,
+        "both": 0,
+        "calls": 18,
+        "length": 0,
+        "tokens": 78,
+        "seconds": 15.882,
+        "extra_requests_blocked": 0,
+        "delivery_changed": 0,
+        "max_context": 681,
+        "policy_correct": 4,
+        "policy_both": 2,
+        "policy_model_tokens": 30
+      }
+    },
+    "qwen4": {
+      "stock": {
+        "groups": 6,
+        "worlds": 12,
+        "valid": 6,
+        "route": 5,
+        "final_valid": 12,
+        "verified": 8,
+        "both": 3,
+        "calls": 18,
+        "length": 0,
+        "tokens": 67,
+        "seconds": 31.022,
+        "extra_requests_blocked": 0,
+        "delivery_changed": 0,
+        "max_context": 650,
+        "policy_correct": 10,
+        "policy_both": 5,
+        "policy_model_tokens": 31
+      },
+      "guard": {
+        "groups": 6,
+        "worlds": 12,
+        "valid": 6,
+        "route": 5,
+        "final_valid": 12,
+        "verified": 8,
+        "both": 3,
+        "calls": 18,
+        "length": 0,
+        "tokens": 67,
+        "seconds": 21.975,
+        "extra_requests_blocked": 0,
+        "delivery_changed": 0,
+        "max_context": 650,
+        "policy_correct": 10,
+        "policy_both": 5,
+        "policy_model_tokens": 31
+      }
+    }
+  }
+}

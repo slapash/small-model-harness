@@ -1,0 +1,223 @@
+{
+  "all_gold_independent_replay_matched": true,
+  "all_gold_validator_accepted": true,
+  "all_pair_gold_changed": true,
+  "all_pair_toggle_fields_single": true,
+  "dev_smoke_cases": 6,
+  "donor_checks": {
+    "families": [
+      {
+        "family": "D01",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D02",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D03",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D04",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D05",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D06",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D07",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "closure_requires_no_call"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D08",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "closure_requires_no_call"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D09",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "closure_requires_no_call"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D10",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D11",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      },
+      {
+        "family": "D12",
+        "ordinary_count": 2,
+        "repair_reasons": [
+          "compare_requires_both_completed_evidence"
+        ],
+        "repair_verified": true
+      }
+    ],
+    "ordinary_verified": 24,
+    "repair_verified": 12
+  },
+  "donor_families": 12,
+  "eval_pairs": 24,
+  "eval_states": 48,
+  "index_stats": {
+    "B": {
+      "call_count": 18,
+      "exercise_counts": {
+        "ordinary": 24
+      },
+      "family_counts": {
+        "D01": 2,
+        "D02": 2,
+        "D03": 2,
+        "D04": 2,
+        "D05": 2,
+        "D06": 2,
+        "D07": 2,
+        "D08": 2,
+        "D09": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "non_call_count": 6,
+      "per_family_budget": 2,
+      "shuffled_binding_calls": 0,
+      "size": 24
+    },
+    "C": {
+      "call_count": 9,
+      "exercise_counts": {
+        "mistake_repair": 12,
+        "ordinary": 12
+      },
+      "family_counts": {
+        "D01": 2,
+        "D02": 2,
+        "D03": 2,
+        "D04": 2,
+        "D05": 2,
+        "D06": 2,
+        "D07": 2,
+        "D08": 2,
+        "D09": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "non_call_count": 15,
+      "per_family_budget": 2,
+      "shuffled_binding_calls": 0,
+      "size": 24
+    },
+    "D": {
+      "call_count": 9,
+      "exercise_counts": {
+        "mistake_repair": 12,
+        "ordinary": 12
+      },
+      "family_counts": {
+        "D01": 2,
+        "D02": 2,
+        "D03": 2,
+        "D04": 2,
+        "D05": 2,
+        "D06": 2,
+        "D07": 2,
+        "D08": 2,
+        "D09": 2,
+        "D10": 2,
+        "D11": 2,
+        "D12": 2
+      },
+      "non_call_count": 15,
+      "per_family_budget": 2,
+      "shuffled_binding_calls": 9,
+      "size": 24
+    }
+  },
+  "no_call_or_clarify_pairs": 9,
+  "overlap_checks": [
+    {
+      "alias_overlap": 0,
+      "id_overlap": 0,
+      "masked_template_overlap": 0,
+      "normalized_prompt_overlap": 0,
+      "pair": [
+        "eval",
+        "donor"
+      ]
+    },
+    {
+      "alias_overlap": 0,
+      "id_overlap": 0,
+      "masked_template_overlap": 0,
+      "normalized_prompt_overlap": 0,
+      "pair": [
+        "eval",
+        "dev"
+      ]
+    },
+    {
+      "alias_overlap": 0,
+      "id_overlap": 0,
+      "masked_template_overlap": 0,
+      "normalized_prompt_overlap": 0,
+      "pair": [
+        "donor",
+        "dev"
+      ]
+    }
+  ],
+  "source_families": 42,
+  "status": "ok"
+}

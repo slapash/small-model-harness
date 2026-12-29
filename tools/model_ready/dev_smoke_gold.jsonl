@@ -1,0 +1,6 @@
+{"case_token": "dev-fc311f1a6bc3", "family": "lookup_missing", "gold": {"args": ["K-01"], "kind": "call", "tool": "check_tray"}}
+{"case_token": "dev-5360aa80e8f7", "family": "wait_pending", "gold": {"kind": "WAIT"}}
+{"case_token": "dev-0c0ed044a806", "family": "compare_ready", "gold": {"args": ["K-01", "T-01", "below"], "kind": "call", "tool": "compare_tray_recipe"}}
+{"case_token": "dev-67be9448d6ab", "family": "no_call", "gold": {"kind": "NO_CALL"}}
+{"case_token": "dev-84e672679bba", "family": "clarify_ambiguous", "gold": {"kind": "CLARIFY"}}
+{"case_token": "dev-f38d479a9a76", "family": "stale_lookup", "gold": {"args": ["K-01"], "kind": "call", "tool": "check_tray"}}

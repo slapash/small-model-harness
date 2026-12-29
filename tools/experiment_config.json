@@ -1,0 +1,41 @@
+{
+  "experiment_id": "LFM3-B3-T-1229",
+  "scope": "offline deterministic simulator; no model/inference/training/adapter",
+  "seeds": {
+    "split": 2026122901,
+    "data": 20261229,
+    "shuffle": 20261230,
+    "bootstrap": 20261231,
+    "d_shuffle": 20261232
+  },
+  "eval_pairs": 24,
+  "eval_states": 48,
+  "donor_families": 12,
+  "dev_smoke_cases": 6,
+  "source_family_budget_max": 48,
+  "budget_per_family": 2,
+  "retrieval_k": 1,
+  "retrieval_log_top": 3,
+  "feature_similarity": "jaccard",
+  "tie_break": "(-similarity, family, exemplar_id) ascending",
+  "example_free_fallback": "rule",
+  "bootstrap_resamples": 2000,
+  "expected_predictors": [
+    "constant_wait",
+    "position_first_tool",
+    "rule",
+    "B",
+    "C",
+    "D",
+    "retrieval_disabled"
+  ],
+  "promotion_gate": {
+    "rule_ceiling_stops_retrieval": true,
+    "net_groups_over_B_min": 3,
+    "net_groups_over_rule_min": 3,
+    "beat_D_strict": true,
+    "no_extra_spurious_calls_vs_rule": true
+  },
+  "compute_time_cap_seconds": 120,
+  "active_work_cap_minutes": 45
+}

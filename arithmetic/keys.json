@@ -1,0 +1,194 @@
+{
+  "P01_w0": {
+    "answer": 7,
+    "case_id": "P01_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P01",
+    "world": "w0"
+  },
+  "P01_w1": {
+    "answer": 6,
+    "case_id": "P01_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P01",
+    "world": "w1"
+  },
+  "P02_w0": {
+    "answer": 8,
+    "case_id": "P02_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P02",
+    "world": "w0"
+  },
+  "P02_w1": {
+    "answer": 7,
+    "case_id": "P02_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P02",
+    "world": "w1"
+  },
+  "P03_w0": {
+    "answer": 7,
+    "case_id": "P03_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P03",
+    "world": "w0"
+  },
+  "P03_w1": {
+    "answer": 6,
+    "case_id": "P03_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P03",
+    "world": "w1"
+  },
+  "P04_w0": {
+    "answer": 6,
+    "case_id": "P04_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P04",
+    "world": "w0"
+  },
+  "P04_w1": {
+    "answer": 5,
+    "case_id": "P04_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P04",
+    "world": "w1"
+  },
+  "P05_w0": {
+    "answer": 78,
+    "case_id": "P05_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P05",
+    "world": "w0"
+  },
+  "P05_w1": {
+    "answer": 88,
+    "case_id": "P05_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P05",
+    "world": "w1"
+  },
+  "P06_w0": {
+    "answer": 147,
+    "case_id": "P06_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P06",
+    "world": "w0"
+  },
+  "P06_w1": {
+    "answer": 165,
+    "case_id": "P06_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P06",
+    "world": "w1"
+  },
+  "P07_w0": {
+    "answer": 208,
+    "case_id": "P07_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P07",
+    "world": "w0"
+  },
+  "P07_w1": {
+    "answer": 236,
+    "case_id": "P07_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P07",
+    "world": "w1"
+  },
+  "P08_w0": {
+    "answer": 76,
+    "case_id": "P08_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P08",
+    "world": "w0"
+  },
+  "P08_w1": {
+    "answer": 85,
+    "case_id": "P08_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P08",
+    "world": "w1"
+  },
+  "P09_w0": {
+    "answer": 56,
+    "case_id": "P09_w0",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P09",
+    "world": "w0"
+  },
+  "P09_w1": {
+    "answer": 68,
+    "case_id": "P09_w1",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P09",
+    "world": "w1"
+  },
+  "P10_w0": {
+    "answer": 102,
+    "case_id": "P10_w0",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P10",
+    "world": "w0"
+  },
+  "P10_w1": {
+    "answer": 82,
+    "case_id": "P10_w1",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P10",
+    "world": "w1"
+  },
+  "P11_w0": {
+    "answer": 7,
+    "case_id": "P11_w0",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P11",
+    "world": "w0"
+  },
+  "P11_w1": {
+    "answer": 8,
+    "case_id": "P11_w1",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P11",
+    "world": "w1"
+  },
+  "P12_w0": {
+    "answer": 4,
+    "case_id": "P12_w0",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P12",
+    "world": "w0"
+  },
+  "P12_w1": {
+    "answer": 5,
+    "case_id": "P12_w1",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P12",
+    "world": "w1"
+  }
+}

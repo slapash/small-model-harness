@@ -1,0 +1,76 @@
+{
+  "B": {
+    "call_count": 18,
+    "exercise_counts": {
+      "ordinary": 24
+    },
+    "family_counts": {
+      "D01": 2,
+      "D02": 2,
+      "D03": 2,
+      "D04": 2,
+      "D05": 2,
+      "D06": 2,
+      "D07": 2,
+      "D08": 2,
+      "D09": 2,
+      "D10": 2,
+      "D11": 2,
+      "D12": 2
+    },
+    "non_call_count": 6,
+    "per_family_budget": 2,
+    "shuffled_binding_calls": 0,
+    "size": 24
+  },
+  "C": {
+    "call_count": 9,
+    "exercise_counts": {
+      "mistake_repair": 12,
+      "ordinary": 12
+    },
+    "family_counts": {
+      "D01": 2,
+      "D02": 2,
+      "D03": 2,
+      "D04": 2,
+      "D05": 2,
+      "D06": 2,
+      "D07": 2,
+      "D08": 2,
+      "D09": 2,
+      "D10": 2,
+      "D11": 2,
+      "D12": 2
+    },
+    "non_call_count": 15,
+    "per_family_budget": 2,
+    "shuffled_binding_calls": 0,
+    "size": 24
+  },
+  "D": {
+    "call_count": 9,
+    "exercise_counts": {
+      "mistake_repair": 12,
+      "ordinary": 12
+    },
+    "family_counts": {
+      "D01": 2,
+      "D02": 2,
+      "D03": 2,
+      "D04": 2,
+      "D05": 2,
+      "D06": 2,
+      "D07": 2,
+      "D08": 2,
+      "D09": 2,
+      "D10": 2,
+      "D11": 2,
+      "D12": 2
+    },
+    "non_call_count": 15,
+    "per_family_budget": 2,
+    "shuffled_binding_calls": 9,
+    "size": 24
+  }
+}

@@ -1,0 +1,1581 @@
+{
+  "best": {
+    "step": 128,
+    "file": "blocks128.safetensors",
+    "sha256": "e08b65def6b67d93e58b69f8c2f7ed1a12fba2c01518e31ad6d14486d1213ba6",
+    "native": 1.0,
+    "forced": 1.0,
+    "ce": 8.568166265376931e-08
+  },
+  "rows": {
+    "dev": 64,
+    "short": 256,
+    "long": 512,
+    "transfer": 256
+  },
+  "branches": 13056,
+  "reload_branches": 768,
+  "scores": {
+    "dev": {
+      "native": {
+        "scores": {
+          "direct": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "donor": {
+            "n": 64,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 32,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 32
+          },
+          "fixed": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "hard": {
+            "n": 64,
+            "correct": 59,
+            "acc": 0.921875,
+            "pairs": 32,
+            "both": 27,
+            "both_rate": 0.84375,
+            "flipped": 32
+          },
+          "mean": {
+            "n": 64,
+            "correct": 14,
+            "acc": 0.21875,
+            "pairs": 32,
+            "both": 1,
+            "both_rate": 0.03125,
+            "flipped": 6
+          },
+          "none": {
+            "n": 64,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 32,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 0
+          },
+          "prompt_kv": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "soft": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "teacher_direct": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "v_direct": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "v_donor": {
+            "n": 64,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 32,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 32
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "mean": {
+            "delta": 0.96875,
+            "lo": 0.90625,
+            "hi": 1.0,
+            "per_seed": [
+              0.96875
+            ]
+          },
+          "donor": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "hard": {
+            "delta": 0.15625,
+            "lo": 0.03125,
+            "hi": 0.28125,
+            "per_seed": [
+              0.15625
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 64,
+          "correct": 64,
+          "acc": 1.0,
+          "pairs": 32,
+          "both": 32,
+          "both_rate": 1.0,
+          "flipped": 32
+        },
+        "v_follows_twin": {
+          "n": 64,
+          "correct": 64,
+          "acc": 1.0,
+          "pairs": 32,
+          "both": 32,
+          "both_rate": 1.0,
+          "flipped": 32
+        },
+        "fresh": {
+          "n": 64,
+          "correct": 64,
+          "acc": 1.0,
+          "pairs": 32,
+          "both": 32,
+          "both_rate": 1.0,
+          "flipped": 32,
+          "original_and_changed_correct": 64
+        }
+      },
+      "forced": {
+        "scores": {
+          "direct": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "donor": {
+            "n": 64,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 32,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 32
+          },
+          "fixed": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "hard": {
+            "n": 64,
+            "correct": 63,
+            "acc": 0.984375,
+            "pairs": 32,
+            "both": 31,
+            "both_rate": 0.96875,
+            "flipped": 32
+          },
+          "mean": {
+            "n": 64,
+            "correct": 14,
+            "acc": 0.21875,
+            "pairs": 32,
+            "both": 1,
+            "both_rate": 0.03125,
+            "flipped": 6
+          },
+          "none": {
+            "n": 64,
+            "correct": 18,
+            "acc": 0.28125,
+            "pairs": 32,
+            "both": 3,
+            "both_rate": 0.09375,
+            "flipped": 7
+          },
+          "prompt_kv": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "soft": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "teacher_direct": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "v_direct": {
+            "n": 64,
+            "correct": 64,
+            "acc": 1.0,
+            "pairs": 32,
+            "both": 32,
+            "both_rate": 1.0,
+            "flipped": 32
+          },
+          "v_donor": {
+            "n": 64,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 32,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 32
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 0.90625,
+            "lo": 0.8117187500000003,
+            "hi": 1.0,
+            "per_seed": [
+              0.90625
+            ]
+          },
+          "mean": {
+            "delta": 0.96875,
+            "lo": 0.90625,
+            "hi": 1.0,
+            "per_seed": [
+              0.96875
+            ]
+          },
+          "donor": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "hard": {
+            "delta": 0.03125,
+            "lo": 0.0,
+            "hi": 0.09375,
+            "per_seed": [
+              0.03125
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 64,
+          "correct": 64,
+          "acc": 1.0,
+          "pairs": 32,
+          "both": 32,
+          "both_rate": 1.0,
+          "flipped": 32
+        },
+        "v_follows_twin": {
+          "n": 64,
+          "correct": 64,
+          "acc": 1.0,
+          "pairs": 32,
+          "both": 32,
+          "both_rate": 1.0,
+          "flipped": 32
+        },
+        "fresh": {
+          "n": 64,
+          "correct": 64,
+          "acc": 1.0,
+          "pairs": 32,
+          "both": 32,
+          "both_rate": 1.0,
+          "flipped": 32,
+          "original_and_changed_correct": 64
+        }
+      },
+      "bypass_p": {
+        "n": 64,
+        "correct": 64,
+        "acc": 1.0,
+        "pairs": 32,
+        "both": 32,
+        "both_rate": 1.0,
+        "flipped": 32
+      },
+      "bypass_v": {
+        "n": 64,
+        "correct": 64,
+        "acc": 1.0,
+        "pairs": 32,
+        "both": 32,
+        "both_rate": 1.0,
+        "flipped": 32
+      },
+      "bypass_i": {
+        "n": 64,
+        "correct": 64,
+        "acc": 1.0,
+        "pairs": 32,
+        "both": 32,
+        "both_rate": 1.0,
+        "flipped": 32
+      },
+      "bypass_letters": {
+        "n": 64,
+        "correct": 16,
+        "acc": 0.25,
+        "pairs": 32,
+        "both": 1,
+        "both_rate": 0.03125,
+        "flipped": 4
+      }
+    },
+    "short": {
+      "native": {
+        "scores": {
+          "direct": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "donor": {
+            "n": 256,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 128,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 128
+          },
+          "fixed": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "hard": {
+            "n": 256,
+            "correct": 239,
+            "acc": 0.93359375,
+            "pairs": 128,
+            "both": 113,
+            "both_rate": 0.8828125,
+            "flipped": 125
+          },
+          "mean": {
+            "n": 256,
+            "correct": 58,
+            "acc": 0.2265625,
+            "pairs": 128,
+            "both": 3,
+            "both_rate": 0.0234375,
+            "flipped": 21
+          },
+          "none": {
+            "n": 256,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 128,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 0
+          },
+          "prompt_kv": {
+            "n": 256,
+            "correct": 255,
+            "acc": 0.99609375,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 128
+          },
+          "soft": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "teacher_direct": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "v_direct": {
+            "n": 256,
+            "correct": 245,
+            "acc": 0.95703125,
+            "pairs": 128,
+            "both": 118,
+            "both_rate": 0.921875,
+            "flipped": 121
+          },
+          "v_donor": {
+            "n": 256,
+            "correct": 7,
+            "acc": 0.02734375,
+            "pairs": 128,
+            "both": 1,
+            "both_rate": 0.0078125,
+            "flipped": 122
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "mean": {
+            "delta": 0.9765625,
+            "lo": 0.9453125,
+            "hi": 1.0,
+            "per_seed": [
+              0.9765625
+            ]
+          },
+          "donor": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "hard": {
+            "delta": 0.1171875,
+            "lo": 0.0625,
+            "hi": 0.1796875,
+            "per_seed": [
+              0.1171875
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 256,
+          "correct": 256,
+          "acc": 1.0,
+          "pairs": 128,
+          "both": 128,
+          "both_rate": 1.0,
+          "flipped": 128
+        },
+        "v_follows_twin": {
+          "n": 256,
+          "correct": 244,
+          "acc": 0.953125,
+          "pairs": 128,
+          "both": 118,
+          "both_rate": 0.921875,
+          "flipped": 122
+        },
+        "fresh": {
+          "n": 256,
+          "correct": 256,
+          "acc": 1.0,
+          "pairs": 128,
+          "both": 128,
+          "both_rate": 1.0,
+          "flipped": 128,
+          "original_and_changed_correct": 256
+        }
+      },
+      "forced": {
+        "scores": {
+          "direct": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "donor": {
+            "n": 256,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 128,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 128
+          },
+          "fixed": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "hard": {
+            "n": 256,
+            "correct": 253,
+            "acc": 0.98828125,
+            "pairs": 128,
+            "both": 125,
+            "both_rate": 0.9765625,
+            "flipped": 126
+          },
+          "mean": {
+            "n": 256,
+            "correct": 58,
+            "acc": 0.2265625,
+            "pairs": 128,
+            "both": 3,
+            "both_rate": 0.0234375,
+            "flipped": 21
+          },
+          "none": {
+            "n": 256,
+            "correct": 74,
+            "acc": 0.2890625,
+            "pairs": 128,
+            "both": 10,
+            "both_rate": 0.078125,
+            "flipped": 37
+          },
+          "prompt_kv": {
+            "n": 256,
+            "correct": 255,
+            "acc": 0.99609375,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 128
+          },
+          "soft": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "teacher_direct": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "v_direct": {
+            "n": 256,
+            "correct": 245,
+            "acc": 0.95703125,
+            "pairs": 128,
+            "both": 118,
+            "both_rate": 0.921875,
+            "flipped": 121
+          },
+          "v_donor": {
+            "n": 256,
+            "correct": 7,
+            "acc": 0.02734375,
+            "pairs": 128,
+            "both": 1,
+            "both_rate": 0.0078125,
+            "flipped": 122
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 0.921875,
+            "lo": 0.875,
+            "hi": 0.96875,
+            "per_seed": [
+              0.921875
+            ]
+          },
+          "mean": {
+            "delta": 0.9765625,
+            "lo": 0.9453125,
+            "hi": 1.0,
+            "per_seed": [
+              0.9765625
+            ]
+          },
+          "donor": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "hard": {
+            "delta": 0.0234375,
+            "lo": 0.0,
+            "hi": 0.0546875,
+            "per_seed": [
+              0.0234375
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 256,
+          "correct": 256,
+          "acc": 1.0,
+          "pairs": 128,
+          "both": 128,
+          "both_rate": 1.0,
+          "flipped": 128
+        },
+        "v_follows_twin": {
+          "n": 256,
+          "correct": 244,
+          "acc": 0.953125,
+          "pairs": 128,
+          "both": 118,
+          "both_rate": 0.921875,
+          "flipped": 122
+        },
+        "fresh": {
+          "n": 256,
+          "correct": 256,
+          "acc": 1.0,
+          "pairs": 128,
+          "both": 128,
+          "both_rate": 1.0,
+          "flipped": 128,
+          "original_and_changed_correct": 256
+        }
+      },
+      "bypass_p": {
+        "n": 256,
+        "correct": 256,
+        "acc": 1.0,
+        "pairs": 128,
+        "both": 128,
+        "both_rate": 1.0,
+        "flipped": 128
+      },
+      "bypass_v": {
+        "n": 256,
+        "correct": 246,
+        "acc": 0.9609375,
+        "pairs": 128,
+        "both": 119,
+        "both_rate": 0.9296875,
+        "flipped": 121
+      },
+      "bypass_i": {
+        "n": 256,
+        "correct": 256,
+        "acc": 1.0,
+        "pairs": 128,
+        "both": 128,
+        "both_rate": 1.0,
+        "flipped": 128
+      },
+      "bypass_letters": {
+        "n": 256,
+        "correct": 77,
+        "acc": 0.30078125,
+        "pairs": 128,
+        "both": 13,
+        "both_rate": 0.1015625,
+        "flipped": 23
+      }
+    },
+    "long": {
+      "native": {
+        "scores": {
+          "direct": {
+            "n": 512,
+            "correct": 512,
+            "acc": 1.0,
+            "pairs": 256,
+            "both": 256,
+            "both_rate": 1.0,
+            "flipped": 256
+          },
+          "donor": {
+            "n": 512,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 256,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 256
+          },
+          "fixed": {
+            "n": 512,
+            "correct": 511,
+            "acc": 0.998046875,
+            "pairs": 256,
+            "both": 255,
+            "both_rate": 0.99609375,
+            "flipped": 255
+          },
+          "hard": {
+            "n": 512,
+            "correct": 473,
+            "acc": 0.923828125,
+            "pairs": 256,
+            "both": 218,
+            "both_rate": 0.8515625,
+            "flipped": 254
+          },
+          "mean": {
+            "n": 512,
+            "correct": 126,
+            "acc": 0.24609375,
+            "pairs": 256,
+            "both": 4,
+            "both_rate": 0.015625,
+            "flipped": 20
+          },
+          "none": {
+            "n": 512,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 256,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 0
+          },
+          "prompt_kv": {
+            "n": 512,
+            "correct": 511,
+            "acc": 0.998046875,
+            "pairs": 256,
+            "both": 255,
+            "both_rate": 0.99609375,
+            "flipped": 255
+          },
+          "soft": {
+            "n": 512,
+            "correct": 512,
+            "acc": 1.0,
+            "pairs": 256,
+            "both": 256,
+            "both_rate": 1.0,
+            "flipped": 256
+          },
+          "teacher_direct": {
+            "n": 512,
+            "correct": 512,
+            "acc": 1.0,
+            "pairs": 256,
+            "both": 256,
+            "both_rate": 1.0,
+            "flipped": 256
+          },
+          "v_direct": {
+            "n": 512,
+            "correct": 379,
+            "acc": 0.740234375,
+            "pairs": 256,
+            "both": 153,
+            "both_rate": 0.59765625,
+            "flipped": 192
+          },
+          "v_donor": {
+            "n": 512,
+            "correct": 50,
+            "acc": 0.09765625,
+            "pairs": 256,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 194
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "mean": {
+            "delta": 0.984375,
+            "lo": 0.96875,
+            "hi": 0.99609375,
+            "per_seed": [
+              0.984375
+            ]
+          },
+          "donor": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "hard": {
+            "delta": 0.1484375,
+            "lo": 0.10546875,
+            "hi": 0.1953125,
+            "per_seed": [
+              0.1484375
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 512,
+          "correct": 512,
+          "acc": 1.0,
+          "pairs": 256,
+          "both": 256,
+          "both_rate": 1.0,
+          "flipped": 256
+        },
+        "v_follows_twin": {
+          "n": 512,
+          "correct": 378,
+          "acc": 0.73828125,
+          "pairs": 256,
+          "both": 152,
+          "both_rate": 0.59375,
+          "flipped": 194
+        },
+        "fresh": {
+          "n": 512,
+          "correct": 512,
+          "acc": 1.0,
+          "pairs": 256,
+          "both": 256,
+          "both_rate": 1.0,
+          "flipped": 256,
+          "original_and_changed_correct": 512
+        }
+      },
+      "forced": {
+        "scores": {
+          "direct": {
+            "n": 512,
+            "correct": 512,
+            "acc": 1.0,
+            "pairs": 256,
+            "both": 256,
+            "both_rate": 1.0,
+            "flipped": 256
+          },
+          "donor": {
+            "n": 512,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 256,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 256
+          },
+          "fixed": {
+            "n": 512,
+            "correct": 511,
+            "acc": 0.998046875,
+            "pairs": 256,
+            "both": 255,
+            "both_rate": 0.99609375,
+            "flipped": 255
+          },
+          "hard": {
+            "n": 512,
+            "correct": 507,
+            "acc": 0.990234375,
+            "pairs": 256,
+            "both": 251,
+            "both_rate": 0.98046875,
+            "flipped": 255
+          },
+          "mean": {
+            "n": 512,
+            "correct": 125,
+            "acc": 0.244140625,
+            "pairs": 256,
+            "both": 4,
+            "both_rate": 0.015625,
+            "flipped": 20
+          },
+          "none": {
+            "n": 512,
+            "correct": 110,
+            "acc": 0.21484375,
+            "pairs": 256,
+            "both": 4,
+            "both_rate": 0.015625,
+            "flipped": 37
+          },
+          "prompt_kv": {
+            "n": 512,
+            "correct": 511,
+            "acc": 0.998046875,
+            "pairs": 256,
+            "both": 255,
+            "both_rate": 0.99609375,
+            "flipped": 255
+          },
+          "soft": {
+            "n": 512,
+            "correct": 512,
+            "acc": 1.0,
+            "pairs": 256,
+            "both": 256,
+            "both_rate": 1.0,
+            "flipped": 256
+          },
+          "teacher_direct": {
+            "n": 512,
+            "correct": 512,
+            "acc": 1.0,
+            "pairs": 256,
+            "both": 256,
+            "both_rate": 1.0,
+            "flipped": 256
+          },
+          "v_direct": {
+            "n": 512,
+            "correct": 379,
+            "acc": 0.740234375,
+            "pairs": 256,
+            "both": 153,
+            "both_rate": 0.59765625,
+            "flipped": 192
+          },
+          "v_donor": {
+            "n": 512,
+            "correct": 50,
+            "acc": 0.09765625,
+            "pairs": 256,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 194
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 0.984375,
+            "lo": 0.96875,
+            "hi": 0.99609375,
+            "per_seed": [
+              0.984375
+            ]
+          },
+          "mean": {
+            "delta": 0.984375,
+            "lo": 0.96875,
+            "hi": 0.99609375,
+            "per_seed": [
+              0.984375
+            ]
+          },
+          "donor": {
+            "delta": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "per_seed": [
+              1.0
+            ]
+          },
+          "hard": {
+            "delta": 0.01953125,
+            "lo": 0.00390625,
+            "hi": 0.0390625,
+            "per_seed": [
+              0.01953125
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 512,
+          "correct": 512,
+          "acc": 1.0,
+          "pairs": 256,
+          "both": 256,
+          "both_rate": 1.0,
+          "flipped": 256
+        },
+        "v_follows_twin": {
+          "n": 512,
+          "correct": 378,
+          "acc": 0.73828125,
+          "pairs": 256,
+          "both": 152,
+          "both_rate": 0.59375,
+          "flipped": 194
+        },
+        "fresh": {
+          "n": 512,
+          "correct": 512,
+          "acc": 1.0,
+          "pairs": 256,
+          "both": 256,
+          "both_rate": 1.0,
+          "flipped": 256,
+          "original_and_changed_correct": 512
+        }
+      },
+      "bypass_p": {
+        "n": 512,
+        "correct": 512,
+        "acc": 1.0,
+        "pairs": 256,
+        "both": 256,
+        "both_rate": 1.0,
+        "flipped": 256
+      },
+      "bypass_v": {
+        "n": 512,
+        "correct": 374,
+        "acc": 0.73046875,
+        "pairs": 256,
+        "both": 148,
+        "both_rate": 0.578125,
+        "flipped": 186
+      },
+      "bypass_i": {
+        "n": 512,
+        "correct": 512,
+        "acc": 1.0,
+        "pairs": 256,
+        "both": 256,
+        "both_rate": 1.0,
+        "flipped": 256
+      },
+      "bypass_letters": {
+        "n": 512,
+        "correct": 132,
+        "acc": 0.2578125,
+        "pairs": 256,
+        "both": 0,
+        "both_rate": 0.0,
+        "flipped": 6
+      }
+    },
+    "transfer": {
+      "native": {
+        "scores": {
+          "direct": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "donor": {
+            "n": 256,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 128,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 127
+          },
+          "fixed": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "hard": {
+            "n": 256,
+            "correct": 154,
+            "acc": 0.6015625,
+            "pairs": 128,
+            "both": 49,
+            "both_rate": 0.3828125,
+            "flipped": 105
+          },
+          "mean": {
+            "n": 256,
+            "correct": 74,
+            "acc": 0.2890625,
+            "pairs": 128,
+            "both": 5,
+            "both_rate": 0.0390625,
+            "flipped": 20
+          },
+          "none": {
+            "n": 256,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 128,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 0
+          },
+          "prompt_kv": {
+            "n": 256,
+            "correct": 252,
+            "acc": 0.984375,
+            "pairs": 128,
+            "both": 125,
+            "both_rate": 0.9765625,
+            "flipped": 127
+          },
+          "soft": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "teacher_direct": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "v_direct": {
+            "n": 256,
+            "correct": 199,
+            "acc": 0.77734375,
+            "pairs": 128,
+            "both": 84,
+            "both_rate": 0.65625,
+            "flipped": 103
+          },
+          "v_donor": {
+            "n": 256,
+            "correct": 17,
+            "acc": 0.06640625,
+            "pairs": 128,
+            "both": 1,
+            "both_rate": 0.0078125,
+            "flipped": 105
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 0.9921875,
+            "lo": 0.9765625,
+            "hi": 1.0,
+            "per_seed": [
+              0.9921875
+            ]
+          },
+          "mean": {
+            "delta": 0.953125,
+            "lo": 0.9140625,
+            "hi": 0.984375,
+            "per_seed": [
+              0.953125
+            ]
+          },
+          "donor": {
+            "delta": 0.9921875,
+            "lo": 0.9765625,
+            "hi": 1.0,
+            "per_seed": [
+              0.9921875
+            ]
+          },
+          "hard": {
+            "delta": 0.609375,
+            "lo": 0.5234375,
+            "hi": 0.6953125,
+            "per_seed": [
+              0.609375
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 256,
+          "correct": 254,
+          "acc": 0.9921875,
+          "pairs": 128,
+          "both": 127,
+          "both_rate": 0.9921875,
+          "flipped": 127
+        },
+        "v_follows_twin": {
+          "n": 256,
+          "correct": 197,
+          "acc": 0.76953125,
+          "pairs": 128,
+          "both": 84,
+          "both_rate": 0.65625,
+          "flipped": 105
+        },
+        "fresh": {
+          "n": 256,
+          "correct": 254,
+          "acc": 0.9921875,
+          "pairs": 128,
+          "both": 127,
+          "both_rate": 0.9921875,
+          "flipped": 127,
+          "original_and_changed_correct": 254
+        }
+      },
+      "forced": {
+        "scores": {
+          "direct": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "donor": {
+            "n": 256,
+            "correct": 0,
+            "acc": 0.0,
+            "pairs": 128,
+            "both": 0,
+            "both_rate": 0.0,
+            "flipped": 127
+          },
+          "fixed": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "hard": {
+            "n": 256,
+            "correct": 227,
+            "acc": 0.88671875,
+            "pairs": 128,
+            "both": 102,
+            "both_rate": 0.796875,
+            "flipped": 114
+          },
+          "mean": {
+            "n": 256,
+            "correct": 74,
+            "acc": 0.2890625,
+            "pairs": 128,
+            "both": 5,
+            "both_rate": 0.0390625,
+            "flipped": 21
+          },
+          "none": {
+            "n": 256,
+            "correct": 65,
+            "acc": 0.25390625,
+            "pairs": 128,
+            "both": 4,
+            "both_rate": 0.03125,
+            "flipped": 15
+          },
+          "prompt_kv": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "soft": {
+            "n": 256,
+            "correct": 254,
+            "acc": 0.9921875,
+            "pairs": 128,
+            "both": 127,
+            "both_rate": 0.9921875,
+            "flipped": 127
+          },
+          "teacher_direct": {
+            "n": 256,
+            "correct": 256,
+            "acc": 1.0,
+            "pairs": 128,
+            "both": 128,
+            "both_rate": 1.0,
+            "flipped": 128
+          },
+          "v_direct": {
+            "n": 256,
+            "correct": 199,
+            "acc": 0.77734375,
+            "pairs": 128,
+            "both": 84,
+            "both_rate": 0.65625,
+            "flipped": 103
+          },
+          "v_donor": {
+            "n": 256,
+            "correct": 17,
+            "acc": 0.06640625,
+            "pairs": 128,
+            "both": 1,
+            "both_rate": 0.0078125,
+            "flipped": 105
+          }
+        },
+        "direct_minus": {
+          "none": {
+            "delta": 0.9609375,
+            "lo": 0.921875,
+            "hi": 0.9921875,
+            "per_seed": [
+              0.9609375
+            ]
+          },
+          "mean": {
+            "delta": 0.953125,
+            "lo": 0.9140625,
+            "hi": 0.984375,
+            "per_seed": [
+              0.953125
+            ]
+          },
+          "donor": {
+            "delta": 0.9921875,
+            "lo": 0.9765625,
+            "hi": 1.0,
+            "per_seed": [
+              0.9921875
+            ]
+          },
+          "hard": {
+            "delta": 0.1953125,
+            "lo": 0.1328125,
+            "hi": 0.265625,
+            "per_seed": [
+              0.1953125
+            ]
+          },
+          "soft": {
+            "delta": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "per_seed": [
+              0.0
+            ]
+          }
+        },
+        "uses_message": true,
+        "prefer_direct": false,
+        "compatible": true,
+        "follows_twin": {
+          "n": 256,
+          "correct": 254,
+          "acc": 0.9921875,
+          "pairs": 128,
+          "both": 127,
+          "both_rate": 0.9921875,
+          "flipped": 127
+        },
+        "v_follows_twin": {
+          "n": 256,
+          "correct": 197,
+          "acc": 0.76953125,
+          "pairs": 128,
+          "both": 84,
+          "both_rate": 0.65625,
+          "flipped": 105
+        },
+        "fresh": {
+          "n": 256,
+          "correct": 254,
+          "acc": 0.9921875,
+          "pairs": 128,
+          "both": 127,
+          "both_rate": 0.9921875,
+          "flipped": 127,
+          "original_and_changed_correct": 254
+        }
+      },
+      "bypass_p": {
+        "n": 256,
+        "correct": 254,
+        "acc": 0.9921875,
+        "pairs": 128,
+        "both": 127,
+        "both_rate": 0.9921875,
+        "flipped": 127
+      },
+      "bypass_v": {
+        "n": 256,
+        "correct": 199,
+        "acc": 0.77734375,
+        "pairs": 128,
+        "both": 85,
+        "both_rate": 0.6640625,
+        "flipped": 104
+      },
+      "bypass_i": {
+        "n": 256,
+        "correct": 256,
+        "acc": 1.0,
+        "pairs": 128,
+        "both": 128,
+        "both_rate": 1.0,
+        "flipped": 128
+      },
+      "bypass_letters": {
+        "n": 256,
+        "correct": 68,
+        "acc": 0.265625,
+        "pairs": 128,
+        "both": 0,
+        "both_rate": 0.0,
+        "flipped": 3
+      }
+    }
+  },
+  "run_sha256": "6bc3378c26dbd63de8eb3fa98730751d0d94e37371d162e3c911f61f446f7a57"
+}

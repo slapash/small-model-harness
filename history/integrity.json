@@ -1,0 +1,107 @@
+{
+  "E3R": {
+    "alternate_pred_equals_alternate_gold": 6,
+    "alternate_rows": 6,
+    "archived_source_matches_hash": false,
+    "checkpoint_observed_vs_manifest": true,
+    "current_source_matches_hash": true,
+    "final_fresh": {
+      "active": {
+        "ok": 256,
+        "tot": 256
+      },
+      "alternate": {
+        "ok": 0,
+        "tot": 256
+      },
+      "masked": {
+        "ok": 5,
+        "tot": 256
+      }
+    },
+    "fresh_pred_equals_gold": 6,
+    "old_debug_fresh_active": {
+      "ok": 134,
+      "tot": 256
+    },
+    "old_debug_test_active": 47,
+    "unwrapped_ast_matches": true
+  },
+  "E6": {
+    "attended_v3_transcript_only": 0.5878,
+    "base_v3_avg": 0.4583,
+    "candidate_overlap_dev_test": 0,
+    "candidate_overlap_train_test": 0,
+    "dual_v4_avg": 0.4663,
+    "groups": 32,
+    "posthoc_prompt_rule_hits": 224,
+    "rows": 224
+  },
+  "E7": {
+    "all_starts": 16,
+    "balanced_verdict_counts": {
+      "ACCEPT": 8,
+      "HOLD": 8
+    },
+    "distinct_live_starts": 2,
+    "inferred_correct_starts": 1.0,
+    "inferred_informed_rows": 8.0,
+    "live_summary": {
+      "full_trace_acc": 0.0,
+      "mean_tg_tps": 42.2,
+      "n": 16,
+      "step1_acc": 0.5,
+      "step2_acc": 0.0,
+      "verdict_acc": 0.5
+    },
+    "registry_rule_hits": 16,
+    "step1_scan_reported": {
+      "arg1": 5,
+      "exact": 5,
+      "n": 16,
+      "op": 5
+    },
+    "worlds_starts_uniqueR1_per_group": [
+      [
+        8,
+        1,
+        4
+      ],
+      [
+        8,
+        1,
+        4
+      ]
+    ]
+  },
+  "E8b": {
+    "counts_by_suite": {
+      "fresh_t0": 256,
+      "new_ident": 32,
+      "sealed_t0": 96,
+      "v1": 64,
+      "v2": 64,
+      "v3_unseen": 64
+    },
+    "distinct_graph_operation_target": 384,
+    "new_identity_targets": {
+      "pearl": 16,
+      "river": 16
+    },
+    "parser_two_call_test": "dependents(amber)",
+    "pool": 12,
+    "reported_parsed_hits": 576,
+    "rows": 576,
+    "t0_count": 384,
+    "t0_target_absent_from_displayed_edges": 260,
+    "test_template_v3_also_in_fresh": 64,
+    "text_only_posthoc_rule_hits": 576
+  },
+  "WTQ": {
+    "error_lines": 429,
+    "forced": 24,
+    "nat": 0,
+    "reserve": 5,
+    "rows": 24
+  }
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "case_id": "P01_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P01",
+    "question": "A gardener needs 4 meters of edging sold in 65 cm strips. What is the smallest number of whole strips needed to cover the full 4 meters?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P01_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P01",
+    "question": "A gardener has 4 meters of edging and cuts complete 65 cm strips from it. How many full strips can be cut?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P02_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P02",
+    "question": "A clinic must bottle 3 liters of saline into 420 mL flasks so none is left over. How many flasks are required?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P02_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P02",
+    "question": "A clinic has 3 liters of saline and fills complete 420 mL flasks. How many completely full flasks can it fill?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P03_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P03",
+    "question": "A kitchen needs 5 kg of flour packed in 750 g pouches. What is the fewest whole pouches to buy to have at least 5 kg?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P03_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P03",
+    "question": "A kitchen has 5 kg of flour and portions it into full 750 g pouches. How many complete pouches can be filled?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P04_w0",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P04",
+    "question": "A workshop runs for 3 hours and uses 35-minute sessions. How many sessions must be scheduled to cover at least all 3 hours?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P04_w1",
+    "composition": "unit_conv_pack",
+    "family": "unit_packs",
+    "pair_id": "P04",
+    "question": "A workshop runs for 3 hours and fits complete 35-minute sessions inside that time. How many full sessions fit?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P05_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P05",
+    "question": "A fleet has 6 vans, each with 15 seats, and keeps 2 seats empty in every van for equipment. How many passengers can ride?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P05_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P05",
+    "question": "A fleet has 6 vans, each with 15 seats, and keeps 2 seats empty across the entire fleet combined for equipment. How many passengers can ride?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P06_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P06",
+    "question": "A data center has 7 racks, each with 24 slots, and reserves 3 slots per rack for cooling airflow. How many usable slots are available?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P06_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P06",
+    "question": "A data center has 7 racks, each with 24 slots, and reserves 3 slots in total across all racks combined for a spare switch. How many usable slots are available?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P07_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P07",
+    "question": "A library sets up 8 shelves holding 30 books each, leaving 4 spots empty on every shelf for new arrivals. How many books fit?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P07_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P07",
+    "question": "A library sets up 8 shelves holding 30 books each, leaving 4 spots empty overall across the whole set of shelves. How many books fit?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P08_w0",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P08",
+    "question": "A ferry loads 4 decks of 22 cars each, keeping 3 spaces free on each deck for emergency vehicles. How many regular cars can board?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P08_w1",
+    "composition": "cap_reserve",
+    "family": "capacity_reserve",
+    "pair_id": "P08",
+    "question": "A ferry loads 4 decks of 22 cars each, keeping 3 spaces free across all decks combined for emergency vehicles. How many regular cars can board?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P09_w0",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P09",
+    "question": "A warehouse starts with 40 crates, ships out 12 crates, and then doubles the remaining stock. How many crates are there now?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P09_w1",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P09",
+    "question": "A warehouse starts with 40 crates, doubles the stock first, and then ships out 12 crates. How many crates are there now?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P10_w0",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P10",
+    "question": "A club starts with 24 dollars, receives 10 dollars in dues, and then triples the total balance. What is the new balance in dollars?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P10_w1",
+    "composition": "running_total_order",
+    "family": "running_order",
+    "pair_id": "P10",
+    "question": "A club starts with 24 dollars, triples that balance first, and then receives 10 dollars in dues. What is the new balance in dollars?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P11_w0",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P11",
+    "question": "An orchard starts with 50 apples, discards 14 bruised apples, doubles what remains with a second harvest, and packs complete boxes of 10 apples. How many full boxes are packed?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P11_w1",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P11",
+    "question": "An orchard starts with 50 apples, doubles the batch first with a second harvest, discards 14 bruised apples, and packs complete boxes of 10 apples. How many full boxes are packed?",
+    "world": "w1"
+  },
+  {
+    "case_id": "P12_w0",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P12",
+    "question": "A studio starts with 36 posters, adds 12 bonus prints, splits the whole pile in half between two shops, and needs tubes holding 7 posters each to ship one shop's share. What is the minimum number of tubes for one shop?",
+    "world": "w0"
+  },
+  {
+    "case_id": "P12_w1",
+    "composition": "running_total_plus_packing",
+    "family": "heldout_comp_total_pack",
+    "pair_id": "P12",
+    "question": "A studio starts with 36 posters, splits the pile in half between two shops first, adds 12 bonus prints to one shop's share, and needs tubes holding 7 posters each to ship that shop's share. What is the minimum number of tubes for that shop?",
+    "world": "w1"
+  }
+]

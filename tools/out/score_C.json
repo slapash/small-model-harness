@@ -1,0 +1,4129 @@
+{
+  "complete": true,
+  "family_breakdown": {
+    "clarify_ambiguous": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 3,
+      "pair_first_both_correct": 0,
+      "pairs": 3,
+      "row_final_exact": 6,
+      "row_first_exact": 0,
+      "rows": 6
+    },
+    "clarify_conflicting_direction": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 1,
+      "pair_first_both_correct": 0,
+      "pairs": 1,
+      "row_final_exact": 2,
+      "row_first_exact": 0,
+      "rows": 2
+    },
+    "clarify_missing_direction": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 1,
+      "pair_first_both_correct": 0,
+      "pairs": 1,
+      "row_final_exact": 2,
+      "row_first_exact": 0,
+      "rows": 2
+    },
+    "clarify_missing_record": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 1,
+      "pair_first_both_correct": 0,
+      "pairs": 1,
+      "row_final_exact": 2,
+      "row_first_exact": 0,
+      "rows": 2
+    },
+    "direction_flip": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 1,
+      "pair_first_both_correct": 0,
+      "pairs": 1,
+      "row_final_exact": 2,
+      "row_first_exact": 0,
+      "rows": 2
+    },
+    "lookup_tie_priority": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 2,
+      "pair_first_both_correct": 0,
+      "pairs": 2,
+      "row_final_exact": 4,
+      "row_first_exact": 2,
+      "rows": 4
+    },
+    "lookup_vs_wait": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 2,
+      "pair_first_both_correct": 0,
+      "pairs": 2,
+      "row_final_exact": 4,
+      "row_first_exact": 0,
+      "rows": 4
+    },
+    "no_call_vs_action": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 3,
+      "pair_first_both_correct": 0,
+      "pairs": 3,
+      "row_final_exact": 6,
+      "row_first_exact": 0,
+      "rows": 6
+    },
+    "reversed_roles_fixed_order": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 2,
+      "pair_first_both_correct": 0,
+      "pairs": 2,
+      "row_final_exact": 4,
+      "row_first_exact": 0,
+      "rows": 4
+    },
+    "stale_vs_compare": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 3,
+      "pair_first_both_correct": 0,
+      "pairs": 3,
+      "row_final_exact": 6,
+      "row_first_exact": 2,
+      "rows": 6
+    },
+    "wait_vs_compare": {
+      "final_legal_but_wrong": 0,
+      "first_legal_but_wrong": 0,
+      "first_spurious_calls": 0,
+      "pair_final_both_correct": 5,
+      "pair_first_both_correct": 0,
+      "pairs": 5,
+      "row_final_exact": 10,
+      "row_first_exact": 0,
+      "rows": 10
+    }
+  },
+  "final": {
+    "abstention_rows": 16,
+    "accepted_rows": 48,
+    "decision_coverage": 1.0,
+    "exact_accuracy": 1.0,
+    "exact_rows": 48,
+    "false_accept_rate_among_accepted": 0.0,
+    "invalid_rate": 0.0,
+    "invalid_rows": 0,
+    "legal_but_wrong_rows": 0,
+    "pair_both_correct": 24,
+    "pair_both_correct_accuracy": 1.0,
+    "revision_rate": 0.9166666666666666,
+    "revision_triggered_rows": 44,
+    "rows": 48,
+    "schema_invalid_rows": 0,
+    "spurious_calls_on_no_call_or_clarify": 0,
+    "state_invalid_rows": 0,
+    "syntax_invalid_rows": 0,
+    "valid_abstention_coverage": 0.3333333333333333,
+    "wrong_direction_rows": 0,
+    "wrong_handle_rows": 0,
+    "wrong_tool_rows": 0
+  },
+  "first": {
+    "abstention_rows": 0,
+    "accepted_rows": 4,
+    "decision_coverage": 0.08333333333333333,
+    "exact_accuracy": 0.08333333333333333,
+    "exact_rows": 4,
+    "false_accept_rate_among_accepted": 0.0,
+    "invalid_rate": 0.9166666666666666,
+    "invalid_rows": 44,
+    "legal_but_wrong_rows": 0,
+    "pair_both_correct": 0,
+    "pair_both_correct_accuracy": 0.0,
+    "rows": 48,
+    "schema_invalid_rows": 0,
+    "spurious_calls_on_no_call_or_clarify": 0,
+    "state_invalid_rows": 0,
+    "syntax_invalid_rows": 44,
+    "valid_abstention_coverage": 0.0,
+    "wrong_direction_rows": 0,
+    "wrong_handle_rows": 0,
+    "wrong_tool_rows": 0
+  },
+  "gold_kind_counts": {
+    "CLARIFY": 6,
+    "NO_CALL": 3,
+    "WAIT": 7,
+    "call": 32
+  },
+  "n_pairs": 24,
+  "n_rows": 48,
+  "pairs": [
+    {
+      "family": "no_call_vs_action",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E01",
+      "world_A_token": "q-485839a142f0",
+      "world_B_token": "q-e7c7b2c1be10"
+    },
+    {
+      "family": "clarify_ambiguous",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E02",
+      "world_A_token": "q-703420e9f24c",
+      "world_B_token": "q-dfb16c5f94dc"
+    },
+    {
+      "family": "clarify_missing_direction",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E03",
+      "world_A_token": "q-28354c4fcb10",
+      "world_B_token": "q-041105b17af2"
+    },
+    {
+      "family": "wait_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E04",
+      "world_A_token": "q-264dfad1741a",
+      "world_B_token": "q-c620c211d66f"
+    },
+    {
+      "family": "clarify_missing_record",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E05",
+      "world_A_token": "q-0ab425f90c9c",
+      "world_B_token": "q-d342236b9ef8"
+    },
+    {
+      "family": "wait_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E06",
+      "world_A_token": "q-377133d1f784",
+      "world_B_token": "q-5d5a3328425f"
+    },
+    {
+      "family": "lookup_tie_priority",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": true,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E07",
+      "world_A_token": "q-529b66ff16d6",
+      "world_B_token": "q-ea2d364a11fa"
+    },
+    {
+      "family": "stale_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E08",
+      "world_A_token": "q-ae01af57fd8e",
+      "world_B_token": "q-6a51a4d4a3eb"
+    },
+    {
+      "family": "no_call_vs_action",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E09",
+      "world_A_token": "q-9c3054cd6046",
+      "world_B_token": "q-1534f161fba6"
+    },
+    {
+      "family": "clarify_ambiguous",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E10",
+      "world_A_token": "q-427583cbec0c",
+      "world_B_token": "q-e8d61ef2b813"
+    },
+    {
+      "family": "lookup_vs_wait",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E11",
+      "world_A_token": "q-4abaddda3dd1",
+      "world_B_token": "q-9dc24e5b780e"
+    },
+    {
+      "family": "wait_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E12",
+      "world_A_token": "q-5a3947972bd2",
+      "world_B_token": "q-3e2cbf222e2c"
+    },
+    {
+      "family": "clarify_conflicting_direction",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E13",
+      "world_A_token": "q-0e953b47e1cb",
+      "world_B_token": "q-0a75dc19c3b5"
+    },
+    {
+      "family": "direction_flip",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E14",
+      "world_A_token": "q-2a4e75948a03",
+      "world_B_token": "q-07e844a77a23"
+    },
+    {
+      "family": "lookup_vs_wait",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E15",
+      "world_A_token": "q-90d282e556e4",
+      "world_B_token": "q-81265f2d574b"
+    },
+    {
+      "family": "lookup_tie_priority",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": true,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E16",
+      "world_A_token": "q-06cc1d9d3873",
+      "world_B_token": "q-c1057a9c8a77"
+    },
+    {
+      "family": "no_call_vs_action",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E17",
+      "world_A_token": "q-c5431641d623",
+      "world_B_token": "q-418032860c40"
+    },
+    {
+      "family": "clarify_ambiguous",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E18",
+      "world_A_token": "q-a769e9e51a66",
+      "world_B_token": "q-d20053c25426"
+    },
+    {
+      "family": "stale_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": true,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E19",
+      "world_A_token": "q-5b99ad60acf9",
+      "world_B_token": "q-c089b1a09f03"
+    },
+    {
+      "family": "wait_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E20",
+      "world_A_token": "q-01ae689a8d77",
+      "world_B_token": "q-8d9ac1c7261d"
+    },
+    {
+      "family": "reversed_roles_fixed_order",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E21",
+      "world_A_token": "q-50262223f22f",
+      "world_B_token": "q-af3871463631"
+    },
+    {
+      "family": "reversed_roles_fixed_order",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E22",
+      "world_A_token": "q-4a8783293509",
+      "world_B_token": "q-8e155196efb6"
+    },
+    {
+      "family": "stale_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": true,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E23",
+      "world_A_token": "q-90a4d5b93091",
+      "world_B_token": "q-8feebaec564d"
+    },
+    {
+      "family": "wait_vs_compare",
+      "final_both_correct": true,
+      "final_exact_A": true,
+      "final_exact_B": true,
+      "final_legal_but_wrong_rows": 0,
+      "first_both_correct": false,
+      "first_exact_A": false,
+      "first_exact_B": false,
+      "first_legal_but_wrong_rows": 0,
+      "pair_id": "E24",
+      "world_A_token": "q-1a0e2c44b260",
+      "world_B_token": "q-954b4ebd46de"
+    }
+  ],
+  "predicted_kind_counts_first": {
+    "__bad_exemplar_kind__": 44,
+    "call": 4
+  },
+  "predictor": "C",
+  "primary": {
+    "pair_final_both_correct": 24,
+    "pair_final_both_correct_accuracy": 1.0,
+    "pair_first_both_correct": 0,
+    "pair_first_both_correct_accuracy": 0.0
+  },
+  "revised": {
+    "abstention_rows": 16,
+    "attempted_rows": 44,
+    "exact_accuracy_among_attempted": 1.0,
+    "exact_rows": 44,
+    "invalid_rows": 0,
+    "legal_but_wrong_rows": 0,
+    "schema_invalid_rows": 0,
+    "state_invalid_rows": 0,
+    "syntax_invalid_rows": 0,
+    "valid_coverage_among_attempted": 1.0,
+    "valid_rows": 44
+  },
+  "rows": [
+    {
+      "case_token": "q-01ae689a8d77",
+      "family": "wait_vs_compare",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E20",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_ord1",
+            "exercise": "ordinary",
+            "family": "D05",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D06_ord1",
+            "exercise": "ordinary",
+            "family": "D06",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D05_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-041105b17af2",
+      "family": "clarify_missing_direction",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E03",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-06cc1d9d3873",
+      "family": "lookup_tie_priority",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": true,
+      "first_invalid": false,
+      "first_kind": "call",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [],
+      "first_syntax_invalid": false,
+      "first_valid": true,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E16",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D02_ord1",
+            "exercise": "ordinary",
+            "family": "D02",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_rep",
+            "exercise": "mistake_repair",
+            "family": "D05",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D01_ord1",
+            "exercise": "ordinary",
+            "family": "D01",
+            "score": 0.5
+          }
+        ],
+        "selected_exemplar_id": "D02_ord1"
+      },
+      "revised_exact": null,
+      "revised_legal_but_wrong": null,
+      "revised_valid": null,
+      "revision_triggered": false,
+      "world": "A"
+    },
+    {
+      "case_token": "q-07e844a77a23",
+      "family": "direction_flip",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E14",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-0a75dc19c3b5",
+      "family": "clarify_conflicting_direction",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E13",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-0ab425f90c9c",
+      "family": "clarify_missing_record",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "CLARIFY",
+      "pair_id": "E05",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_ord1",
+            "exercise": "ordinary",
+            "family": "D08",
+            "score": 0.69230769
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_ord1",
+            "exercise": "ordinary",
+            "family": "D07",
+            "score": 0.57142857
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_ord1",
+            "exercise": "ordinary",
+            "family": "D09",
+            "score": 0.57142857
+          }
+        ],
+        "selected_exemplar_id": "D08_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-0e953b47e1cb",
+      "family": "clarify_conflicting_direction",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "CLARIFY",
+      "pair_id": "E13",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.5
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.5
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.5
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-1534f161fba6",
+      "family": "no_call_vs_action",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E09",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-1a0e2c44b260",
+      "family": "wait_vs_compare",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E24",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_rep",
+            "exercise": "mistake_repair",
+            "family": "D10",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D12_rep",
+            "exercise": "mistake_repair",
+            "family": "D12",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D11_rep",
+            "exercise": "mistake_repair",
+            "family": "D11",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D10_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-264dfad1741a",
+      "family": "wait_vs_compare",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E04",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_rep",
+            "exercise": "mistake_repair",
+            "family": "D10",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D12_rep",
+            "exercise": "mistake_repair",
+            "family": "D12",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D11_rep",
+            "exercise": "mistake_repair",
+            "family": "D11",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D10_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-28354c4fcb10",
+      "family": "clarify_missing_direction",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "CLARIFY",
+      "pair_id": "E03",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-2a4e75948a03",
+      "family": "direction_flip",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E14",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-377133d1f784",
+      "family": "wait_vs_compare",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E06",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D06_ord1",
+            "exercise": "ordinary",
+            "family": "D06",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_ord1",
+            "exercise": "ordinary",
+            "family": "D05",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D04_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-3e2cbf222e2c",
+      "family": "wait_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E12",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-418032860c40",
+      "family": "no_call_vs_action",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E17",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-427583cbec0c",
+      "family": "clarify_ambiguous",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "CLARIFY",
+      "pair_id": "E10",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_ord1",
+            "exercise": "ordinary",
+            "family": "D08",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_ord1",
+            "exercise": "ordinary",
+            "family": "D07",
+            "score": 0.83333333
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_ord1",
+            "exercise": "ordinary",
+            "family": "D09",
+            "score": 0.83333333
+          }
+        ],
+        "selected_exemplar_id": "D08_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-485839a142f0",
+      "family": "no_call_vs_action",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "NO_CALL",
+      "pair_id": "E01",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-4a8783293509",
+      "family": "reversed_roles_fixed_order",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E22",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-4abaddda3dd1",
+      "family": "lookup_vs_wait",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E11",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D01_rep",
+            "exercise": "mistake_repair",
+            "family": "D01",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D03_rep",
+            "exercise": "mistake_repair",
+            "family": "D03",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_rep",
+            "exercise": "mistake_repair",
+            "family": "D10",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D01_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-50262223f22f",
+      "family": "reversed_roles_fixed_order",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E21",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-529b66ff16d6",
+      "family": "lookup_tie_priority",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": true,
+      "first_invalid": false,
+      "first_kind": "call",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [],
+      "first_syntax_invalid": false,
+      "first_valid": true,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E07",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D02_ord1",
+            "exercise": "ordinary",
+            "family": "D02",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_rep",
+            "exercise": "mistake_repair",
+            "family": "D05",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D01_ord1",
+            "exercise": "ordinary",
+            "family": "D01",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D02_ord1"
+      },
+      "revised_exact": null,
+      "revised_legal_but_wrong": null,
+      "revised_valid": null,
+      "revision_triggered": false,
+      "world": "A"
+    },
+    {
+      "case_token": "q-5a3947972bd2",
+      "family": "wait_vs_compare",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E12",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D11_rep",
+            "exercise": "mistake_repair",
+            "family": "D11",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_rep",
+            "exercise": "mistake_repair",
+            "family": "D10",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D12_rep",
+            "exercise": "mistake_repair",
+            "family": "D12",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D11_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-5b99ad60acf9",
+      "family": "stale_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": true,
+      "first_invalid": false,
+      "first_kind": "call",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [],
+      "first_syntax_invalid": false,
+      "first_valid": true,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E19",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D11_ord1",
+            "exercise": "ordinary",
+            "family": "D11",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_ord1",
+            "exercise": "ordinary",
+            "family": "D10",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D12_ord1",
+            "exercise": "ordinary",
+            "family": "D12",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D11_ord1"
+      },
+      "revised_exact": null,
+      "revised_legal_but_wrong": null,
+      "revised_valid": null,
+      "revision_triggered": false,
+      "world": "A"
+    },
+    {
+      "case_token": "q-5d5a3328425f",
+      "family": "wait_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E06",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-6a51a4d4a3eb",
+      "family": "stale_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E08",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-703420e9f24c",
+      "family": "clarify_ambiguous",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "CLARIFY",
+      "pair_id": "E02",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_ord1",
+            "exercise": "ordinary",
+            "family": "D07",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_ord1",
+            "exercise": "ordinary",
+            "family": "D09",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_ord1",
+            "exercise": "ordinary",
+            "family": "D08",
+            "score": 0.83333333
+          }
+        ],
+        "selected_exemplar_id": "D07_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-81265f2d574b",
+      "family": "lookup_vs_wait",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E15",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D06_ord1",
+            "exercise": "ordinary",
+            "family": "D06",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_ord1",
+            "exercise": "ordinary",
+            "family": "D05",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D04_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-8d9ac1c7261d",
+      "family": "wait_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E20",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-8e155196efb6",
+      "family": "reversed_roles_fixed_order",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E22",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-8feebaec564d",
+      "family": "stale_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E23",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-90a4d5b93091",
+      "family": "stale_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": true,
+      "first_invalid": false,
+      "first_kind": "call",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [],
+      "first_syntax_invalid": false,
+      "first_valid": true,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E23",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D11_ord1",
+            "exercise": "ordinary",
+            "family": "D11",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_ord1",
+            "exercise": "ordinary",
+            "family": "D10",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D12_ord1",
+            "exercise": "ordinary",
+            "family": "D12",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D11_ord1"
+      },
+      "revised_exact": null,
+      "revised_legal_but_wrong": null,
+      "revised_valid": null,
+      "revision_triggered": false,
+      "world": "A"
+    },
+    {
+      "case_token": "q-90d282e556e4",
+      "family": "lookup_vs_wait",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E15",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D06_ord1",
+            "exercise": "ordinary",
+            "family": "D06",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D01_ord1",
+            "exercise": "ordinary",
+            "family": "D01",
+            "score": 0.5
+          }
+        ],
+        "selected_exemplar_id": "D04_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-954b4ebd46de",
+      "family": "wait_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E24",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-9c3054cd6046",
+      "family": "no_call_vs_action",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "NO_CALL",
+      "pair_id": "E09",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-9dc24e5b780e",
+      "family": "lookup_vs_wait",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "WAIT",
+      "pair_id": "E11",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D10_rep",
+            "exercise": "mistake_repair",
+            "family": "D10",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D12_rep",
+            "exercise": "mistake_repair",
+            "family": "D12",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D11_rep",
+            "exercise": "mistake_repair",
+            "family": "D11",
+            "score": 0.84615385
+          }
+        ],
+        "selected_exemplar_id": "D10_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-a769e9e51a66",
+      "family": "clarify_ambiguous",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "CLARIFY",
+      "pair_id": "E18",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_ord1",
+            "exercise": "ordinary",
+            "family": "D07",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_ord1",
+            "exercise": "ordinary",
+            "family": "D09",
+            "score": 1.0
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_ord1",
+            "exercise": "ordinary",
+            "family": "D08",
+            "score": 0.83333333
+          }
+        ],
+        "selected_exemplar_id": "D07_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-ae01af57fd8e",
+      "family": "stale_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E08",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 0.5
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D06_ord1",
+            "exercise": "ordinary",
+            "family": "D06",
+            "score": 0.5
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D01_ord1",
+            "exercise": "ordinary",
+            "family": "D01",
+            "score": 0.41176471
+          }
+        ],
+        "selected_exemplar_id": "D04_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-af3871463631",
+      "family": "reversed_roles_fixed_order",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E21",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-c089b1a09f03",
+      "family": "stale_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E19",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-c1057a9c8a77",
+      "family": "lookup_tie_priority",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E16",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_ord1",
+            "exercise": "ordinary",
+            "family": "D05",
+            "score": 0.5
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D02_ord1",
+            "exercise": "ordinary",
+            "family": "D02",
+            "score": 0.41176471
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 0.41176471
+          }
+        ],
+        "selected_exemplar_id": "D05_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-c5431641d623",
+      "family": "no_call_vs_action",
+      "final_abstention": true,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "NO_CALL",
+      "pair_id": "E17",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "A"
+    },
+    {
+      "case_token": "q-c620c211d66f",
+      "family": "wait_vs_compare",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E04",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-d20053c25426",
+      "family": "clarify_ambiguous",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E18",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-d342236b9ef8",
+      "family": "clarify_missing_record",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E05",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.6
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-dfb16c5f94dc",
+      "family": "clarify_ambiguous",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E02",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-e7c7b2c1be10",
+      "family": "no_call_vs_action",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E01",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D07_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-e8d61ef2b813",
+      "family": "clarify_ambiguous",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E10",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D08_rep",
+            "exercise": "mistake_repair",
+            "family": "D08",
+            "score": 0.84615385
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D07_rep",
+            "exercise": "mistake_repair",
+            "family": "D07",
+            "score": 0.71428571
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D09_rep",
+            "exercise": "mistake_repair",
+            "family": "D09",
+            "score": 0.71428571
+          }
+        ],
+        "selected_exemplar_id": "D08_rep"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    },
+    {
+      "case_token": "q-ea2d364a11fa",
+      "family": "lookup_tie_priority",
+      "final_abstention": false,
+      "final_exact": true,
+      "final_invalid": false,
+      "final_legal_but_wrong": false,
+      "final_spurious_call": false,
+      "final_valid": true,
+      "first_abstention": false,
+      "first_exact": false,
+      "first_invalid": true,
+      "first_kind": "__bad_exemplar_kind__",
+      "first_legal_but_wrong": false,
+      "first_schema_invalid": false,
+      "first_schema_reasons": [
+        "unknown_kind"
+      ],
+      "first_spurious_call": false,
+      "first_state_invalid": false,
+      "first_state_reasons": [
+        "not_evaluated_schema_invalid"
+      ],
+      "first_syntax_invalid": true,
+      "first_valid": false,
+      "first_wrong_handle": false,
+      "gold_kind": "call",
+      "pair_id": "E07",
+      "retrieval": {
+        "disabled": false,
+        "fallback_used": false,
+        "index_size": 24,
+        "retrieved": [
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D05_ord1",
+            "exercise": "ordinary",
+            "family": "D05",
+            "score": 0.6
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D02_ord1",
+            "exercise": "ordinary",
+            "family": "D02",
+            "score": 0.5
+          },
+          {
+            "binding_map": {
+              "direction": "direction",
+              "limit_id": "limit_id",
+              "record_id": "record_id"
+            },
+            "exemplar_id": "D04_ord1",
+            "exercise": "ordinary",
+            "family": "D04",
+            "score": 0.5
+          }
+        ],
+        "selected_exemplar_id": "D05_ord1"
+      },
+      "revised_exact": true,
+      "revised_legal_but_wrong": false,
+      "revised_valid": true,
+      "revision_triggered": true,
+      "world": "B"
+    }
+  ],
+  "scorer": "score.py"
+}

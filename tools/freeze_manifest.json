@@ -1,0 +1,42 @@
+{
+  "count": 28,
+  "experiment_id": "LFM3-B3-T-1229",
+  "files": {
+    "PROTOCOL.md": "1b1fcefb69fe553a0f5d0de91f5c8ffe69abf13a180b8b34cd0d7a9d9c8e1652",
+    "data/dev_smoke_gold.jsonl": "f045d6063cc6c383342e8335e614d032a556b83b78bdb01a5723ed6796bb41eb",
+    "data/dev_smoke_inputs.jsonl": "d7fd84f7f9b4b214ed95bb1439ffcc43389db5d8fb0d8a864420d50dfcc47f4b",
+    "data/donor_gold.jsonl": "74c8c5a06d0ec17dcd0d475a1361b089ceb9f8f2e9c8dcda24793a5521e2f52a",
+    "data/donors_public.jsonl": "f92bb5761a3becb6685f0a189388004d8d5ed25fb6f92fa9d5a342d7ffdc3b2f",
+    "data/gold.jsonl": "afd8db268bb94358cc15a22eca6b1e0ce7b00d98a9ff361a3ee02e1a0d4a2f95",
+    "data/index_B.jsonl": "872712a73188c6fc1b1305de844b862060e47b8b00fd13215b6f789562d0b32c",
+    "data/index_C.jsonl": "2cc3b07709677158e95903c7ed645143a79c5620895643a465d7e9641876596c",
+    "data/index_D.jsonl": "1922fe7f9634abd8b8f4d726fb2728fde3da94c753d88365a52d56c7b710a802",
+    "data/index_stats.json": "cb01a9b9d18dc43ad449ab6ff3732fee2abea21cd1be892b3af242d49b3f955a",
+    "data/prep_checks.json": "580911330148e3c4a4f37d23b4f4a1cf440371e61cc7acbf1b38a47fbd42a9c8",
+    "data/public_inputs.jsonl": "c205fd64f93414818c2db578fd82e5cbd863332476436b5a1af6f6ca4324143e",
+    "data/split_manifest.json": "b7e305d9124d74fba3cfb08ad167dbc9bad94a0c60593952e3d3e5caf470e89a",
+    "evaluate.py": "d7f23ac8247bb2903007771755e7e297ec658ae6841238aff0990d52f618d274",
+    "experiment_config.json": "6c39429317d166f5c135414e4eecf9e2419736b18c4aa98c569cf2c5891c4230",
+    "generate.py": "74cf2fe1039fe7eece6b1cfe675512fe018ffd4daa30fcfd5b35a37bf4cdb372",
+    "model_ready/dev_smoke_gold.jsonl": "f045d6063cc6c383342e8335e614d032a556b83b78bdb01a5723ed6796bb41eb",
+    "model_ready/dev_smoke_prompts.jsonl": "54834e1b9210124b4ad3276f5e3a18a51b79a321b6ca3f605e261368bcd5c7d6",
+    "model_ready/donor_gold.jsonl": "fb6e1e248a3717e274dc7e72f9612eae2407a816eb10bc5e63944921f75811e8",
+    "model_ready/donor_prompts.jsonl": "e55607d09c32a726bcc3ff12b2f76d595134913ab42795e8b5fc744582b743d1",
+    "model_ready/gold.jsonl": "bd147a8f42b3d1a2348bf1a7ecd84081671b98affd50d4540f444049880d727f",
+    "model_ready/prompts.jsonl": "47291da672019404d0bd1b5d2af6442e36159c425c01a5d35aa971d5879f9890",
+    "oracle.py": "9e4de58358b7e80ca6bffb6be9dd0b53bfbaad652f206e755fd6305917fcc734",
+    "policies.py": "fc91a59b49b7ce8b277f1f52c1617a7d0379ad32a79643fd371ee0ea1bda705a",
+    "public.py": "40cb82fba178f91f47da335dab95a0ff36b5fc3e7f6d0edd04b8ef257d736d56",
+    "score.py": "663c8f9a0788fbddf1190a5db374ea9dbdbc3d493a9fef4ab456c91ce3a98ed7",
+    "test_b3.py": "9d3e5786d39d6aced5390ee07c3901fc5daf54ba6133bb3d3102779b86cde915",
+    "verify_replay.py": "d10361a906f66debeb09cb85cfc8d7f37687a2f7057783ebc771831941df70ba"
+  },
+  "frozen_at_utc": "2026-12-29T01:37:57.212887+00:00",
+  "hash_algorithm": "sha256",
+  "note": "Held-out evaluation outputs (out/raw.jsonl, out/score_*.json, out/metrics.json) are not in the manifest and are generated only after this manifest exists and is verified by evaluate.py.",
+  "publication": {
+    "description": "Public manifest. Only PROTOCOL.md redacted and annotated; 27 unchanged frozen hashes. Outputs are not inputs.",
+    "original_protocol_sha256": "4fae80345f1a324d9bf4f15d70cbd849338a7f8d48d1545f5fcaeb1d8e61fb80",
+    "original_manifest_sha256": "69f52e33850852e6020e0e881a7cb1b72b84217462908cc6e6fabf81a83ef268"
+  }
+}

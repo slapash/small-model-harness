@@ -1,0 +1,10 @@
+{
+  "weight_hashes": {
+    "r1_best_reader.pt_sha256": "a314fd68abd1831465e546d34064bdfcb38783a090f986fd4bd04a8f1cdd0b23",
+    "expected_sha256": "a314fd68abd1831465e546d34064bdfcb38783a090f986fd4bd04a8f1cdd0b23",
+    "model_gguf_sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"
+  },
+  "fresh_code_sha256": "ac9ca04f3bb7e438387d576aa329d71a584970c9e6b595a5ca121cd16aed3e45",
+  "run_reader_sha256": "dac99011ca5d75455b71fcee41251eb1bdc3fa557bcf3fa4dda2c9530cd0feb7",
+  "n_rows_expected": 100
+}

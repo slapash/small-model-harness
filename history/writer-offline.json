@@ -1,0 +1,35 @@
+{
+  "hashes": {
+    "original": {
+      "n": 83,
+      "mismatch": []
+    },
+    "rebuilt": {
+      "n": 22,
+      "mismatch": []
+    }
+  },
+  "graph_pairs": 48,
+  "key_pairs": 48,
+  "tests_passed": 59,
+  "model_gate": "blocked",
+  "exit_codes": {
+    "check_inputs.py": 0,
+    "frozen_eval.py --build-only": 0,
+    "-m unittest -q test_write test_repairs test_h0": 0,
+    "scorer.py --pred /dev/null": 2,
+    "preflight_model.py --model": 3,
+    "frozen_eval.py --run": 3,
+    "kv_cross.py --check-gate-only": 2,
+    "trace.py --check-gates": 2,
+    "smoke_runtime.py --check": 0,
+    "scorer.py --pred /dev/null --out empty.json": 1
+  },
+  "input_checks": {
+    "status": "offline_pass",
+    "ok": true,
+    "n_checks": 26,
+    "n_failed": 0,
+    "failed": []
+  }
+}

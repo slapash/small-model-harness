@@ -1,0 +1,329 @@
+{
+  "description": "Selected test-split counts by task and summed across tasks. bus = live replies, off = no replies, wrong = mismatched specialist. Training seeds are not independent test sets.",
+  "runs": [
+    {
+      "seed": 17,
+      "design": {
+        "blind": 242,
+        "blind_both": 0,
+        "episodes": 1024,
+        "formats": 1,
+        "rules": 1024
+      },
+      "by_task": {
+        "coding": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 0
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 62
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 62
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        },
+        "extraction": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 5
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 69
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 62
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        },
+        "logic": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 0
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 61
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 63
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        },
+        "verification": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 3
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 67
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 60
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        }
+      },
+      "totals": {
+        "frozen_bus": {
+          "n": 1024,
+          "correct": 8
+        },
+        "frozen_off": {
+          "n": 1024,
+          "correct": 0
+        },
+        "shared_bus": {
+          "n": 1024,
+          "correct": 1024
+        },
+        "shared_off": {
+          "n": 1024,
+          "correct": 259
+        },
+        "specialist_bus": {
+          "n": 1024,
+          "correct": 1024
+        },
+        "specialist_off": {
+          "n": 1024,
+          "correct": 247
+        },
+        "wrong_bus": {
+          "n": 1024,
+          "correct": 1024
+        }
+      }
+    },
+    {
+      "seed": 41,
+      "design": {
+        "blind": 242,
+        "blind_both": 0,
+        "episodes": 1024,
+        "formats": 1,
+        "rules": 1024
+      },
+      "by_task": {
+        "coding": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 0
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 62
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 62
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        },
+        "extraction": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 5
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 69
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 62
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        },
+        "logic": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 0
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 61
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 44
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        },
+        "verification": {
+          "frozen_bus": {
+            "n": 256,
+            "correct": 3
+          },
+          "frozen_off": {
+            "n": 256,
+            "correct": 0
+          },
+          "shared_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "shared_off": {
+            "n": 256,
+            "correct": 67
+          },
+          "specialist_bus": {
+            "n": 256,
+            "correct": 256
+          },
+          "specialist_off": {
+            "n": 256,
+            "correct": 58
+          },
+          "wrong_bus": {
+            "n": 256,
+            "correct": 256
+          }
+        }
+      },
+      "totals": {
+        "frozen_bus": {
+          "n": 1024,
+          "correct": 8
+        },
+        "frozen_off": {
+          "n": 1024,
+          "correct": 0
+        },
+        "shared_bus": {
+          "n": 1024,
+          "correct": 1024
+        },
+        "shared_off": {
+          "n": 1024,
+          "correct": 259
+        },
+        "specialist_bus": {
+          "n": 1024,
+          "correct": 1024
+        },
+        "specialist_off": {
+          "n": 1024,
+          "correct": 226
+        },
+        "wrong_bus": {
+          "n": 1024,
+          "correct": 1024
+        }
+      }
+    }
+  ]
+}

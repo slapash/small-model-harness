@@ -1,0 +1,72 @@
+{
+  "pass": false,
+  "checks": {
+    "replay": true,
+    "registry": false,
+    "above_shuffled": true,
+    "no_spurious": false
+  },
+  "replay": {
+    "n": 4,
+    "exact": 20,
+    "triples": 4,
+    "reach_pairs": 4,
+    "all_five": 4,
+    "spurious_calls": 0
+  },
+  "fresh": {
+    "n": 16,
+    "exact": 46,
+    "triples": 1,
+    "reach_pairs": 11,
+    "all_five": 1,
+    "spurious_calls": 22
+  },
+  "shuffled": {
+    "n": 16,
+    "exact": 12,
+    "triples": 0,
+    "reach_pairs": 0,
+    "all_five": 0,
+    "spurious_calls": 22
+  },
+  "baselines": {
+    "text": {
+      "n": 16,
+      "exact": 80,
+      "triples": 16,
+      "reach_pairs": 16,
+      "all_five": 16,
+      "spurious_calls": 0
+    },
+    "strict": {
+      "n": 16,
+      "exact": 27,
+      "triples": 0,
+      "reach_pairs": 11,
+      "all_five": 0,
+      "spurious_calls": 0
+    },
+    "position": {
+      "n": 16,
+      "exact": 32,
+      "triples": 0,
+      "reach_pairs": 0,
+      "all_five": 0,
+      "spurious_calls": 32
+    },
+    "constant": {
+      "n": 16,
+      "exact": 16,
+      "triples": 0,
+      "reach_pairs": 0,
+      "all_five": 0,
+      "spurious_calls": 0
+    }
+  },
+  "wiring": {
+    "simulated_calls": 72,
+    "correct_lookups_both": 14,
+    "spurious_lookups": 22
+  }
+}

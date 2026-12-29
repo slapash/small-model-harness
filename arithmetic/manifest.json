@@ -1,0 +1,30 @@
+{
+  "experiment": "LFM3-B3-M-1229",
+  "model_path": "LFM3-1.7B-QAD-Q4_0.gguf",
+  "model_sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+  "server_binary": "llama-server",
+  "server_flags": "-ngl 99 -np 1 -c 8192 -t 4 --no-webui --jinja --reasoning off -fa on --alias b3-math",
+  "decoding": {
+    "temperature": 0.0,
+    "top_k": 1,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 160
+  },
+  "bcd_token_check": {
+    "B": 450,
+    "C": 456,
+    "D": 456
+  },
+  "bcd_token_diff_pct": 1.33,
+  "total_smoke_calls": 3,
+  "total_measured_calls": 120,
+  "elapsed_measured_s": 714.58,
+  "frozen_file_hashes": {
+    "questions.json": "a0bf93711803a937a96377683757f54d26abad4c742082f16a32a7300b9299fc",
+    "keys.json": "57bcb115d32e7821e80c9cbb25fb1bdfd9bef1b0d07644d8d806d24a9fe3e3ef",
+    "donors.json": "955b38bc5d8e531a4805c780801d4270f178d932f3c539aeb237a47a61579301",
+    "smoke.json": "97857370fa2e93a4fe593568cfbb971e8a11b7225cefe46ccbc165a973be9914"
+  },
+  "raw_jsonl_sha256": "1bdeb95b4803d68d73e1d463d5e27c6042009c1d808cb5282661b294184677be"
+}

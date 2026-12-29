@@ -1,0 +1,10 @@
+--- a/generate.py
++++ b/generate.py
+@@ -494,6 +494,7 @@
+     else:
+         entry["tool_operation"] = None
+         entry["tool_param_roles"] = []
++        entry["kind"] = "non_call"
+         entry["non_call"] = action["kind"]
+     if exercise == "mistake_repair":
+         entry["mistake_action"] = mistake_action

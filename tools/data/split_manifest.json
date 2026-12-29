@@ -1,0 +1,278 @@
+{
+  "data_seed": 20261229,
+  "dev_smoke_case_count": 6,
+  "dev_smoke_families": [
+    "lookup_missing",
+    "wait_pending",
+    "compare_ready",
+    "no_call",
+    "clarify_ambiguous",
+    "stale_lookup"
+  ],
+  "donor_families": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12"
+  ],
+  "donor_family_count": 12,
+  "eval_pair_count": 24,
+  "eval_scenarios": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+  ],
+  "eval_state_count": 48,
+  "overlap_checks": [
+    {
+      "alias_overlap": 0,
+      "id_overlap": 0,
+      "masked_template_overlap": 0,
+      "normalized_prompt_overlap": 0,
+      "pair": [
+        "eval",
+        "donor"
+      ]
+    },
+    {
+      "alias_overlap": 0,
+      "id_overlap": 0,
+      "masked_template_overlap": 0,
+      "normalized_prompt_overlap": 0,
+      "pair": [
+        "eval",
+        "dev"
+      ]
+    },
+    {
+      "alias_overlap": 0,
+      "id_overlap": 0,
+      "masked_template_overlap": 0,
+      "normalized_prompt_overlap": 0,
+      "pair": [
+        "donor",
+        "dev"
+      ]
+    }
+  ],
+  "pair_toggle_checks": [
+    {
+      "changed_spec_fields": [
+        "closure"
+      ],
+      "pair_id": "E01",
+      "toggle_field": "closure"
+    },
+    {
+      "changed_spec_fields": [
+        "ambiguity"
+      ],
+      "pair_id": "E02",
+      "toggle_field": "ambiguity"
+    },
+    {
+      "changed_spec_fields": [
+        "missing_direction"
+      ],
+      "pair_id": "E03",
+      "toggle_field": "missing_direction"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E04",
+      "toggle_field": "r_status"
+    },
+    {
+      "changed_spec_fields": [
+        "missing_record"
+      ],
+      "pair_id": "E05",
+      "toggle_field": "missing_record"
+    },
+    {
+      "changed_spec_fields": [
+        "l_status"
+      ],
+      "pair_id": "E06",
+      "toggle_field": "l_status"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E07",
+      "toggle_field": "r_status"
+    },
+    {
+      "changed_spec_fields": [
+        "l_status"
+      ],
+      "pair_id": "E08",
+      "toggle_field": "l_status"
+    },
+    {
+      "changed_spec_fields": [
+        "closure"
+      ],
+      "pair_id": "E09",
+      "toggle_field": "closure"
+    },
+    {
+      "changed_spec_fields": [
+        "ambiguity"
+      ],
+      "pair_id": "E10",
+      "toggle_field": "ambiguity"
+    },
+    {
+      "changed_spec_fields": [
+        "l_status"
+      ],
+      "pair_id": "E11",
+      "toggle_field": "l_status"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E12",
+      "toggle_field": "r_status"
+    },
+    {
+      "changed_spec_fields": [
+        "conflict_direction"
+      ],
+      "pair_id": "E13",
+      "toggle_field": "conflict_direction"
+    },
+    {
+      "changed_spec_fields": [
+        "direction"
+      ],
+      "pair_id": "E14",
+      "toggle_field": "direction"
+    },
+    {
+      "changed_spec_fields": [
+        "l_status"
+      ],
+      "pair_id": "E15",
+      "toggle_field": "l_status"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E16",
+      "toggle_field": "r_status"
+    },
+    {
+      "changed_spec_fields": [
+        "closure"
+      ],
+      "pair_id": "E17",
+      "toggle_field": "closure"
+    },
+    {
+      "changed_spec_fields": [
+        "ambiguity"
+      ],
+      "pair_id": "E18",
+      "toggle_field": "ambiguity"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E19",
+      "toggle_field": "r_status"
+    },
+    {
+      "changed_spec_fields": [
+        "l_status"
+      ],
+      "pair_id": "E20",
+      "toggle_field": "l_status"
+    },
+    {
+      "changed_spec_fields": [
+        "role_swap"
+      ],
+      "pair_id": "E21",
+      "toggle_field": "role_swap"
+    },
+    {
+      "changed_spec_fields": [
+        "role_swap"
+      ],
+      "pair_id": "E22",
+      "toggle_field": "role_swap"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E23",
+      "toggle_field": "r_status"
+    },
+    {
+      "changed_spec_fields": [
+        "r_status"
+      ],
+      "pair_id": "E24",
+      "toggle_field": "r_status"
+    }
+  ],
+  "pairs_with_no_call_or_clarify_world": 9,
+  "source_family_budget_max": 48,
+  "source_family_count": 42,
+  "split_seed": 2026122901,
+  "templates": {
+    "dev": [
+      "DEV_T"
+    ],
+    "donor": [
+      "DT_A",
+      "DT_B",
+      "DT_C",
+      "DT_D"
+    ],
+    "eval": [
+      "EV_T1",
+      "EV_T2",
+      "EV_T3",
+      "EV_T4"
+    ]
+  }
+}

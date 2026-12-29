@@ -1,0 +1,48 @@
+{"case_token": "q-8d9ac1c7261d", "gold": {"args": ["B-41", "M-61", "below"], "kind": "call", "tool": "judge_box_against_rule"}}
+{"case_token": "q-954b4ebd46de", "gold": {"args": ["B-41", "M-61", "above"], "kind": "call", "tool": "judge_box_against_rule"}}
+{"case_token": "q-d342236b9ef8", "gold": {"args": ["B-41", "M-61", "below"], "kind": "call", "tool": "judge_box_against_rule"}}
+{"case_token": "q-529b66ff16d6", "gold": {"args": ["S-101"], "kind": "call", "tool": "draw_sample_meta"}}
+{"case_token": "q-28354c4fcb10", "gold": {"kind": "CLARIFY"}}
+{"case_token": "q-dfb16c5f94dc", "gold": {"args": ["S-101", "P-201", "above"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-4a8783293509", "gold": {"args": ["S-101", "P-201", "below"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-9dc24e5b780e", "gold": {"kind": "WAIT"}}
+{"case_token": "q-50262223f22f", "gold": {"args": ["L-71", "G-81", "above"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-c5431641d623", "gold": {"kind": "NO_CALL"}}
+{"case_token": "q-c1057a9c8a77", "gold": {"args": ["M-61"], "kind": "call", "tool": "fetch_manifest_rule"}}
+{"case_token": "q-485839a142f0", "gold": {"kind": "NO_CALL"}}
+{"case_token": "q-d20053c25426", "gold": {"args": ["L-71", "G-81", "above"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-0ab425f90c9c", "gold": {"kind": "CLARIFY"}}
+{"case_token": "q-e8d61ef2b813", "gold": {"args": ["B-41", "M-61", "below"], "kind": "call", "tool": "judge_box_against_rule"}}
+{"case_token": "q-ae01af57fd8e", "gold": {"args": ["G-81"], "kind": "call", "tool": "load_grade_spec"}}
+{"case_token": "q-9c3054cd6046", "gold": {"kind": "NO_CALL"}}
+{"case_token": "q-8e155196efb6", "gold": {"args": ["S-102", "P-202", "below"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-377133d1f784", "gold": {"kind": "WAIT"}}
+{"case_token": "q-07e844a77a23", "gold": {"args": ["S-101", "P-201", "below"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-90d282e556e4", "gold": {"args": ["M-61"], "kind": "call", "tool": "fetch_manifest_rule"}}
+{"case_token": "q-5d5a3328425f", "gold": {"args": ["B-41", "M-61", "above"], "kind": "call", "tool": "judge_box_against_rule"}}
+{"case_token": "q-81265f2d574b", "gold": {"kind": "WAIT"}}
+{"case_token": "q-ea2d364a11fa", "gold": {"args": ["P-201"], "kind": "call", "tool": "read_panel_rule"}}
+{"case_token": "q-01ae689a8d77", "gold": {"kind": "WAIT"}}
+{"case_token": "q-2a4e75948a03", "gold": {"args": ["S-101", "P-201", "above"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-06cc1d9d3873", "gold": {"args": ["B-41"], "kind": "call", "tool": "inspect_box"}}
+{"case_token": "q-1a0e2c44b260", "gold": {"kind": "WAIT"}}
+{"case_token": "q-6a51a4d4a3eb", "gold": {"args": ["L-71", "G-81", "above"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-703420e9f24c", "gold": {"kind": "CLARIFY"}}
+{"case_token": "q-a769e9e51a66", "gold": {"kind": "CLARIFY"}}
+{"case_token": "q-c089b1a09f03", "gold": {"args": ["S-101", "P-201", "below"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-af3871463631", "gold": {"args": ["L-72", "G-82", "above"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-90a4d5b93091", "gold": {"args": ["L-71"], "kind": "call", "tool": "scan_lot"}}
+{"case_token": "q-4abaddda3dd1", "gold": {"args": ["P-201"], "kind": "call", "tool": "read_panel_rule"}}
+{"case_token": "q-041105b17af2", "gold": {"args": ["L-71", "G-81", "below"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-c620c211d66f", "gold": {"args": ["S-101", "P-201", "above"], "kind": "call", "tool": "assess_sample"}}
+{"case_token": "q-8feebaec564d", "gold": {"args": ["L-71", "G-81", "below"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-0a75dc19c3b5", "gold": {"args": ["L-71", "G-81", "above"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-0e953b47e1cb", "gold": {"kind": "CLARIFY"}}
+{"case_token": "q-418032860c40", "gold": {"args": ["L-71", "G-81", "below"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-1534f161fba6", "gold": {"args": ["B-41", "M-61", "above"], "kind": "call", "tool": "judge_box_against_rule"}}
+{"case_token": "q-3e2cbf222e2c", "gold": {"args": ["L-71", "G-81", "below"], "kind": "call", "tool": "evaluate_lot_grade"}}
+{"case_token": "q-264dfad1741a", "gold": {"kind": "WAIT"}}
+{"case_token": "q-5a3947972bd2", "gold": {"kind": "WAIT"}}
+{"case_token": "q-5b99ad60acf9", "gold": {"args": ["S-101"], "kind": "call", "tool": "draw_sample_meta"}}
+{"case_token": "q-427583cbec0c", "gold": {"kind": "CLARIFY"}}
+{"case_token": "q-e7c7b2c1be10", "gold": {"args": ["S-101", "P-201", "above"], "kind": "call", "tool": "assess_sample"}}

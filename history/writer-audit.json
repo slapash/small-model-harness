@@ -1,0 +1,122 @@
+{
+  "baseline": {
+    "constant": {
+      "all8": [
+        0,
+        16
+      ],
+      "goal": [
+        0,
+        64
+      ],
+      "key": [
+        0,
+        64
+      ],
+      "map": [
+        0,
+        64
+      ],
+      "strict": [
+        8,
+        128
+      ]
+    },
+    "copy_key": {
+      "all8": [
+        0,
+        16
+      ],
+      "goal": [
+        0,
+        64
+      ],
+      "key": [
+        0,
+        64
+      ],
+      "map": [
+        0,
+        64
+      ],
+      "strict": [
+        0,
+        128
+      ]
+    },
+    "text_rule": {
+      "all8": [
+        16,
+        16
+      ],
+      "goal": [
+        64,
+        64
+      ],
+      "key": [
+        64,
+        64
+      ],
+      "map": [
+        64,
+        64
+      ],
+      "strict": [
+        128,
+        128
+      ]
+    }
+  },
+  "trace_design": {
+    "argument": {
+      "alternative_label_changed_rows": 128,
+      "conflicting_inputs": 32,
+      "deterministic_max_correct": 32
+    },
+    "fp32_matrix_bytes": 65537024004,
+    "key": {
+      "alternative_label_changed_rows": 128,
+      "conflicting_inputs": 32,
+      "deterministic_max_correct": 32
+    },
+    "matrix_GiB": 61.036,
+    "train_groups": 8,
+    "train_rows": 64,
+    "unique_masked_train_inputs": 32,
+    "unique_visible_train_inputs": 64,
+    "vocab_size": 128000
+  },
+  "fixture": {
+    "bank_prompts": 64,
+    "cases": 128,
+    "groups": 16,
+    "shared_input_match": true,
+    "text_prompts": 128
+  },
+  "contract": {
+    "hf_runtime_defines_patch_attention": false,
+    "returned_keys": [
+      "raw_text",
+      "token_ids",
+      "n_new_tokens",
+      "stop_reason",
+      "cap",
+      "stage_input_sha256",
+      "latency_s",
+      "prefill_s",
+      "time_to_first_token_s",
+      "decode_s"
+    ],
+    "unpack_2_at": [
+      109,
+      114,
+      126,
+      135,
+      174,
+      178,
+      221,
+      223
+    ],
+    "unpacking_shape_check": "too many values to unpack (expected 2, got 10)"
+  }
+}

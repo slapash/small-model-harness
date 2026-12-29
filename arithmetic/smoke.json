@@ -1,0 +1,17 @@
+[
+  {
+    "answer": 3,
+    "case_id": "smoke_0",
+    "question": "A runner drinks 2 liters of water from 600 mL bottles. How many complete bottles can be filled?"
+  },
+  {
+    "answer": 57,
+    "case_id": "smoke_1",
+    "question": "A bus company has 3 buses with 20 seats each and reserves 1 seat on every bus for a guide. How many seats are left?"
+  },
+  {
+    "answer": 16,
+    "case_id": "smoke_2",
+    "question": "A jar has 10 marbles, doubles to twice as many, and then loses 4 marbles. How many marbles remain?"
+  }
+]

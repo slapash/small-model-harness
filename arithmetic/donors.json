@@ -1,0 +1,38 @@
+[
+  {
+    "answer": 8,
+    "bad_answer": 7,
+    "clean_solution": "Convert 3 meters to centimeters: 3 * 100 = 300 cm.\nEach roll has 40 cm. Divide: 300 / 40 = 7.5 rolls.\nSince 7 rolls give only 280 cm, round up to cover all 300 cm: 8 rolls.\nFINAL: 8",
+    "donor_id": "donor_1",
+    "family": "unit_packs",
+    "question": "A tailor needs 3 meters of trim sold only in 40 cm rolls. What is the minimum number of whole rolls to buy?",
+    "repair_solution": "Convert 3 meters to centimeters: 3 * 100 = 300 cm.\nWrong step: 300 // 40 = 7 rolls.\nCorrection: 7 rolls give only 280 cm, which is short of 300 cm; buying enough requires rounding up to 8.\nFINAL: 8"
+  },
+  {
+    "answer": 60,
+    "bad_answer": 68,
+    "clean_solution": "Usable spaces per tray: 14 - 2 = 12 loaves.\nMultiply across all 5 trays: 5 * 12 = 60 loaves.\nCheck: 5 * 14 = 70 total spaces minus 5 * 2 = 10 reserved spaces equals 60.\nFINAL: 60",
+    "donor_id": "donor_2",
+    "family": "capacity_reserve",
+    "question": "A bakery has 5 trays, each holding 14 loaves, and keeps 2 spaces free on every tray for cooling. How many loaves can be placed?",
+    "repair_solution": "Wrong step: 5 * 14 - 2 = 68 loaves.\nCorrection: 2 spaces are reserved on EVERY tray, not just once total, so usable capacity is 5 * (14 - 2) = 60.\nFINAL: 60"
+  },
+  {
+    "answer": 30,
+    "bad_answer": 24,
+    "clean_solution": "Start with 18 tokens.\nFirst double the count: 18 * 2 = 36 tokens.\nThen spend 6 tokens: 36 - 6 = 30 tokens.\nFINAL: 30",
+    "donor_id": "donor_3",
+    "family": "running_total",
+    "question": "A player starts with 18 tokens, doubles the count, and then spends 6 tokens. How many tokens remain?",
+    "repair_solution": "Wrong step: (18 - 6) * 2 = 24 tokens.\nCorrection: doubling happens BEFORE spending 6, so compute 18 * 2 = 36 first, then 36 - 6 = 30.\nFINAL: 30"
+  },
+  {
+    "answer": 5,
+    "bad_answer": null,
+    "clean_solution": "Convert 2 kg to grams: 2 * 1000 = 2000 g.\nDivide by 350 g per bag: 2000 / 350 = 5 remainder 250 g.\nOnly complete bags count, so 5 full bags.\nFINAL: 5",
+    "donor_id": "donor_4",
+    "family": "unit_packs",
+    "question": "A roaster has 2 kg of beans and fills complete 350 g bags. How many full bags can be filled?",
+    "repair_solution": "Convert 2 kg to grams: 2 * 1000 = 2000 g.\nDivide by 350 g per bag: 2000 / 350 = 5 remainder 250 g.\nOnly complete bags count, so 5 full bags.\nFINAL: 5"
+  }
+]
