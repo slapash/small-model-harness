@@ -13,6 +13,7 @@ import transformers
 from internals.slot_patch import hook_block_output
 
 from .cartridge import IntegerSum, eligible, ledger_spans
+from .ledger import cap_span, measure, swap
 
 REVISION = "f72dfe953f534820b0cbbbff63b003fd2d43ced5"
 BOS, EOS, BLANK = 124894, 124900, 8187
@@ -205,7 +206,24 @@ class Engine:
         cut = shift + len(body)
         begin = next(i for i, (_, e) in enumerate(offsets) if e == cut) + 1
         prefix = self.embed(torch.tensor([ids[:begin]]))
-        total = self.compute(self.reader.read(prefix, offsets[:begin], spans))
+        rows = self.reader.read(prefix, offsets[:begin], spans)
+        if arm.startswith("ledger"):
+            if len(messages) < 3 or messages[-3]["role"] != "user":
+                raise ValueError("expected one user request before the tool call")
+            user = messages[-3]["content"]
+            cap = None
+            bounds = cap_span(user)
+            if bounds is not None:
+                if s[:shift].count(user) != 1:
+                    raise ValueError("cannot align user header")
+                start = s.index(user)
+                cap = self.reader.read(
+                    prefix, offsets[:begin], [tuple(start + i for i in bounds)]
+                )[0]
+            return self.ledger_input(
+                arm, measure(rows, cap), prefix, ids, begin, s, cut, trace
+            )
+        total = self.compute(rows)
         if arm == "wrong":
             if not alt:
                 raise ValueError("paired ledger required")
@@ -253,6 +271,67 @@ class Engine:
         else:
             raise ValueError("unsupported intervention")
 
+        return hidden, {"inputs_embeds": states}, self.write_hook(slots, value, trace)
+
+    def ledger_input(self, arm, facts, prefix, ids, begin, s, cut, trace):
+        # Use a common recipient and a separate donor. The numeric and relation
+        # labels remain visible; only the values occupy intervention slots.
+        def encode(t):
+            return self.tok.encode(t, add_special_tokens=False)
+
+        frame, pos = [], []
+        for label, text in facts.fields():
+            frame.extend(encode(label))
+            chunk = encode(text)
+            pos.extend(range(len(frame), len(frame) + len(chunk)))
+            frame.extend(chunk)
+        slots = [begin + i for i in pos]
+        full = ids[:begin] + frame + ids[begin:]
+        literal = "".join(k + v for k, v in facts.fields())
+        if full != encode(s[:cut] + literal + s[cut:]):
+            raise ValueError("misaligned literal measurements")
+        trace.update(
+            operands=facts.count,
+            slots=len(pos),
+            site=0,
+            positions=slots,
+            fact_ids=digest([frame[i] for i in pos]),
+        )
+        if arm == "ledger-visible":
+            return full, {"input_ids": torch.tensor([full])}, nullcontext()
+        hidden = full.copy()
+        for i in slots:
+            hidden[i] = BLANK
+        states = torch.cat([prefix, self.embed(torch.tensor([hidden[begin:]]))], dim=1)
+        inputs = {"inputs_embeds": states}
+        if arm == "ledger-blank":
+            return hidden, inputs, hook_block_output(self.b0, lambda x: x.clone())
+        if arm == "ledger-native":
+            value = self.donor(full, slots)
+        elif arm in ("ledger", "ledger-wrong"):
+            context = [BOS] + ids[begin - 7 : begin]
+            donor_slots = [len(context) + i for i in pos]
+            value = self.donor(context + frame, donor_slots)
+            if arm == "ledger-wrong":
+                other = encode("".join(k + v for k, v in swap(facts).fields()))
+                j = -1 if facts.relation is not None else 0
+                if len(frame) != len(other) or [
+                    i for i in range(len(frame)) if frame[i] != other[i]
+                ] != [pos[j]]:
+                    raise ValueError("counterfactual must change exactly one slot")
+                # Patch a single vector, not the context-dependent states after it.
+                different = self.donor(context + other, donor_slots)
+                if torch.equal(value[:, j], different[:, j]):
+                    raise ValueError("counterfactual activation did not change")
+                value[:, j] = different[:, j]
+                trace.update(
+                    swapped=slots[j], alternate_ids=digest([other[i] for i in pos])
+                )
+        else:
+            raise ValueError("unknown ledger intervention")
+        return hidden, inputs, self.write_hook(slots, value, trace)
+
+    def write_hook(self, slots, value, trace):
         def write(x):
             y = x.clone()
             y[:, slots] = value
@@ -260,7 +339,7 @@ class Engine:
             trace["write"] = True
             return y
 
-        return hidden, {"inputs_embeds": states}, hook_block_output(self.b0, write)
+        return hook_block_output(self.b0, write)
 
     @torch.inference_mode()
     def generate(self, messages, tools, arm, limit, alt=None):

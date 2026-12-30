@@ -13,7 +13,7 @@ ARMS = ("visible", "stock", "sum", "native", "wrong", "blank")
 REV = "f72dfe953f534820b0cbbbff63b003fd2d43ced5"
 
 
-def parse(text):
+def parse(text, quota=False):
     """Accept just the requested manifest, never evaluate an expression."""
 
     def unique(pairs):
@@ -29,18 +29,45 @@ def parse(text):
         return None
     if (
         isinstance(obj, dict)
-        and set(obj) == {"bytes", "files"}
-        and all(type(v) is int for v in obj.values())
+        and set(obj) == ({"bytes", "files", "action"} if quota else {"bytes", "files"})
+        and all(type(obj[k]) is int for k in ("bytes", "files"))
+        and (not quota or obj["action"] in ("SHIP", "SPLIT"))
     ):
         return obj
     return None
 
 
-def check(r, arm, files):
-    listing = render(sorted(files.items()))
-    assert r["arm"] == arm and r["task"] == "manifest"
+def check(r, arm, files, cap=None, strict=False):
+    assert r["calls"][1]["raw"].strip() == r["final"]
+    return check_trace(r, arm, files, cap, strict)
+
+
+def check_trace(r, arm, files, cap=None, strict=False):
     assert r["completed"] is True and r["error"] is None
     assert r["tool_calls"] == 1 and r["api_calls"] == 2
+    check_turns(r, arm, files, cap, strict, "stop")
+    return parse(r["calls"][1]["raw"].strip(), cap is not None)
+
+
+def check_repeat(r, arm, files, cap, strict):
+    """Prove a second tool call, not an inference error or a legitimate answer."""
+    assert (
+        r["completed"] is False
+        and r["error"] == "HTTP 400: trial request budget exhausted"
+    )
+    assert r["tool_calls"] == 1 and r["api_calls"] == 3
+    assert (
+        r["final"].endswith(r["error"]) and parse(r["final"], cap is not None) is None
+    )
+    check_turns(r, arm, files, cap, strict, "tool_calls")
+    first, second = r["calls"]
+    assert tool_request(second["raw"]) and first["raw"] == second["raw"]
+    assert first["generated"] == second["generated"]
+
+
+def check_turns(r, arm, files, cap, strict, finish):
+    listing = render(sorted(files.items()))
+    assert r["arm"] == arm and r["task"] == ("manifest" if cap is None else "quota")
     assert r["tool_outputs"] == [listing]
     identity = r["identity"]
     assert identity["revision"] == REV
@@ -59,7 +86,7 @@ def check(r, arm, files):
     first, second = r["calls"]
     assert first["messages"] == [
         {"role": "system", "content": SYSTEM},
-        {"role": "user", "content": prompt()},
+        {"role": "user", "content": prompt(cap, strict)},
     ]
     assert tool_request(first["raw"]) and eligible(second["messages"])
     assert second["messages"] == first["messages"] + [
@@ -76,7 +103,6 @@ def check(r, arm, files):
         },
         {"role": "tool", "tool_call_id": "call_1", "content": listing},
     ]
-    assert second["raw"].strip() == r["final"]
     for i, call in enumerate((first, second)):
         assert call["arm"] == arm and call["index"] == i
         assert call["tools"] == [{"type": "function", "function": SCHEMA}]
@@ -85,10 +111,17 @@ def check(r, arm, files):
         )
         assert call["request"] == hashlib.sha256(request.encode()).hexdigest()
         assert call["limit"] == 1024 and call["eos"] is True
-        assert call["finish"] == ("tool_calls", "stop")[i]
+        assert call["finish"] == ("tool_calls", finish)[i]
         for field in ("raw_ids", "recipient", "generated"):
             assert re.fullmatch("[0-9a-f]{64}", call[field])
-        active = i == 1 and arm in ("sum", "native", "wrong")
+        active = i == 1 and arm in (
+            "sum",
+            "native",
+            "wrong",
+            "ledger",
+            "ledger-native",
+            "ledger-wrong",
+        )
         assert call["write"] is active
         if active:
             assert call["delta_max"] > 0
@@ -99,7 +132,6 @@ def check(r, arm, files):
         else:
             assert call["raw_ids"] != call["recipient"] and call["site"] == 0
             assert call["operands"] == len(files) and call["slots"] > 0
-    return parse(r["final"])
 
 
 def without_largest(files):

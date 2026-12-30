@@ -10,6 +10,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 from .cartridge import ledger_spans, tool_request
 from .engine import CONTEXT, Engine
+from .ledger import CONTROLS
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -108,7 +109,9 @@ class Handler(BaseHTTPRequestHandler):
             if trial and len(trial["calls"]) >= 2:
                 return self.fail(400, "trial request budget exhausted")
             name = req["model"]
-            if name not in self.server.models or (name == "lfm3-wrong" and not trial):
+            if name not in self.server.models or (
+                name in ("lfm3-wrong", "lfm3-ledger-wrong") and not trial
+            ):
                 raise ValueError("unknown model or missing trial")
             arm = name.removeprefix("lfm3-")
             tools = req.get("tools") or []
@@ -190,10 +193,16 @@ def main():
     with HTTPServer(("127.0.0.1", args.port), Handler) as server:
         server.evaluate = args.evaluate
         server.trials = {}
-        server.models = ["lfm3-stock", "lfm3-sum"]
+        server.models = ["lfm3-stock", "lfm3-sum", "lfm3-ledger"]
         if args.evaluate:
             server.models.extend(
-                ["lfm3-visible", "lfm3-blank", "lfm3-native", "lfm3-wrong"]
+                [
+                    "lfm3-visible",
+                    "lfm3-blank",
+                    "lfm3-native",
+                    "lfm3-wrong",
+                    *("lfm3-" + arm for arm in CONTROLS),
+                ]
             )
         server.engine = Engine(args.snapshot)
         print(json.dumps(server.engine.identity), flush=True)

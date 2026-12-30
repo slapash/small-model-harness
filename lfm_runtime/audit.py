@@ -13,6 +13,7 @@ from urllib.request import Request, urlopen
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from lfm_runtime.cartridge import render
+from lfm_runtime.ledger import CONTROLS
 
 SYSTEM = "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
 SCHEMA = {
@@ -37,14 +38,23 @@ DEV = {
 }
 
 
-def prompt():
+def prompt(cap=None, strict=False):
+    if cap is not None:
+        boundary = "SPLIT" if strict else "SHIP"
+        return (
+            f"Byte cap: {cap}\n"
+            "Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. "
+            'Return a one-line JSON object with "files" (integer file count), "bytes" (integer total size) '
+            'and "action" (string). Use this policy for total compared to cap: '
+            f'below = "SHIP", equal = "{boundary}", above = "SPLIT". No other text.'
+        )
     return 'Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with two integer fields: "files" (the number of files) and "bytes" (the sum of all their sizes). No other text.'
 
 
-def listing(directory, drop):
+def listing(directory, drop, suffix=".safetensors"):
     files = []
     for f in sorted(directory.iterdir()):
-        if f.name.endswith(".safetensors") and f.name != drop:
+        if f.name.endswith(suffix) and f.name != drop:
             if f.is_symlink() or not f.is_file():
                 raise ValueError("regular files only")
             files.append((f.name, f.stat().st_size))
@@ -90,7 +100,7 @@ def hermes(args):
     def list_artifacts(arguments, **kwargs):
         if arguments or evidence:
             raise ValueError("expected one no-argument call")
-        data = listing(args.directory, args.exclude)
+        data = listing(args.directory, args.exclude, args.suffix)
         evidence.append(data)
         return data
 
@@ -106,7 +116,9 @@ def hermes(args):
     if args.record:
         alt = None
         if args.arm == "wrong":
-            alt = listing(args.directory, None if args.exclude else args.swap_exclude)
+            alt = listing(
+                args.directory, None if args.exclude else args.swap_exclude, args.suffix
+            )
         url += api(root + "/trial", {"paired": alt})["path"]
     agent = AuditAgent(
         model="lfm3-" + args.arm,
@@ -129,12 +141,15 @@ def hermes(args):
     if [t["function"]["name"] for t in agent.tools] != ["list_artifacts"]:
         raise RuntimeError("tool isolation failed")
     t = time.monotonic()
-    result = agent.run_conversation(user_message=prompt())
+    result = agent.run_conversation(user_message=prompt(args.cap, args.strict))
     elapsed = time.monotonic() - t
     final = result.get("final_response")
     summary = {
         "arm": args.arm,
-        "task": "manifest",
+        "task": "manifest" if args.cap is None else "quota",
+        "cap": args.cap,
+        "strict": args.strict,
+        "suffix": args.suffix,
         "exclude": args.exclude,
         "seconds": round(elapsed, 3),
         "api_calls": result.get("api_calls"),
@@ -159,8 +174,26 @@ def main():
     parser.add_argument("--port", type=int, default=18743)
     parser.add_argument(
         "--arm",
-        choices=["stock", "sum", "visible", "native", "blank", "wrong"],
+        choices=[
+            "stock",
+            "sum",
+            "visible",
+            "native",
+            "blank",
+            "wrong",
+            "ledger",
+            *CONTROLS,
+        ],
         default="sum",
+    )
+    parser.add_argument("--cap", type=int)
+    parser.add_argument(
+        "--strict", action="store_true", help="equal size also requires splitting"
+    )
+    parser.add_argument(
+        "--suffix",
+        choices=(".safetensors", ".py", ".json", ".jsonl"),
+        default=".safetensors",
     )
     parser.add_argument("--exclude")
     parser.add_argument("--swap-exclude")
@@ -168,6 +201,10 @@ def main():
     parser.add_argument("--dev", action="store_true")
     parser.add_argument("--worker", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
+    if args.cap is not None and not 0 <= args.cap < 10**18:
+        parser.error("cap must be a nonnegative integer of at most 18 digits")
+    if args.strict and args.cap is None:
+        parser.error("--strict requires --cap")
     if args.worker:
         if not sys.flags.isolated or os.environ.get("HERMES_HOME") != str(
             Path.cwd() / "hermes"
@@ -187,7 +224,7 @@ def main():
             directory = Path(d) / "development"
             directory.mkdir()
             for name, size in DEV.items():
-                with (directory / (name + ".safetensors")).open("xb") as f:
+                with (directory / (name + args.suffix)).open("xb") as f:
                     f.truncate(size)
         cmd = [
             sys.executable,
@@ -200,7 +237,13 @@ def main():
             str(args.port),
             "--arm",
             args.arm,
+            "--suffix",
+            args.suffix,
         ]
+        if args.cap is not None:
+            cmd.extend(["--cap", str(args.cap)])
+        if args.strict:
+            cmd.append("--strict")
         if args.record:
             cmd.extend(["--record", str(args.record.resolve())])
         for key, value in [
@@ -208,7 +251,7 @@ def main():
             ("--swap-exclude", args.swap_exclude),
         ]:
             if value:
-                if not value.endswith(".safetensors") or Path(value).name != value:
+                if not value.endswith(args.suffix) or Path(value).name != value:
                     parser.error("exclusions are basenames")
                 cmd.extend([key, value])
         env = {
