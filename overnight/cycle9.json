@@ -1,0 +1,1011 @@
+{
+  "experiments": {
+    "four": {
+      "dev": {
+        "b0": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "b0_vs_b1": {
+          "both": 10,
+          "lost": 0,
+          "won": 0
+        },
+        "b0_vs_b2": {
+          "both": 6,
+          "lost": 0,
+          "won": 4
+        },
+        "b1": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "b1_vs_b2": {
+          "both": 6,
+          "lost": 0,
+          "won": 4
+        },
+        "b2": {
+          "both": 15,
+          "errors_by_key": [
+            3,
+            2
+          ],
+          "first_error": {
+            "outside": 4,
+            "same_span": 1
+          },
+          "full": 6,
+          "losses": [
+            0,
+            0,
+            2,
+            3
+          ],
+          "prefix": [
+            40,
+            40,
+            38,
+            35
+          ],
+          "vs_text": {
+            "decisions": 35,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            20,
+            20
+          ],
+          "first_error": {
+            "blank": 40
+          },
+          "full": 0,
+          "losses": [
+            40,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "halo": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 40
+          }
+        },
+        "halo_vs_b0": {
+          "both": 10,
+          "lost": 0,
+          "won": 0
+        },
+        "visible": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40,
+            40
+          ]
+        }
+      },
+      "form": 0,
+      "test": {
+        "b0": {
+          "both": 59,
+          "errors_by_key": [
+            3,
+            2
+          ],
+          "first_error": {
+            "outside": 5
+          },
+          "full": 27,
+          "losses": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            127,
+            125,
+            124,
+            123
+          ],
+          "vs_text": {
+            "decisions": 127,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "b0_vs_b1": {
+          "both": 27,
+          "lost": 0,
+          "won": 0
+        },
+        "b0_vs_b2": {
+          "both": 5,
+          "lost": 0,
+          "won": 22
+        },
+        "b1": {
+          "both": 59,
+          "errors_by_key": [
+            3,
+            2
+          ],
+          "first_error": {
+            "outside": 5
+          },
+          "full": 27,
+          "losses": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            127,
+            125,
+            124,
+            123
+          ],
+          "vs_text": {
+            "decisions": 127,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "b1_vs_b2": {
+          "both": 5,
+          "lost": 0,
+          "won": 22
+        },
+        "b2": {
+          "both": 23,
+          "errors_by_key": [
+            25,
+            25
+          ],
+          "first_error": {
+            "outside": 48,
+            "same_span": 1,
+            "tie": 1
+          },
+          "full": 5,
+          "losses": [
+            1,
+            13,
+            18,
+            18
+          ],
+          "prefix": [
+            127,
+            114,
+            96,
+            78
+          ],
+          "vs_text": {
+            "decisions": 79,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            64,
+            64
+          ],
+          "first_error": {
+            "blank": 128
+          },
+          "full": 0,
+          "losses": [
+            128,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "halo": {
+          "both": 59,
+          "errors_by_key": [
+            3,
+            2
+          ],
+          "first_error": {
+            "outside": 5
+          },
+          "full": 27,
+          "losses": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            127,
+            125,
+            124,
+            123
+          ],
+          "vs_text": {
+            "decisions": 128,
+            "rows": 128,
+            "scores": 128
+          }
+        },
+        "halo_vs_b0": {
+          "both": 27,
+          "lost": 0,
+          "won": 0
+        },
+        "visible": {
+          "both": 59,
+          "errors_by_key": [
+            3,
+            2
+          ],
+          "first_error": {
+            "outside": 5
+          },
+          "full": 27,
+          "losses": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            127,
+            125,
+            124,
+            123
+          ]
+        }
+      }
+    },
+    "three": {
+      "dev": {
+        "b0": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "b0_vs_b1": {
+          "both": 10,
+          "lost": 0,
+          "won": 0
+        },
+        "b0_vs_b2": {
+          "both": 1,
+          "lost": 0,
+          "won": 9
+        },
+        "b1": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "b1_vs_b2": {
+          "both": 1,
+          "lost": 0,
+          "won": 9
+        },
+        "b2": {
+          "both": 9,
+          "errors_by_key": [
+            9,
+            6
+          ],
+          "first_error": {
+            "outside": 15
+          },
+          "full": 1,
+          "losses": [
+            0,
+            13,
+            2
+          ],
+          "prefix": [
+            40,
+            27,
+            25
+          ],
+          "vs_text": {
+            "decisions": 25,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            20,
+            20
+          ],
+          "first_error": {
+            "blank": 40
+          },
+          "full": 0,
+          "losses": [
+            40,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        "halo": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 40
+          }
+        },
+        "halo_vs_b0": {
+          "both": 10,
+          "lost": 0,
+          "won": 0
+        },
+        "visible": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40
+          ]
+        }
+      },
+      "form": 0,
+      "test": {
+        "b0": {
+          "both": 60,
+          "errors_by_key": [
+            2,
+            2
+          ],
+          "first_error": {
+            "outside": 4
+          },
+          "full": 28,
+          "losses": [
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            126,
+            125,
+            124
+          ],
+          "vs_text": {
+            "decisions": 128,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "b0_vs_b1": {
+          "both": 27,
+          "lost": 0,
+          "won": 1
+        },
+        "b0_vs_b2": {
+          "both": 14,
+          "lost": 0,
+          "won": 14
+        },
+        "b1": {
+          "both": 59,
+          "errors_by_key": [
+            3,
+            2
+          ],
+          "first_error": {
+            "outside": 5
+          },
+          "full": 27,
+          "losses": [
+            3,
+            1,
+            1
+          ],
+          "prefix": [
+            125,
+            124,
+            123
+          ],
+          "vs_text": {
+            "decisions": 127,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "b1_vs_b2": {
+          "both": 14,
+          "lost": 0,
+          "won": 13
+        },
+        "b2": {
+          "both": 42,
+          "errors_by_key": [
+            18,
+            10
+          ],
+          "first_error": {
+            "outside": 27,
+            "tie": 1
+          },
+          "full": 14,
+          "losses": [
+            2,
+            16,
+            10
+          ],
+          "prefix": [
+            126,
+            110,
+            100
+          ],
+          "vs_text": {
+            "decisions": 101,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            64,
+            64
+          ],
+          "first_error": {
+            "blank": 128
+          },
+          "full": 0,
+          "losses": [
+            128,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        "halo": {
+          "both": 60,
+          "errors_by_key": [
+            2,
+            2
+          ],
+          "first_error": {
+            "outside": 4
+          },
+          "full": 28,
+          "losses": [
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            126,
+            125,
+            124
+          ],
+          "vs_text": {
+            "decisions": 128,
+            "rows": 128,
+            "scores": 128
+          }
+        },
+        "halo_vs_b0": {
+          "both": 28,
+          "lost": 0,
+          "won": 0
+        },
+        "visible": {
+          "both": 60,
+          "errors_by_key": [
+            2,
+            2
+          ],
+          "first_error": {
+            "outside": 4
+          },
+          "full": 28,
+          "losses": [
+            2,
+            1,
+            1
+          ],
+          "prefix": [
+            126,
+            125,
+            124
+          ]
+        }
+      }
+    },
+    "two": {
+      "dev": {
+        "b0": {
+          "both": 19,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "outside": 1
+          },
+          "full": 9,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            40,
+            39
+          ],
+          "vs_text": {
+            "decisions": 39,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "b0_vs_b1": {
+          "both": 9,
+          "lost": 0,
+          "won": 0
+        },
+        "b0_vs_b2": {
+          "both": 3,
+          "lost": 0,
+          "won": 6
+        },
+        "b1": {
+          "both": 19,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "outside": 1
+          },
+          "full": 9,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            40,
+            39
+          ],
+          "vs_text": {
+            "decisions": 39,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "b1_vs_b2": {
+          "both": 3,
+          "lost": 0,
+          "won": 6
+        },
+        "b2": {
+          "both": 11,
+          "errors_by_key": [
+            8,
+            2
+          ],
+          "first_error": {
+            "outside": 9,
+            "tie": 1
+          },
+          "full": 3,
+          "losses": [
+            0,
+            10
+          ],
+          "prefix": [
+            40,
+            30
+          ],
+          "vs_text": {
+            "decisions": 30,
+            "rows": 40,
+            "scores": 0
+          }
+        },
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            20,
+            20
+          ],
+          "first_error": {
+            "blank": 40
+          },
+          "full": 0,
+          "losses": [
+            40,
+            0
+          ],
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        "halo": {
+          "both": 19,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "tie": 1
+          },
+          "full": 9,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            40,
+            39
+          ],
+          "vs_text": {
+            "decisions": 40,
+            "rows": 40,
+            "scores": 40
+          }
+        },
+        "halo_vs_b0": {
+          "both": 9,
+          "lost": 0,
+          "won": 0
+        },
+        "visible": {
+          "both": 19,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "tie": 1
+          },
+          "full": 9,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            40,
+            39
+          ]
+        }
+      },
+      "form": 0,
+      "test": {
+        "b0": {
+          "both": 63,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "outside": 1
+          },
+          "full": 31,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            128,
+            127
+          ],
+          "vs_text": {
+            "decisions": 128,
+            "rows": 128,
+            "scores": 1
+          }
+        },
+        "b0_vs_b1": {
+          "both": 31,
+          "lost": 0,
+          "won": 0
+        },
+        "b0_vs_b2": {
+          "both": 20,
+          "lost": 0,
+          "won": 11
+        },
+        "b1": {
+          "both": 63,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "outside": 1
+          },
+          "full": 31,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            128,
+            127
+          ],
+          "vs_text": {
+            "decisions": 128,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "b1_vs_b2": {
+          "both": 20,
+          "lost": 0,
+          "won": 11
+        },
+        "b2": {
+          "both": 50,
+          "errors_by_key": [
+            13,
+            2
+          ],
+          "first_error": {
+            "outside": 15
+          },
+          "full": 20,
+          "losses": [
+            0,
+            15
+          ],
+          "prefix": [
+            128,
+            113
+          ],
+          "vs_text": {
+            "decisions": 114,
+            "rows": 128,
+            "scores": 0
+          }
+        },
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            64,
+            64
+          ],
+          "first_error": {
+            "blank": 128
+          },
+          "full": 0,
+          "losses": [
+            128,
+            0
+          ],
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        "halo": {
+          "both": 63,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "outside": 1
+          },
+          "full": 31,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            128,
+            127
+          ],
+          "vs_text": {
+            "decisions": 128,
+            "rows": 128,
+            "scores": 128
+          }
+        },
+        "halo_vs_b0": {
+          "both": 31,
+          "lost": 0,
+          "won": 0
+        },
+        "visible": {
+          "both": 63,
+          "errors_by_key": [
+            1,
+            0
+          ],
+          "first_error": {
+            "outside": 1
+          },
+          "full": 31,
+          "losses": [
+            0,
+            1
+          ],
+          "prefix": [
+            128,
+            127
+          ]
+        }
+      }
+    }
+  },
+  "ids": 14008
+}
