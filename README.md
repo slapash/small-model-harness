@@ -1,5 +1,7 @@
 # Small Model Harness
 
+[Run frozen LFM3 in an isolated Hermes audit](lfm_runtime/README.md). The integer-sum cartridge produced a valid manifest on the real repository files where stock returned an unevaluated expression. Showing the total in plain text tied; the stricter numerical-error test failed.
+
 Can a small language model (`LFM3-1.7B` and compact peers) become substantially more reliable through deterministic harnesses, internal-state interventions, or lightweight adapters—without hiding failures or inflating benchmarks? The unit of success is **a correct task outcome**, not a legal tool call, a lower distillation loss, or a plausible critique.
 
 This repository consolidates our research into **five clear top-level buckets** so other researchers can inspect what works, learn from what failed, reuse the PyTorch intervention primitives, and verify every saved number offline:
