@@ -1,0 +1,304 @@
+"""One frozen CPU model. Hooked only during the receiving prefill, never decode."""
+
+import json
+import re
+import time
+from contextlib import nullcontext
+from hashlib import file_digest, sha256
+from pathlib import Path
+
+import torch
+import transformers
+
+from internals.slot_patch import hook_block_output
+
+from .cartridge import IntegerSum, eligible, ledger_spans
+
+REVISION = "f72dfe953f534820b0cbbbff63b003fd2d43ced5"
+BOS, EOS, BLANK = 124894, 124900, 8187
+CONTEXT = 65536
+TAG = "\nVerified total bytes: "
+
+
+def digest(x):
+    return sha256(
+        json.dumps(x, sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
+
+
+def verify_snapshot(path):
+    hashes = Path(__file__).with_name("snapshot.sha256").read_text().splitlines()
+    for row in hashes:
+        h, name = row.split()
+        with (path / name).open("rb") as f:
+            if file_digest(f, "sha256").hexdigest() != h:
+                raise ValueError(f"bad snapshot file: {name}")
+    return next(row.split()[0] for row in hashes if row.endswith(" model.safetensors"))
+
+
+class DecimalPort:
+    """Exact inverse over decimal embedding rows only, not a learned reader."""
+
+    def __init__(self, tok, embedding):
+        cells = [
+            (s, i) for s, i in tok.get_vocab().items() if re.fullmatch("[0-9]{1,3}", s)
+        ]
+        self.chunks = [s for s, i in cells]
+        self.book = embedding(torch.tensor([i for s, i in cells]))
+
+    def read(self, states, offsets, spans):
+        starts = {s: i for i, (s, e) in enumerate(offsets) if e > s}
+        words = []
+        for start, end in spans:
+            row = []
+            while start < end:
+                i = starts[start]
+                x = states[0, i]
+                # Narrow candidates cheaply; verify the entire vector, with no tolerance.
+                hits = (
+                    (self.book[:, :12] == x[:12]).all(-1).nonzero().flatten().tolist()
+                )
+                matches = [self.chunks[j] for j in hits if torch.equal(x, self.book[j])]
+                if len(matches) != 1 or offsets[i][1] != start + len(matches[0]):
+                    raise ValueError("unknown or ambiguous decimal activation")
+                row.append(matches[0])
+                start = offsets[i][1]
+            if start != end:
+                raise ValueError("unaligned decimal field")
+            words.append(row)
+        return words
+
+
+class Engine:
+    @torch.inference_mode()
+    def __init__(self, path, cartridge=None):
+        path = Path(path).resolve()
+        checksum = verify_snapshot(path)
+        kwargs = {"local_files_only": True, "trust_remote_code": True}
+        self.tok = transformers.AutoTokenizer.from_pretrained(path, **kwargs)
+        self.model = (
+            transformers.AutoModelForCausalLM.from_pretrained(
+                path, dtype=torch.bfloat16, attn_implementation="sdpa", **kwargs
+            )
+            .eval()
+            .requires_grad_(False)
+        )
+        self.b0 = self.model.model.layers[0]
+        self.embed = self.model.get_input_embeddings()
+        self.reader = DecimalPort(self.tok, self.embed)
+        self.compute = cartridge if cartridge is not None else IntegerSum()
+        self.identity = {
+            "revision": REVISION,
+            "sha256": checksum,
+            "torch": str(torch.__version__),
+            "transformers": transformers.__version__,
+            "greedy": True,
+            "thinking": False,
+            "threads": torch.get_num_threads(),
+            "device": str(self.model.device),
+            "attention": self.model.config._attn_implementation,
+            "dtype": str(self.model.dtype),
+            "params": sum(p.numel() for p in self.model.parameters()),
+            "trainable": sum(
+                p.numel() for p in self.model.parameters() if p.requires_grad
+            ),
+        }
+        self.identity["preflight"] = self.preflight()
+
+    def template(self, messages, tools):
+        s = self.tok.apply_chat_template(
+            messages,
+            tools=tools or None,
+            tokenize=False,
+            enable_thinking=False,
+            add_generation_prompt=True,
+        )
+        enc = self.tok(s, add_special_tokens=False, return_offsets_mapping=True)
+        ids = enc["input_ids"]
+        if ids[0] != BOS or ids.count(BOS) != 1:
+            raise ValueError("BOS misalignment")
+        return s, ids, enc["offset_mapping"]
+
+    def preflight(self):
+        cfg = self.model.config
+        if (
+            self.identity["params"] != 1728801536
+            or self.identity["trainable"] != 0
+            or cfg.layer_types[0] != "conv"
+            or cfg.conv_L_cache != 7
+            or cfg.eos_token_id != EOS
+            or self.identity["attention"] != "sdpa"
+            or self.model.dtype != torch.bfloat16
+            or self.tok.encode(" item", add_special_tokens=False) != [BLANK]
+        ):
+            raise ValueError("unexpected backbone")
+        s, ids, offsets = self.template(
+            [{"role": "user", "content": "Add 109008 and 918293."}], []
+        )
+        x = torch.tensor([ids])
+        embeds = self.embed(x)
+        spans = [m.span() for m in re.finditer("[0-9]+", s)]
+        operands = self.reader.read(embeds, offsets, spans)
+        if self.compute(operands) != 1027301:
+            raise ValueError("reader failed")
+        changed = embeds.clone()
+        changed[
+            :, next(i for i, pair in enumerate(offsets) if pair[0] == spans[0][0])
+        ] = 0
+        try:
+            self.reader.read(changed, offsets, spans)
+        except ValueError:
+            pass
+        else:
+            raise ValueError("reader ignored corrupted activation")
+
+        def logits(**kw):
+            return self.model(**kw, use_cache=True, logits_to_keep=1).logits.float()
+
+        ref = logits(input_ids=x)
+        result = {}
+        for key, fn in [
+            ("tap", lambda x: None),
+            ("zero", lambda x: x + 0),
+            ("identity", lambda x: x.clone()),
+            ("active", lambda x: torch.zeros_like(x)),
+        ]:
+            with hook_block_output(self.b0, fn):
+                result[key] = (ref - logits(inputs_embeds=embeds)).abs().max().item()
+        result["removed"] = (ref - logits(input_ids=x)).abs().max().item()
+        if not (
+            result["active"] > 0
+            and all(v == 0 for k, v in result.items() if k != "active")
+        ):
+            raise ValueError(f"hook parity failed {result}")
+        return result
+
+    def donor(self, ids, span):
+        # Exit before block 1; no shared cache and no continuation from this branch.
+        class Complete(Exception):
+            pass
+
+        bank = []
+
+        def take(x):
+            bank.append(x[:, span].clone())
+            raise Complete
+
+        try:
+            with hook_block_output(self.b0, take):
+                self.model(torch.tensor([ids]), use_cache=False, logits_to_keep=1)
+        except Complete:
+            return bank[0]
+        raise RuntimeError("donor not captured")
+
+    def prepare(self, messages, tools, arm, alt, trace):
+        s, ids, offsets = self.template(messages, tools)
+        trace["raw_ids"] = digest(ids)
+        if len(ids) > CONTEXT - 64:
+            raise ValueError("context overflow")
+        if arm == "stock" or not eligible(messages):
+            return ids, {"input_ids": torch.tensor([ids])}, nullcontext()
+        body = messages[-1]["content"]
+        shift = s.rindex(body)
+        spans = [(shift + a, shift + b) for a, b in ledger_spans(body)]
+        # Use the actual prefix states for both the read port and receiving model.
+        cut = shift + len(body)
+        begin = next(i for i, (_, e) in enumerate(offsets) if e == cut) + 1
+        prefix = self.embed(torch.tensor([ids[:begin]]))
+        total = self.compute(self.reader.read(prefix, offsets[:begin], spans))
+        if arm == "wrong":
+            if not alt:
+                raise ValueError("paired ledger required")
+            e = self.tok(alt, add_special_tokens=False, return_offsets_mapping=True)
+            other = self.compute(
+                self.reader.read(
+                    self.embed(torch.tensor([e.input_ids])),
+                    e.offset_mapping,
+                    ledger_spans(alt),
+                )
+            )
+            if other == total or len(str(other)) != len(str(total)):
+                raise ValueError("not a matched counterfactual")
+            total = other
+        # No literal result in the receiver except in the visible control.
+        label = self.tok.encode(TAG, add_special_tokens=False)
+        fact = self.tok.encode(str(total), add_special_tokens=False)
+        start = begin + len(label)
+        stop = start + len(fact)
+        slots = slice(start, stop)
+        hidden = ids[:begin] + label + [BLANK] * len(fact) + ids[begin:]
+        trace.update(operands=len(spans), slots=len(fact), site=0, write=False)
+        if arm == "visible":
+            hidden[slots] = fact
+            if hidden != self.tok.encode(
+                s[:cut] + TAG + str(total) + s[cut:], add_special_tokens=False
+            ):
+                raise ValueError("literal baseline misaligned")
+            return hidden, {"input_ids": torch.tensor([hidden])}, nullcontext()
+        states = torch.cat([prefix, self.embed(torch.tensor([hidden[begin:]]))], dim=1)
+        if arm == "blank":
+            return (
+                hidden,
+                {"inputs_embeds": states},
+                hook_block_output(self.b0, lambda x: x.clone()),
+            )
+        if arm == "native":
+            full = hidden.copy()
+            full[slots] = fact
+            value = self.donor(full, slots)
+        elif arm in ("sum", "wrong"):
+            # Local convolution context, not a second full prompt or a text response.
+            seq = [BOS] + hidden[start - 7 : start] + fact
+            value = self.donor(seq, slice(-len(fact), None))
+        else:
+            raise ValueError("unsupported intervention")
+
+        def write(x):
+            y = x.clone()
+            y[:, slots] = value
+            trace["delta_max"] = (x[:, slots] - value).abs().max().item()
+            trace["write"] = True
+            return y
+
+        return hidden, {"inputs_embeds": states}, hook_block_output(self.b0, write)
+
+    @torch.inference_mode()
+    def generate(self, messages, tools, arm, limit, alt=None):
+        start = time.monotonic()
+        trace = {
+            "arm": arm,
+            "request": digest([messages, tools]),
+            "write": False,
+            "limit": limit,
+        }
+        ids, inputs, hook = self.prepare(messages, tools, arm, alt, trace)
+        if len(ids) + limit > CONTEXT:
+            raise ValueError("context overflow")
+        trace.update(recipient=digest(ids), prompt=len(ids))
+        with hook:
+            out = self.model(**inputs, use_cache=True, logits_to_keep=1)
+        first = time.monotonic()
+        tokens = []
+        for i in range(limit):
+            if i:
+                out = self.model(
+                    torch.tensor([[tokens[-1]]]),
+                    past_key_values=out.past_key_values,
+                    use_cache=True,
+                    logits_to_keep=1,
+                )
+            tokens.append(out.logits[0, -1].argmax().item())
+            if tokens[-1] == EOS:
+                break
+        stopped = tokens[-1] == EOS
+        raw = self.tok.decode(
+            tokens[:-1] if stopped else tokens, skip_special_tokens=False
+        )
+        trace.update(
+            completion=len(tokens),
+            eos=stopped,
+            prefill_s=round(first - start, 4),
+            decode_s=round(time.monotonic() - first, 4),
+            generated=digest(tokens),
+        )
+        return raw, trace
