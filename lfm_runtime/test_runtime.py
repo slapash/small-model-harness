@@ -4,6 +4,14 @@ from .cartridge import IntegerSum, eligible, ledger_spans, render, tool_request
 
 
 class Contract(unittest.TestCase):
+    def test_manifest_prompt(self):
+        from .audit import prompt
+
+        text = prompt()
+        self.assertIn('"files"', text)
+        self.assertIn('"bytes"', text)
+        self.assertNotRegex(text, r"[0-9]|SPLIT|SHIP")
+
     def test_decimal_chunks(self):
         self.assertEqual(IntegerSum()([["10", "000", "023"], ["3", "007"]]), 10003030)
         self.assertEqual(IntegerSum()([["0"]]), 0)

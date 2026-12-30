@@ -37,22 +37,8 @@ DEV = {
 }
 
 
-def prompt(limit):
-    policy = "At or below the cap, use SHIP. Above the cap, use SPLIT."
-    if 20000000 <= limit <= 80000000 and limit % 10000000 == 0:
-        # Spell out the general comparison rule, independent of any ledger.
-        k = limit // 10000000
-        below = ", ".join(map(str, range(1, k - 1)))
-        below = (below + " or " if below else "") + str(k - 1)
-        above = ", ".join(map(str, range(k, 9))) + " or 9"
-        policy = (
-            f"For an eight-digit total starting with {below}, use SHIP. "
-            f"For {above} use SPLIT (except exactly {limit} which fits)."
-        )
-    return (
-        f"Call list_artifacts once. Check if the upload fits the {limit} byte cap. {policy} "
-        "Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
-    )
+def prompt():
+    return 'Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with two integer fields: "files" (the number of files) and "bytes" (the sum of all their sizes). No other text.'
 
 
 def listing(directory, drop):
@@ -129,7 +115,7 @@ def hermes(args):
         provider="custom",
         api_mode="chat_completions",
         max_iterations=3,
-        max_tokens=256,
+        max_tokens=1024,
         quiet_mode=True,
         enabled_toolsets=["release_audit"],
         skip_memory=True,
@@ -143,12 +129,12 @@ def hermes(args):
     if [t["function"]["name"] for t in agent.tools] != ["list_artifacts"]:
         raise RuntimeError("tool isolation failed")
     t = time.monotonic()
-    result = agent.run_conversation(user_message=prompt(args.limit))
+    result = agent.run_conversation(user_message=prompt())
     elapsed = time.monotonic() - t
     final = result.get("final_response")
     summary = {
         "arm": args.arm,
-        "quota": args.limit,
+        "task": "manifest",
         "exclude": args.exclude,
         "seconds": round(elapsed, 3),
         "api_calls": result.get("api_calls"),
@@ -170,7 +156,6 @@ def hermes(args):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", type=Path)
-    parser.add_argument("limit", type=int)
     parser.add_argument("--port", type=int, default=18743)
     parser.add_argument(
         "--arm",
@@ -189,8 +174,8 @@ def main():
         ):
             parser.error("run without --worker")
         return hermes(args)
-    if args.limit < 0 or args.record and args.record.exists():
-        parser.error("invalid quota or trace already exists")
+    if args.record and args.record.exists():
+        parser.error("trace already exists")
     with tempfile.TemporaryDirectory() as d:
         home = Path(d) / "hermes"
         home.mkdir()
@@ -210,7 +195,6 @@ def main():
             "-B",
             str(Path(__file__).resolve()),
             str(directory),
-            str(args.limit),
             "--worker",
             "--port",
             str(args.port),
