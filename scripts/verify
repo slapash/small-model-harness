@@ -269,6 +269,7 @@ def main():
         run('working/tools_dev', 'check.py')
         run('overnight', '-m', 'unittest', '-q')
         run('overnight', 'replay.py')
+        run('overnight', 'cache_replay.py')
         run('overnight', 'audit.py', '--check')
     print('Saved-row checks passed. Historical summaries are not inference reproductions.')
 
