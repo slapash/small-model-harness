@@ -337,3 +337,9 @@ Freeze checkpoint, BF16 SDPA, uncached, no training. Visible dev only: rank the 
 3. R6: freeze the development choice and disjoint Git-backed real listings before inference. Compare stock, sum, literal, local block-0, full-prefix native, no-write and swapped fact. Exact raw artifact first; valid wrong integer vs invalid artifact, action correctness and donor sensitivity separately. No inference claim from ties with text or a deterministic utility. See lfm_runtime/LEDGER.md.
 
 Same frozen revision, greedy CPU BF16 SDPA and preflight. Isolated read-only Hermes tool; no training, allocations, live profile changes or publishing. Historical tests unchanged.
+
+### R4–R6 results · isolated Hermes ledger (CPU)
+
+- R4: both old manifest miscounts corrected, with count-only reversals. R5: inclusive under/over/equal exact; strict equality stopped at invalid visible output. Repeated tool calls are failures, not completed blank controls.
+- R6 design frozen at `ff0edb7`; 42 records across six tasks on five directories. Ledger, literal and native 6/6; sum 4/6 (two miscounts); stock 0/6 (four tool repeats, one invalid answer, one numerical error). Both one-byte decisions correct and reversible; sum also solved both. Swaps 5/6; full controls 2/6; strict numeric win 1/6. No advantage over text established.
+- Non-evaluation smoke reproduced the paired decisions. Replay with `python3 -B -m lfm_runtime.ledger_replay`; see `lfm_runtime/LEDGER.md` for the full denominator and limitations. No promotion of strict policy or live profile changes.

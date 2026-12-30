@@ -104,3 +104,57 @@ inclusive policy is used on all four quota cases. Strict equality is not promote
 
 Both one-byte decisions must be right to call the boundary pair solved. A
 reversal on just one does not establish reliable use of comparison information.
+
+## R6 held-out results · design frozen at `ff0edb7`
+
+All six planned cases passed the visible gate and were paired across all seven
+conditions. The ledger fixed both count errors made by the sum-only version on
+new directories. **Supplying the same facts in text worked just as well.**
+
+| Case | Ledger, text and native | Sum only | Stock | Effect of swapping one fact |
+|---|---|---|---|---|
+| Arithmetic | Exact | 5 files instead of 6 | Repeated tool | Action reversed |
+| Harness | Exact | Exact | Repeated tool | No change |
+| Tools, cap 136,928 | Exact, SPLIT | Exact | Repeated tool | Action reversed |
+| Tools, cap 136,930 | Exact, SHIP | Exact | Repeated tool | Action reversed |
+| Data | Exact | 8 files instead of 9 | Invalid output | Count changed only |
+| Logs | Exact | Exact | Wrong count and total | Count changed only |
+
+- **Usable outputs:** ledger 6/6, text 6/6, native 6/6, sum 4/6, stock 0/6.
+  Sum already got all four actions right. Changing the comparison alone reversed
+  3/4 actions, including both one-byte cases; it did not reverse the harness case.
+  This is evidence of use on some inputs, not a demonstrated gain in decisions
+  over sum alone. Five inventories and a single prompt family limit generalization.
+- **Controls:** the blank condition repeated the tool on all four quota cases.
+  It completed both manifests with invalid output. Thus only the two manifests
+  satisfy the full control rule, despite five successful reversals in six cases.
+  Strict equality remains unsupported after the R5 stop.
+- **One strict numeric win:** on logs stock emitted valid JSON with 6 files and
+  655,828 bytes instead of 7 files and 605,007 bytes. The old sum and the text
+  control also succeeded. The swap tested the count, not the total: it cannot
+  establish that this new mechanism was necessary for the byte correction.
+- **Median trial seconds** (six per condition): ledger 8.13, literal 8.25,
+  native 8.00, swapped 8.17, blank 7.55, sum 7.41, stock 6.70. Not a speed
+  comparison: completion lengths and failure modes differed. The client hit its
+  wall-time limit after 40 records; only the two missing stock records were
+  resumed. The original 40 checksums matched after completion.
+
+In a separate smoke test with evaluation disabled, `/v1/models` listed only
+stock, sum and ledger, and `/trial` returned 404. Two isolated Hermes calls on
+`working/tools` returned 9 files and 136,929 bytes, SPLIT at 136,928 and SHIP
+at 136,930, with one listing each. These repeats are not additional test cases.
+No live profile, release action or model weight changes.
+
+### Reproduce
+
+Replay the archived grades: `python3 -B -m lfm_runtime.ledger_replay`.
+For fresh inference from the repository root, follow the runtime README setup
+and start `./lfm_runtime/serve.sh --evaluate` in another terminal. Use a fresh
+output directory. If interrupted, restart the bounded server as needed and rerun
+only the Python command with the same directory. Existing records are read,
+not overwritten.
+
+```sh
+out=$(mktemp -d)
+python3 -B -m lfm_runtime.study --out "$out" r6-arith-25000 r6-harness-25000 r6-tools-136928 r6-tools-136930 r6-data r6-logs
+```

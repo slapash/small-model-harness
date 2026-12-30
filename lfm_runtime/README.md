@@ -21,6 +21,8 @@ Python environment (`python3 -I -c 'import run_agent'` must work):
 ```sh
 python3 -I -B lfm_runtime/audit.py internals/weights --arm sum
 python3 -I -B lfm_runtime/audit.py internals/weights --arm stock
+python3 -I -B lfm_runtime/audit.py working/tools --suffix .py --arm ledger --cap 136928
+python3 -I -B lfm_runtime/audit.py working/tools --suffix .py --arm ledger --cap 136930
 ```
 
 Use the environment's actual `venv/bin/python3`, not a bootstrap launcher that
@@ -28,7 +30,15 @@ tries to install Hermes again under a temporary HOME. The client uses a disposab
 HOME and HERMES_HOME, a fixed task prompt and loopback-only Python networking.
 It does not configure your daily assistant. Give it a different directory to audit
 other bundles. It reads names and logical byte sizes of immediate regular,
-non-symlink `.safetensors` files. Nothing is concatenated or released.
+non-symlink `.safetensors` files by default; `--suffix` also accepts `.py`, `.json`
+and `.jsonl`. Nothing is concatenated or released.
+
+`lfm3-ledger` adds measured count and total. With `--cap` it also supplies the
+relation to the byte limit, not an action. The model is asked to return `SHIP` if
+the total is at most the cap, `SPLIT` otherwise. The `--strict` variant is
+experimental: its equality case failed even with literal facts. See
+[results and controls](LEDGER.md). Treat these as suggestions; a completed
+Hermes turn alone does not guarantee a valid or correct answer.
 
 The loopback endpoint is `http://127.0.0.1:18743/v1` (`/models` and
 `/chat/completions`; health at `/health` outside v1). This is a narrow Chat
@@ -46,7 +56,7 @@ including the pinned model code. The tested server used `torch==2.16.0+cpu`
 included. The server runs offline and verifies the snapshot before loading it.
 The Hermes client is a separate process and does not need PyTorch.
 
-## What did the work?
+## What did the work in the original sum experiment?
 
 1. [audit.py](audit.py) runs the installed `run_agent.AIAgent` with a fixed
    system prompt. LFM3 generates the call to `list_artifacts`. Hermes executes
@@ -104,6 +114,7 @@ for this specific job. No LoRA, recurrent passes through the backbone or LastKV.
 
 ```sh
 python3 -B -m lfm_runtime.replay
+python3 -B -m lfm_runtime.ledger_replay
 scripts/verify --full
 ```
 
