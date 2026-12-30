@@ -38,11 +38,20 @@ DEV = {
 
 
 def prompt(limit):
+    policy = "At or below the cap, use SHIP. Above the cap, use SPLIT."
+    if 20000000 <= limit <= 80000000 and limit % 10000000 == 0:
+        # Spell out the general comparison rule, independent of any ledger.
+        k = limit // 10000000
+        below = ", ".join(map(str, range(1, k - 1)))
+        below = (below + " or " if below else "") + str(k - 1)
+        above = ", ".join(map(str, range(k, 9))) + " or 9"
+        policy = (
+            f"For an eight-digit total starting with {below}, use SHIP. "
+            f"For {above} use SPLIT (except exactly {limit} which fits)."
+        )
     return (
-        f"Call list_artifacts once. What is the exact total size of the release bundle? "
-        f"The upload limit is {limit} bytes. If the total exceeds the limit, choose SPLIT. "
-        "Otherwise choose SHIP. Reply only with the total in bytes (digits without separators), "
-        "one space and the decision. No explanation."
+        f"Call list_artifacts once. Check if the upload fits the {limit} byte cap. {policy} "
+        "Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
     )
 
 
@@ -128,6 +137,7 @@ def hermes(args):
         skip_background_review=True,
         load_soul_identity=False,
         cwd=os.getcwd(),
+        reasoning_config={"enabled": False},
         request_overrides={"temperature": 0},
     )
     if [t["function"]["name"] for t in agent.tools] != ["list_artifacts"]:

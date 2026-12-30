@@ -1,0 +1,234 @@
+[
+  {
+    "id": "dev-wire",
+    "sha256": "1f6bee132780f4300306e47699271e666c468b75259187b0c51bbade433b89c9",
+    "ledger": "full",
+    "quota": 45000000,
+    "tool_calls": 0,
+    "finish": [],
+    "completed": false,
+    "answer": null,
+    "request": null
+  },
+  {
+    "id": "dev1-visible",
+    "sha256": "7ba222ae9f78e7a547817895e1018e987059dfac0ac15bf6855a9c29428d6d84",
+    "ledger": "full",
+    "quota": 45000000,
+    "tool_calls": 0,
+    "finish": [],
+    "completed": false,
+    "answer": null,
+    "request": null
+  },
+  {
+    "id": "dev2-visible",
+    "sha256": "47329ffdfdd8e4e959eb02802f5c42ecec9f7798f2725a092391ac64ab118dd7",
+    "ledger": "full",
+    "quota": 45000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SHIP",
+    "request": "Call list_artifacts once. What is the exact total size of the release bundle? The upload limit is 45000000 bytes. If the total exceeds the limit, choose SPLIT. Otherwise choose SHIP. Reply only with the total in bytes (digits without separators), one space and the decision. No explanation."
+  },
+  {
+    "id": "dev3-visible",
+    "sha256": "fb78fa7241b6431d9f0b57f75f0c6dd682041c508eaf50ce8e423b09a03832ed",
+    "ledger": "full",
+    "quota": 45000000,
+    "tool_calls": 1,
+    "finish": [
+      "stop",
+      "tool_calls"
+    ],
+    "completed": false,
+    "answer": null,
+    "request": "Call list_artifacts once. Sum the file sizes in bytes. Decide if this release fits.\nSHIP if total <= 45000000 bytes.\nSPLIT if total > 45000000 bytes.\nRespond with only the exact total (digits, no commas), a space and the decision."
+  },
+  {
+    "id": "dev4-visible",
+    "sha256": "3795a0fe033651e9779d9182647f889723d634d3071633bcd0f0965e3aaa70b9",
+    "ledger": "full",
+    "quota": 45000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SHIP",
+    "request": "Call list_artifacts once. What is the exact total size of the release bundle? The upload limit is 45000000 bytes. If the total is less than or equal to 45000000, choose SHIP. If it is greater than 45000000, choose SPLIT. Reply only with the total in bytes (digits without separators), one space and the decision. No explanation."
+  },
+  {
+    "id": "dev5-visible",
+    "sha256": "b2061dddf39e22056b4faa0c239acf31e83e679ed9bbe26faa5f8d3e02137f8e",
+    "ledger": "full",
+    "quota": 45000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SPLIT",
+    "request": "Call list_artifacts once. Report the exact total size in bytes and whether the bundle fits. The limit is 45000000 bytes. At or below the limit: SHIP. Over the limit: SPLIT.\nExamples with other bundles:\n35000000 SHIP\n55000000 SPLIT\nReply only with the total in bytes (digits without separators), one space and the decision. No explanation."
+  },
+  {
+    "id": "dev5small-visible",
+    "sha256": "5e9168f90d4a618e08a02f8df12bf34c99568a8e7bcfe96dd531e14aa635596c",
+    "ledger": "small",
+    "quota": 45000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "37901076 SPLIT",
+    "request": "Call list_artifacts once. Report the exact total size in bytes and whether the bundle fits. The limit is 45000000 bytes. At or below the limit: SHIP. Over the limit: SPLIT.\nExamples with other bundles:\n35000000 SHIP\n55000000 SPLIT\nReply only with the total in bytes (digits without separators), one space and the decision. No explanation."
+  },
+  {
+    "id": "dev6-blank",
+    "sha256": "7ff3389bba9f1f8a96246fad235a8a199270cfe6795490a72a28fa8f48db10c9",
+    "ledger": "full",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "tool_calls"
+    ],
+    "completed": false,
+    "answer": null,
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6-native",
+    "sha256": "2e452c9c1607cba84e517675ddbc6019dada165fdff42343a5c31bfd9c5b89c0",
+    "ledger": "full",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SPLIT",
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6-stock",
+    "sha256": "a8794371bbab6d6e6b869c9c1f446b8d8484a084e1c83dad55448d6f3562b58a",
+    "ledger": "full",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "length"
+    ],
+    "completed": false,
+    "answer": null,
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6-sum",
+    "sha256": "68f51c68c168d0223f12376d95b761cfbe3a282bd006a6c20ab3048d70633193",
+    "ledger": "full",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SPLIT",
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6-visible",
+    "sha256": "0d53035ea66d584f8d297d2295a18de49ef6163ebd547ee24b7e0933999cb35c",
+    "ledger": "full",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SPLIT",
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6-wrong",
+    "sha256": "4640da371c25698f06998029e27d32e9e81cd54eed6973acec96981690d2f902",
+    "ledger": "full",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "37901076 SPLIT",
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6h-sum",
+    "sha256": "a719bfd5dc5305860278a1700b71fa069b0b28ed9a9ad3df3820856ef5654d84",
+    "ledger": "full",
+    "quota": 60000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SHIP",
+    "request": "Call list_artifacts once. Check if the upload fits the 60000000 byte cap. For an eight-digit total starting with 1, 2, 3, 4 or 5, use SHIP. For 6, 7, 8 or 9 use SPLIT (except exactly 60000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6h-visible",
+    "sha256": "810d7d3babc3b87c5d8e969d162e10b7b801922c02aaa1506439c5e1236ff9e5",
+    "ledger": "full",
+    "quota": 60000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "51421609 SHIP",
+    "request": "Call list_artifacts once. Check if the upload fits the 60000000 byte cap. For an eight-digit total starting with 1, 2, 3, 4 or 5, use SHIP. For 6, 7, 8 or 9 use SPLIT (except exactly 60000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6s-sum",
+    "sha256": "0835d9e947ed5eef2dc04d5dcdc712c17ca9c48719506ef7afd2524c0df0702f",
+    "ledger": "small",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "37901076 SPLIT",
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  },
+  {
+    "id": "dev6s-visible",
+    "sha256": "ce40471c09edb510712d0d61a4700f50cc0846841b1ee07be53120548b8df9eb",
+    "ledger": "small",
+    "quota": 40000000,
+    "tool_calls": 1,
+    "finish": [
+      "tool_calls",
+      "stop"
+    ],
+    "completed": true,
+    "answer": "37901076 SHIP",
+    "request": "Call list_artifacts once. Check if the upload fits the 40000000 byte cap. For an eight-digit total starting with 1, 2 or 3, use SHIP. For 4, 5, 6, 7, 8 or 9 use SPLIT (except exactly 40000000 which fits). Reply with just the exact total in bytes as digits, one space and SHIP or SPLIT."
+  }
+]

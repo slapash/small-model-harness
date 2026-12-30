@@ -24,6 +24,36 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+    def send_completion(self, stream, body):
+        if not stream:
+            return self.send_json(body)
+        # A buffered SSE event preserves strict whole-generation tool parsing.
+        choice = body.pop("choices")[0]
+        usage = body.pop("usage")
+        body["object"] = "chat.completion.chunk"
+        message = choice["message"]
+        for index, call in enumerate(message.get("tool_calls", [])):
+            call["index"] = index
+        events = [
+            dict(body, choices=[{"index": 0, "delta": message, "finish_reason": None}]),
+            dict(
+                body,
+                choices=[
+                    {"index": 0, "delta": {}, "finish_reason": choice["finish_reason"]}
+                ],
+            ),
+            dict(body, choices=[], usage=usage),
+        ]
+        data = (
+            "".join("data: " + json.dumps(event) + "\n\n" for event in events)
+            + "data: [DONE]\n\n"
+        )
+        self.send_response(200)
+        self.send_header("Content-Type", "text/event-stream")
+        self.send_header("Content-Length", str(len(data.encode())))
+        self.end_headers()
+        self.wfile.write(data.encode())
+
     def fail(self, status, reason):
         self.send_json(
             {"error": {"type": "invalid_request_error", "message": reason}}, status
@@ -91,14 +121,8 @@ class Handler(BaseHTTPRequestHandler):
                 or req.get("n", 1) != 1
             ):
                 raise ValueError("one greedy sample, 1-1024 tokens")
-            if (
-                req.get("stream")
-                or req.get("stop")
-                or req.get("tool_choice", "auto") != "auto"
-            ):
-                raise ValueError(
-                    "requires non-streaming auto tool choice without stop sequences"
-                )
+            if req.get("stop") or req.get("tool_choice", "auto") != "auto":
+                raise ValueError("requires auto tool choice without stop sequences")
             if trial:
                 record = {
                     "index": len(trial["calls"]),
@@ -128,7 +152,8 @@ class Handler(BaseHTTPRequestHandler):
             if trial:
                 record.update(raw=text, **audit)
             print(json.dumps(audit), flush=True)
-            self.send_json(
+            self.send_completion(
+                req.get("stream"),
                 {
                     "object": "chat.completion",
                     "created": int(time.time()),
@@ -142,7 +167,7 @@ class Handler(BaseHTTPRequestHandler):
                         "completion_tokens": audit["completion"],
                         "total_tokens": audit["prompt"] + audit["completion"],
                     },
-                }
+                },
             )
         except (KeyError, ValueError, TypeError, IndexError, AttributeError) as ex:
             print("invalid request:", type(ex).__name__, str(ex)[:120], flush=True)
