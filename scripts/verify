@@ -205,6 +205,11 @@ def check_consolidated_working_and_fails():
     assert sat['fieldkit_shared17_direct_grounded'] == 0 and sat['fieldkit_rules_grounded'] == 1050
     print('  fails/saturated_surgery_and_transfer: mismatched 1024/1024; 128/128 surgery; Fieldkit 0/1470')
 
+    # --- Track A1, Track A2, Track B ---
+    print(run('working/noncopying_transfer', 'replay.py').rstrip())
+    print(run('working/soft_superposition', 'replay.py').rstrip())
+    print(run('fails/read_probes_vs_surface', 'replay.py').rstrip())
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

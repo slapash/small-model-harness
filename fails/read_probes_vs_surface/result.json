@@ -1,0 +1,456 @@
+{
+  "experiment": "track_b_internal_read_probes",
+  "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+  "device": "Tesla T4",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.3"
+  },
+  "task_b1_error_detection": {
+    "error_rates": {
+      "train": 0.4167,
+      "val": 0.35,
+      "test": 0.4375
+    },
+    "acc_by_domain": {
+      "train": {
+        "arithmetic": "18/40",
+        "code_trace": "20/40",
+        "factual": "32/40"
+      },
+      "val": {
+        "arithmetic": "7/14",
+        "code_trace": "6/13",
+        "factual": "13/13"
+      },
+      "test": {
+        "arithmetic": "12/26",
+        "code_trace": "14/27",
+        "factual": "19/27"
+      }
+    },
+    "surface_baselines": {
+      "neg_top12_margin": {
+        "val_auroc": 0.7459,
+        "test_auroc": 0.6537
+      },
+      "neg_yn_margin": {
+        "val_auroc": 0.717,
+        "test_auroc": 0.6775
+      },
+      "full_entropy": {
+        "val_auroc": 0.7308,
+        "test_auroc": 0.6533
+      },
+      "yn_entropy": {
+        "val_auroc": 0.717,
+        "test_auroc": 0.6775
+      },
+      "neg_pmax": {
+        "val_auroc": 0.717,
+        "test_auroc": 0.6641
+      },
+      "surface_lr_all6": {
+        "best_lam": 1.0,
+        "val_auroc": 0.7253,
+        "test_auroc": 0.6927,
+        "test_acc_at_val_thresh": 0.6375
+      }
+    },
+    "layer_probes": {
+      "L0": {
+        "best_lam": 0.01,
+        "val_auroc": 0.5,
+        "test_auroc": 0.5,
+        "test_acc_at_val_thresh": 0.4375
+      },
+      "L6": {
+        "best_lam": 100.0,
+        "val_auroc": 0.8187,
+        "test_auroc": 0.5759,
+        "test_acc_at_val_thresh": 0.5625
+      },
+      "L12": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.8159,
+        "test_auroc": 0.6819,
+        "test_acc_at_val_thresh": 0.6
+      },
+      "L14": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.7967,
+        "test_auroc": 0.661,
+        "test_acc_at_val_thresh": 0.575
+      },
+      "L18": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.7912,
+        "test_auroc": 0.6616,
+        "test_acc_at_val_thresh": 0.5875
+      },
+      "L22": {
+        "best_lam": 100.0,
+        "val_auroc": 0.7665,
+        "test_auroc": 0.7473,
+        "test_acc_at_val_thresh": 0.6625
+      },
+      "L23": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.7747,
+        "test_auroc": 0.6813,
+        "test_acc_at_val_thresh": 0.6125
+      }
+    },
+    "layer_pca32_probes": {
+      "L0": {
+        "best_lam": 0.01,
+        "val_auroc": 0.5,
+        "test_auroc": 0.5,
+        "test_acc_at_val_thresh": 0.4375
+      },
+      "L6": {
+        "best_lam": 100.0,
+        "val_auroc": 0.8187,
+        "test_auroc": 0.6114,
+        "test_acc_at_val_thresh": 0.575
+      },
+      "L12": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.8352,
+        "test_auroc": 0.6749,
+        "test_acc_at_val_thresh": 0.625
+      },
+      "L14": {
+        "best_lam": 100.0,
+        "val_auroc": 0.7967,
+        "test_auroc": 0.7143,
+        "test_acc_at_val_thresh": 0.6375
+      },
+      "L18": {
+        "best_lam": 0.01,
+        "val_auroc": 0.8242,
+        "test_auroc": 0.6159,
+        "test_acc_at_val_thresh": 0.5625
+      },
+      "L22": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.7665,
+        "test_auroc": 0.6673,
+        "test_acc_at_val_thresh": 0.5875
+      },
+      "L23": {
+        "best_lam": 1000.0,
+        "val_auroc": 0.7775,
+        "test_auroc": 0.6724,
+        "test_acc_at_val_thresh": 0.6
+      }
+    },
+    "selective_routing": {
+      "neg_yn_margin": {
+        "base_model_acc": 0.5625,
+        "budget_20": {
+          "actual_route_rate": 0.1875,
+          "system_acc": 0.675,
+          "random_acc": 0.6445,
+          "oracle_acc": 0.75,
+          "gain_over_random_pp": 3.05
+        },
+        "budget_30": {
+          "actual_route_rate": 0.225,
+          "system_acc": 0.6875,
+          "random_acc": 0.6609,
+          "oracle_acc": 0.7875,
+          "gain_over_random_pp": 2.66
+        },
+        "budget_40": {
+          "actual_route_rate": 0.3875,
+          "system_acc": 0.7875,
+          "random_acc": 0.732,
+          "oracle_acc": 0.95,
+          "gain_over_random_pp": 5.55
+        },
+        "budget_50": {
+          "actual_route_rate": 0.5375,
+          "system_acc": 0.875,
+          "random_acc": 0.7977,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 7.73
+        }
+      },
+      "full_entropy": {
+        "base_model_acc": 0.5625,
+        "budget_20": {
+          "actual_route_rate": 0.1375,
+          "system_acc": 0.65,
+          "random_acc": 0.6227,
+          "oracle_acc": 0.7,
+          "gain_over_random_pp": 2.73
+        },
+        "budget_30": {
+          "actual_route_rate": 0.3125,
+          "system_acc": 0.725,
+          "random_acc": 0.6992,
+          "oracle_acc": 0.875,
+          "gain_over_random_pp": 2.58
+        },
+        "budget_40": {
+          "actual_route_rate": 0.4375,
+          "system_acc": 0.7875,
+          "random_acc": 0.7539,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 3.36
+        },
+        "budget_50": {
+          "actual_route_rate": 0.5125,
+          "system_acc": 0.85,
+          "random_acc": 0.7867,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 6.33
+        }
+      },
+      "surface_lr_all6": {
+        "base_model_acc": 0.5625,
+        "budget_20": {
+          "actual_route_rate": 0.175,
+          "system_acc": 0.6625,
+          "random_acc": 0.6391,
+          "oracle_acc": 0.7375,
+          "gain_over_random_pp": 2.34
+        },
+        "budget_30": {
+          "actual_route_rate": 0.225,
+          "system_acc": 0.7,
+          "random_acc": 0.6609,
+          "oracle_acc": 0.7875,
+          "gain_over_random_pp": 3.91
+        },
+        "budget_40": {
+          "actual_route_rate": 0.3125,
+          "system_acc": 0.75,
+          "random_acc": 0.6992,
+          "oracle_acc": 0.875,
+          "gain_over_random_pp": 5.08
+        },
+        "budget_50": {
+          "actual_route_rate": 0.55,
+          "system_acc": 0.875,
+          "random_acc": 0.8031,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 7.19
+        }
+      },
+      "probe_L12_early50pct": {
+        "base_model_acc": 0.5625,
+        "budget_20": {
+          "actual_route_rate": 0.1875,
+          "system_acc": 0.675,
+          "random_acc": 0.6445,
+          "oracle_acc": 0.75,
+          "gain_over_random_pp": 3.05
+        },
+        "budget_30": {
+          "actual_route_rate": 0.225,
+          "system_acc": 0.7,
+          "random_acc": 0.6609,
+          "oracle_acc": 0.7875,
+          "gain_over_random_pp": 3.91
+        },
+        "budget_40": {
+          "actual_route_rate": 0.3,
+          "system_acc": 0.7375,
+          "random_acc": 0.6937,
+          "oracle_acc": 0.8625,
+          "gain_over_random_pp": 4.38
+        },
+        "budget_50": {
+          "actual_route_rate": 0.3875,
+          "system_acc": 0.775,
+          "random_acc": 0.732,
+          "oracle_acc": 0.95,
+          "gain_over_random_pp": 4.3
+        }
+      },
+      "probe_L6_bestval": {
+        "base_model_acc": 0.5625,
+        "budget_20": {
+          "actual_route_rate": 0.175,
+          "system_acc": 0.6375,
+          "random_acc": 0.6391,
+          "oracle_acc": 0.7375,
+          "gain_over_random_pp": -0.16
+        },
+        "budget_30": {
+          "actual_route_rate": 0.3,
+          "system_acc": 0.7,
+          "random_acc": 0.6937,
+          "oracle_acc": 0.8625,
+          "gain_over_random_pp": 0.62
+        },
+        "budget_40": {
+          "actual_route_rate": 0.4,
+          "system_acc": 0.75,
+          "random_acc": 0.7375,
+          "oracle_acc": 0.9625,
+          "gain_over_random_pp": 1.25
+        },
+        "budget_50": {
+          "actual_route_rate": 0.45,
+          "system_acc": 0.775,
+          "random_acc": 0.7594,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 1.56
+        }
+      },
+      "combined_bestL_plus_surface": {
+        "base_model_acc": 0.5625,
+        "budget_20": {
+          "actual_route_rate": 0.4375,
+          "system_acc": 0.7875,
+          "random_acc": 0.7539,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 3.36
+        },
+        "budget_30": {
+          "actual_route_rate": 0.525,
+          "system_acc": 0.8375,
+          "random_acc": 0.7922,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 4.53
+        },
+        "budget_40": {
+          "actual_route_rate": 0.6375,
+          "system_acc": 0.8875,
+          "random_acc": 0.8414,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 4.61
+        },
+        "budget_50": {
+          "actual_route_rate": 0.7,
+          "system_acc": 0.925,
+          "random_acc": 0.8687,
+          "oracle_acc": 1.0,
+          "gain_over_random_pp": 5.63
+        }
+      }
+    },
+    "best_val_layer": 6,
+    "combined_bestL_pca16_plus_surface": {
+      "best_lam": 0.01,
+      "val_auroc": 0.8544,
+      "test_auroc": 0.6298,
+      "test_acc_at_val_thresh": 0.6125
+    },
+    "shuffled_label_null": {
+      "val_auroc": 0.5027,
+      "test_auroc": 0.4794
+    }
+  },
+  "task_b2_unseen_domain_tool_router": {
+    "prompt_length_only_test_auroc": 0.6906,
+    "zero_shot_prompt_router_test": {
+      "auroc": 0.3959,
+      "greedy_acc": 0.3125
+    },
+    "surface_baselines": {
+      "neg_yn_margin_test_auroc": 0.6609,
+      "full_entropy_test_auroc": 1.0,
+      "surface_lr_all6": {
+        "best_lam": 0.01,
+        "val_auroc": 0.825,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.7375
+      }
+    },
+    "layer_probes": {
+      "L0": {
+        "best_lam": 0.01,
+        "val_auroc": 0.5,
+        "test_auroc": 0.5,
+        "test_acc_at_val_thresh": 0.5
+      },
+      "L6": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.75
+      },
+      "L12": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 1.0
+      },
+      "L14": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 1.0
+      },
+      "L18": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.9875
+      },
+      "L22": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.9875
+      },
+      "L23": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.9875
+      }
+    },
+    "layer_pca16_probes": {
+      "L0": {
+        "best_lam": 0.01,
+        "val_auroc": 0.5,
+        "test_auroc": 0.5,
+        "test_acc_at_val_thresh": 0.5
+      },
+      "L6": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.75
+      },
+      "L12": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 1.0
+      },
+      "L14": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 1.0
+      },
+      "L18": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.9875
+      },
+      "L22": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.975
+      },
+      "L23": {
+        "best_lam": 0.01,
+        "val_auroc": 1.0,
+        "test_auroc": 1.0,
+        "test_acc_at_val_thresh": 0.975
+      }
+    }
+  },
+  "seconds": 94.674,
+  "finished_at": "2026-12-30T14:27:48.324439+00:00"
+}
