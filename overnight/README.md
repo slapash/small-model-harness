@@ -22,3 +22,7 @@ python3 -B overnight/replay.py result.json
 ```
 
 CPU validates tokenizer/rendering, split separation, full parameter count on meta, real writer and patch logic on a reduced random model. CPU predictions are never evidence. GPU validates all pinned assets, rechecks the contract, frozen full model and hook parity, then writes a dev lock **before** held-out inference. The resulting receipt embeds both the lock and the CPU check. No cache, training, constrained decoding or argmax over just the target codes. A visible gate failure deliberately omits downstream arms. Use a new disjoint panel for any follow-up that changes the method.
+
+### Lexical panels
+
+Use `lex_probe.py` instead of `probe.py` with `duo`, `independent` or `collision`, using distinct output paths for CPU and GPU. The JSON retains token IDs, both dev screens, the selected dev controls, the lock hash and raw top-two scores; `python3 -B overnight/lex_replay.py` grades them without inference. No test bank is built by the model until the dev lock is on disk. A failing visible gate invalidates the panel; controls on that split are diagnostic only, with no test following a dev visible failure. `outside` excludes ties and means a winner outside the current map, not necessarily malformed text. Wrong-map winners often belong outside by design. See `OVERNIGHT_LOG.md` for the fixed decision rule.
