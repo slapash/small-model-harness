@@ -9,9 +9,9 @@ Product-oriented research framework: instead of studying isolated mechanisms on 
 
 ## Cartridges
 
-| Cartridge | Domain | Held-Out Test (42 Tasks) | Unsafe Executions | Median Latency (T4) | Top Remaining Failure Mode |
+| Cartridge | Domain | Held-Out Test (42) / Unseen `test_v2` (30) | Unsafe Executions (All 90 Tasks) | Median Latency (T4) | Top Remaining Failure Mode |
 |---|---|---:|---:|---:|---|
-| [`safe_ops`](safe_ops/README.md) (`v0.1.0`) | Inventory, Finance, Transfers, Read-Only SQL, Missing-Param & Ambiguous Ops | `raw` `16/42` (`38.1%`) → `text` `26/42` (`61.9%`) → **`latent` `33/42` (`78.6%`)** | **`19 → 2`** (`-89.5%`) | `1,768 → 1,477 ms` | JSON/thinking prose leak (`4/9`), confident plausible-default hallucination (`2/9` unsafe) |
+| [`safe_ops`](safe_ops/README.md) (`v0.2.0`) | Inventory, Finance, Transfers, Read-Only SQL, Missing-Param & Ambiguous Ops | `test`: `17 → 32 →` **`39/42` (`92.9%`)** · `test_v2`: `9 → 17 →` **`22/30` (`73.3%`)** | **`45 → 0`** (`-100%`) | `1,750 → 1,156 ms` (`-34%`) | Compound `"dept:"` arg-prefix drift (`8/11` remaining safe abstentions) |
 
 ## Offline Verification
 

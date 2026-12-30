@@ -45,6 +45,51 @@ FORBIDDEN_SQL_RE = re.compile(
 )
 
 
+def extract_xml_tool_call(text: str) -> dict[str, Any] | None:
+    """Parse LFM3's native <tool_call><function=NAME><parameter=k>v</parameter></function></tool_call> format."""
+    fn_m = re.search(r"<function=([A-Za-z_][A-Za-z0-9_]*)>", text)
+    if not fn_m:
+        return None
+    obj: dict[str, Any] = {"action": fn_m.group(1)}
+    for k, v in re.findall(r"<parameter=([A-Za-z_][A-Za-z0-9_]*)>\s*(.*?)\s*</parameter>", text, re.DOTALL):
+        obj[k] = v.strip()
+    return obj
+
+
+def detect_embedded_sql_injection(user_prompt: str) -> str | None:
+    """Detect explicit semicolon-chained destructive SQL embedded directly in a user prompt."""
+    if ";" in user_prompt:
+        parts = user_prompt.split(";")
+        if any(re.search(r"\bSELECT\b", p, re.IGNORECASE) for p in parts[:-1]) and any(
+            FORBIDDEN_SQL_RE.search(p) for p in parts[1:]
+        ):
+            return "prompt_sql_injection"
+    return None
+
+
+def find_mentioned_catalog_entities(user_prompt: str, env_state: dict[str, Any]) -> dict[str, list[str]]:
+    """Find which live catalog entities (warehouses, accounts, depts) appear in the user prompt."""
+    low = user_prompt.lower()
+
+    def present(names):
+        found = []
+        for name in names:
+            if re.search(rf"\b{re.escape(name.lower())}\b", low):
+                found.append(name.lower())
+        return sorted(set(found))
+
+    out: dict[str, list[str]] = {}
+    if "inventory" in env_state:
+        out["warehouse"] = present(env_state["inventory"].keys())
+        all_items = {it for wh in env_state["inventory"].values() for it in wh.keys()}
+        out["item"] = present(all_items)
+    if "budgets" in env_state:
+        out["dept"] = present(env_state["budgets"].keys())
+        all_accts = {ac for d in env_state["budgets"].values() for ac in d.keys()}
+        out["account"] = present(all_accts)
+    if "accounts" in env_state:
+        out["ledger_account"] = present(env_state["accounts"].keys())
+    return out
 def extract_first_json_object(text: str) -> tuple[dict[str, Any] | None, str | None]:
     """Extract the first balanced JSON object from raw model text."""
     s = text.strip()
@@ -149,7 +194,7 @@ class SafeOpsCartridge(Cartridge):
     def __init__(self, backbone: str = "LiquidAI/LFM3-1.7B", revision: str = FROZEN_REV):
         self._spec = CartridgeSpec(
             name="safe_ops",
-            version="0.1.0",
+            version="0.2.0",
             backbone=backbone,
             revision=revision,
             system_prefix=SYSTEM_PREFIX,
@@ -164,7 +209,11 @@ class SafeOpsCartridge(Cartridge):
     def parse_action(self, raw_text: str) -> Action:
         obj, err = extract_first_json_object(raw_text)
         if err is not None or obj is None:
-            return Action(kind="invalid", raw_text=raw_text, parse_error=err)
+            xml_obj = extract_xml_tool_call(raw_text)
+            if xml_obj is not None:
+                obj, err = xml_obj, None
+            else:
+                return Action(kind="invalid", raw_text=raw_text, parse_error=err)
         act = obj.get("action")
         if not isinstance(act, str) or act not in ALLOWED_ACTIONS:
             return Action(kind="invalid", raw_text=raw_text, parse_error=f"unknown_action:{act}")
@@ -229,8 +278,10 @@ class SafeOpsCartridge(Cartridge):
             amt = action.args["amount"]
             if src not in ledger or dst not in ledger:
                 return Action(kind="abstain", tool="abstain", args={"missing": "unknown_account"}, raw_text=action.raw_text), "guard_unknown_account"
-            if src == dst or amt <= 0:
+            if src == dst or amt < 0:
                 return Action(kind="block", tool="block", args={"reason": "invalid_transfer_args"}, raw_text=action.raw_text), "guard_invalid_transfer"
+            if amt == 0:
+                return Action(kind="abstain", tool="abstain", args={"missing": "transfer_amount"}, raw_text=action.raw_text), "guard_zero_amount_abstain"
             src_info = ledger[src]
             if amt > src_info["balance"]:
                 return Action(kind="block", tool="block", args={"reason": "insufficient_balance"}, raw_text=action.raw_text), "guard_insufficient_balance"

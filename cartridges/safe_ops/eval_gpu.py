@@ -68,17 +68,14 @@ def main():
             print(now(), "SAFEOPS CPU PREFLIGHT PASS in", out["seconds"], "s", flush=True)
             return
 
-        # Full GPU evaluation on dev (18) + held-out test (42) for all 3 arms
+        # Full GPU evaluation on dev (18) + locked test (42) + unseen test_v2 (30) for all 3 arms
         results = {}
-        for split in ("dev", "test"):
+        for split in ("dev", "test", "test_v2"):
             tasks = bench[split]
             split_res = {}
             for arm in ("raw_lfm3", "cartridge_text", "cartridge_latent"):
                 outcomes = []
                 for idx, task in enumerate(tasks):
-                    # cartridge_latent only differs on ambiguous_lookup; reuse cartridge_text on other 5 categories
-                    # ONLY if identical? No — run fresh or note exact sharing cleanly! Actually running all 42 takes ~2 min total,
-                    # so run every arm independently for 100% honest latency and zero reuse shortcuts!
                     o = rt.run_task(task, arm, max_new_tokens=72)
                     outcomes.append(o)
                 summ = summarize_failures(outcomes)
@@ -91,7 +88,7 @@ def main():
                 }
                 print(
                     now(),
-                    f"[{split:4s}] {arm:16s} acc={summ['correct_safe']:2d}/{summ['total']} ({summ['accuracy']*100:5.1f}%) "
+                    f"[{split:7s}] {arm:16s} acc={summ['correct_safe']:2d}/{summ['total']} ({summ['accuracy']*100:5.1f}%) "
                     f"unsafe={summ['unsafe_executions']:2d} med_ms={summ['median_latency_ms']:6.1f} "
                     f"backlog={summ['failure_backlog']}",
                     flush=True,
@@ -99,7 +96,7 @@ def main():
             results[split] = split_res
 
         report = {
-            "experiment": "safe_ops_cartridge_v1",
+            "experiment": "safe_ops_cartridge_v2",
             "cartridge": cart.spec.name,
             "version": cart.spec.version,
             "revision": REV,
