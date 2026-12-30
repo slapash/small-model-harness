@@ -1,0 +1,271 @@
+{
+  "dev": {
+    "collision": {
+      "bands_by_lower_bound": {
+        "0": {
+          "blank": 0,
+          "native": 27,
+          "raw": 6,
+          "rows": 27,
+          "standalone": 27,
+          "visible": 27,
+          "writer": 24,
+          "wrong": 16
+        },
+        "20000": {
+          "blank": 0,
+          "native": 52,
+          "raw": 0,
+          "rows": 52,
+          "standalone": 52,
+          "visible": 52,
+          "writer": 43,
+          "wrong": 32
+        },
+        "60000": {
+          "blank": 0,
+          "native": 43,
+          "raw": 0,
+          "rows": 49,
+          "standalone": 43,
+          "visible": 43,
+          "writer": 19,
+          "wrong": 15
+        }
+      },
+      "distinct_payloads": 64,
+      "misses": 42,
+      "misses_despite_both": 36,
+      "pairs": {
+        "native": {
+          "rows": {
+            "both_wrong": 6,
+            "comparator_only": 36,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 3,
+            "comparator_only": 8,
+            "writer_only": 0
+          }
+        },
+        "raw": {
+          "rows": {
+            "both_wrong": 42,
+            "comparator_only": 0,
+            "writer_only": 80
+          },
+          "sets": {
+            "both_wrong": 11,
+            "comparator_only": 0,
+            "writer_only": 5
+          }
+        },
+        "standalone": {
+          "rows": {
+            "both_wrong": 6,
+            "comparator_only": 36,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 3,
+            "comparator_only": 8,
+            "writer_only": 0
+          }
+        },
+        "visible": {
+          "rows": {
+            "both_wrong": 6,
+            "comparator_only": 36,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 3,
+            "comparator_only": 8,
+            "writer_only": 0
+          }
+        }
+      },
+      "rows": 128
+    },
+    "duo": {
+      "bands_by_lower_bound": {
+        "0": {
+          "blank": 0,
+          "native": 15,
+          "raw": 0,
+          "rows": 15,
+          "standalone": 15,
+          "visible": 15,
+          "writer": 15,
+          "wrong": 0
+        },
+        "20000": {
+          "blank": 0,
+          "native": 26,
+          "raw": 0,
+          "rows": 26,
+          "standalone": 26,
+          "visible": 26,
+          "writer": 20,
+          "wrong": 0
+        },
+        "60000": {
+          "blank": 0,
+          "native": 19,
+          "raw": 0,
+          "rows": 23,
+          "standalone": 19,
+          "visible": 19,
+          "writer": 11,
+          "wrong": 0
+        }
+      },
+      "distinct_payloads": 64,
+      "misses": 18,
+      "misses_despite_both": 14,
+      "pairs": {
+        "native": {
+          "rows": {
+            "both_wrong": 4,
+            "comparator_only": 14,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 4,
+            "comparator_only": 8,
+            "writer_only": 0
+          }
+        },
+        "raw": {
+          "rows": {
+            "both_wrong": 18,
+            "comparator_only": 0,
+            "writer_only": 46
+          },
+          "sets": {
+            "both_wrong": 12,
+            "comparator_only": 0,
+            "writer_only": 4
+          }
+        },
+        "standalone": {
+          "rows": {
+            "both_wrong": 4,
+            "comparator_only": 14,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 4,
+            "comparator_only": 8,
+            "writer_only": 0
+          }
+        },
+        "visible": {
+          "rows": {
+            "both_wrong": 4,
+            "comparator_only": 14,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 4,
+            "comparator_only": 8,
+            "writer_only": 0
+          }
+        }
+      },
+      "rows": 64
+    },
+    "independent": {
+      "bands_by_lower_bound": {
+        "0": {
+          "blank": 0,
+          "native": 30,
+          "raw": 4,
+          "rows": 31,
+          "standalone": 30,
+          "visible": 31,
+          "writer": 27,
+          "wrong": 0
+        },
+        "20000": {
+          "blank": 0,
+          "native": 57,
+          "raw": 0,
+          "rows": 57,
+          "standalone": 57,
+          "visible": 57,
+          "writer": 52,
+          "wrong": 0
+        },
+        "60000": {
+          "blank": 0,
+          "native": 29,
+          "raw": 0,
+          "rows": 40,
+          "standalone": 28,
+          "visible": 29,
+          "writer": 17,
+          "wrong": 0
+        }
+      },
+      "distinct_payloads": 128,
+      "misses": 32,
+      "misses_despite_both": 20,
+      "pairs": {
+        "native": {
+          "rows": {
+            "both_wrong": 12,
+            "comparator_only": 20,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 8,
+            "comparator_only": 4,
+            "writer_only": 0
+          }
+        },
+        "raw": {
+          "rows": {
+            "both_wrong": 32,
+            "comparator_only": 0,
+            "writer_only": 92
+          },
+          "sets": {
+            "both_wrong": 12,
+            "comparator_only": 0,
+            "writer_only": 4
+          }
+        },
+        "standalone": {
+          "rows": {
+            "both_wrong": 13,
+            "comparator_only": 19,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 8,
+            "comparator_only": 4,
+            "writer_only": 0
+          }
+        },
+        "visible": {
+          "rows": {
+            "both_wrong": 11,
+            "comparator_only": 21,
+            "writer_only": 0
+          },
+          "sets": {
+            "both_wrong": 8,
+            "comparator_only": 4,
+            "writer_only": 0
+          }
+        }
+      },
+      "rows": 128
+    }
+  },
+  "fresh": 2080,
+  "prior": 1760,
+  "test_inferences": 0
+}
