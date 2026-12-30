@@ -1,0 +1,98 @@
+{
+  "distinct_keys": 800,
+  "runs": {
+    "edit": {
+      "blank_copied": 510,
+      "blank_identical": true,
+      "errors_set_map_key_token_margin": {
+        "native": [
+          [
+            37,
+            0,
+            3,
+            334,
+            1.0
+          ]
+        ],
+        "standalone": [],
+        "visible": [
+          [
+            50,
+            1,
+            1,
+            334,
+            6.5
+          ]
+        ],
+        "writer": []
+      },
+      "queries": 512,
+      "writer_minus_raw_complete_sets": 23,
+      "wrong_exact_twin": true
+    },
+    "pair": {
+      "blank_copied": 256,
+      "blank_identical": true,
+      "errors_set_map_key_token_margin": {
+        "native": [],
+        "standalone": [],
+        "visible": [],
+        "writer": []
+      },
+      "queries": 256,
+      "writer_minus_raw_complete_sets": 12,
+      "wrong_exact_twin": true
+    },
+    "quartet": {
+      "blank_copied": 512,
+      "blank_identical": true,
+      "errors_set_map_key_token_margin": {
+        "native": [
+          [
+            10,
+            1,
+            2,
+            410,
+            2.375
+          ],
+          [
+            39,
+            1,
+            3,
+            1549,
+            0.0
+          ],
+          [
+            46,
+            1,
+            2,
+            766,
+            3.25
+          ]
+        ],
+        "standalone": [],
+        "visible": [
+          [
+            10,
+            1,
+            2,
+            410,
+            2.0
+          ]
+        ],
+        "writer": [
+          [
+            10,
+            1,
+            2,
+            410,
+            0.75
+          ]
+        ]
+      },
+      "queries": 512,
+      "writer_minus_raw_complete_sets": 26,
+      "wrong_exact_twin": true
+    }
+  }
+}
