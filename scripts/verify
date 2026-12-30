@@ -277,6 +277,7 @@ def main():
         run('overnight', 'gain_replay.py')
         run('overnight', 'prefix_replay.py')
         run('overnight', 'prefix_audit.py', '--check')
+        run('overnight', 'quad_replay.py')
         run('overnight', 'gain_audit.py', '--check')
         run('overnight', 'strata_audit.py', '--check')
         run('overnight', 'audit.py', '--check')
