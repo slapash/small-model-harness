@@ -1,0 +1,18 @@
+# Plug-In Cartridges for Frozen `LFM3-1.7B` (`cartridges/`)
+
+Product-oriented research framework: instead of studying isolated mechanisms on toy lookup tables, we assemble our empirically verified primitives into swappable **Cartridges** around a strictly frozen `LFM3-1.7B` (`f72dfe953f534820b0cbbbff63b003fd2d43ced5`, BF16 SDPA, zero LoRA), benchmark them end-to-end against raw `LFM3-1.7B`, and let the **real remaining Failure Backlog** direct our next research sprint.
+
+## Architecture
+
+- [`base.py`](base.py) — Universal `Cartridge` ABC (`spec`, `parse_action`, `guard_action`, `execute_tool`), `Action`/`ToolResult`/`TaskOutcome` contracts, and automatic `summarize_failures()` backlog generator.
+- [`runtime.py`](runtime.py) — `FrozenCartridgeRuntime`: pre-compiles a cartridge's system contract into a reusable **hybrid KV + short-conv cached prefix**, performs greedy JSON decoding with early `}` stop, records free first-token surface margin/entropy, supports deterministic guard/repair turns, and exposes **1-slot post-Block-2 linear superposition** (`resolve_ambiguous_post_b2`) for 2-candidate ambiguity.
+
+## Cartridges
+
+| Cartridge | Domain | Held-Out Test (42 Tasks) | Unsafe Executions | Median Latency (T4) | Top Remaining Failure Mode |
+|---|---|---:|---:|---:|---|
+| [`safe_ops`](safe_ops/README.md) (`v0.1.0`) | Inventory, Finance, Transfers, Read-Only SQL, Missing-Param & Ambiguous Ops | `raw` `16/42` (`38.1%`) → `text` `26/42` (`61.9%`) → **`latent` `33/42` (`78.6%`)** | **`19 → 2`** (`-89.5%`) | `1,768 → 1,477 ms` | JSON/thinking prose leak (`4/9`), confident plausible-default hallucination (`2/9` unsafe) |
+
+## Offline Verification
+
+All unit tests and saved-receipt replays run inside `python3 -B scripts/verify --full` (stdlib only, no GPU or model download required).

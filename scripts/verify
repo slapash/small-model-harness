@@ -210,6 +210,10 @@ def check_consolidated_working_and_fails():
     print(run('working/soft_superposition', 'replay.py').rstrip())
     print(run('fails/read_probes_vs_surface', 'replay.py').rstrip())
 
+    # --- cartridges/safe_ops ---
+    run('cartridges/safe_ops', '-m', 'unittest', '-q')
+    print(run('cartridges/safe_ops', 'replay.py').rstrip())
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
