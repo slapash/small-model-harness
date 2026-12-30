@@ -1,0 +1,1272 @@
+{
+  "five": {
+    "choice": 0,
+    "dev": {
+      "answer_coverage": {
+        "388": 14,
+        "407": 13,
+        "410": 13,
+        "417": 13,
+        "502": 11
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 14,
+            "B": 14,
+            "C": 12,
+            "H": 14,
+            "X": 10
+          },
+          "outputs": {
+            "outside": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "other": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 14,
+            "B": 14,
+            "C": 12,
+            "H": 14,
+            "X": 10
+          },
+          "outputs": {
+            "table": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 8
+        },
+        "query_only": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "values_only": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "writer": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 14,
+            "B": 14,
+            "C": 12,
+            "H": 14,
+            "X": 10
+          },
+          "outputs": {
+            "query": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 14,
+            "B": 14,
+            "C": 12,
+            "H": 14,
+            "X": 10
+          },
+          "outputs": {
+            "query": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "1111": 64
+      },
+      "order": [
+        "visible",
+        "query_only",
+        "values_only",
+        "joint"
+      ],
+      "query_coverage": {
+        "A": 14,
+        "B": 14,
+        "C": 12,
+        "H": 14,
+        "X": 10
+      },
+      "rows": 64
+    },
+    "test": {
+      "answer_coverage": {
+        "388": 50,
+        "407": 49,
+        "410": 52,
+        "417": 54,
+        "502": 51
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 46,
+            "B": 48,
+            "C": 50,
+            "H": 56,
+            "X": 56
+          },
+          "outputs": {
+            "outside": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "other": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 46,
+            "B": 48,
+            "C": 50,
+            "H": 56,
+            "X": 56
+          },
+          "outputs": {
+            "table": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 32
+        },
+        "query_only": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "values_only": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "writer": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 46,
+            "B": 48,
+            "C": 50,
+            "H": 56,
+            "X": 56
+          },
+          "outputs": {
+            "query": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 46,
+            "B": 48,
+            "C": 50,
+            "H": 56,
+            "X": 56
+          },
+          "outputs": {
+            "query": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "1111": 256
+      },
+      "order": [
+        "visible",
+        "query_only",
+        "values_only",
+        "joint"
+      ],
+      "query_coverage": {
+        "A": 46,
+        "B": 48,
+        "C": 50,
+        "H": 56,
+        "X": 56
+      },
+      "rows": 256
+    },
+    "test_rows_repeating_dev_pair": 256,
+    "verdict": "pass"
+  },
+  "seven": {
+    "choice": 0,
+    "dev": {
+      "answer_coverage": {
+        "388": 8,
+        "407": 12,
+        "410": 8,
+        "417": 9,
+        "422": 8,
+        "502": 9,
+        "518": 10
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 8,
+            "B": 6,
+            "C": 12,
+            "H": 8,
+            "X": 10,
+            "Y": 10,
+            "Z": 10
+          },
+          "outputs": {
+            "outside": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "other": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 8,
+            "B": 6,
+            "C": 12,
+            "H": 8,
+            "X": 10,
+            "Y": 10,
+            "Z": 10
+          },
+          "outputs": {
+            "table": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 8
+        },
+        "query_only": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "values_only": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "writer": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 8,
+            "B": 6,
+            "C": 12,
+            "H": 8,
+            "X": 10,
+            "Y": 10,
+            "Z": 10
+          },
+          "outputs": {
+            "query": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 8,
+            "B": 6,
+            "C": 12,
+            "H": 8,
+            "X": 10,
+            "Y": 10,
+            "Z": 10
+          },
+          "outputs": {
+            "query": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "1111": 64
+      },
+      "order": [
+        "visible",
+        "query_only",
+        "values_only",
+        "joint"
+      ],
+      "query_coverage": {
+        "A": 8,
+        "B": 6,
+        "C": 12,
+        "H": 8,
+        "X": 10,
+        "Y": 10,
+        "Z": 10
+      },
+      "rows": 64
+    },
+    "test": {
+      "answer_coverage": {
+        "388": 41,
+        "407": 39,
+        "410": 32,
+        "417": 40,
+        "422": 30,
+        "502": 35,
+        "518": 39
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 38,
+            "B": 46,
+            "C": 32,
+            "H": 28,
+            "X": 48,
+            "Y": 32,
+            "Z": 32
+          },
+          "outputs": {
+            "outside": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 255,
+          "full": 31,
+          "miss_by_key": {
+            "B": 1
+          },
+          "outputs": {
+            "hit": 255,
+            "table": 1
+          },
+          "qboth": 127,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 127,
+          "vreverse": 0
+        },
+        "other": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 38,
+            "B": 46,
+            "C": 32,
+            "H": 28,
+            "X": 48,
+            "Y": 32,
+            "Z": 32
+          },
+          "outputs": {
+            "table": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 32
+        },
+        "query_only": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "values_only": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "writer": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 38,
+            "B": 46,
+            "C": 32,
+            "H": 28,
+            "X": 48,
+            "Y": 32,
+            "Z": 32
+          },
+          "outputs": {
+            "query": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 38,
+            "B": 46,
+            "C": 32,
+            "H": 28,
+            "X": 48,
+            "Y": 32,
+            "Z": 32
+          },
+          "outputs": {
+            "query": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "1111": 256
+      },
+      "order": [
+        "visible",
+        "query_only",
+        "values_only",
+        "joint"
+      ],
+      "query_coverage": {
+        "A": 38,
+        "B": 46,
+        "C": 32,
+        "H": 28,
+        "X": 48,
+        "Y": 32,
+        "Z": 32
+      },
+      "rows": 256
+    },
+    "test_rows_repeating_dev_pair": 201,
+    "verdict": "pass"
+  },
+  "six": {
+    "choice": 0,
+    "dev": {
+      "answer_coverage": {
+        "388": 6,
+        "407": 14,
+        "410": 11,
+        "417": 10,
+        "502": 10,
+        "518": 13
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 12,
+            "B": 14,
+            "C": 6,
+            "H": 14,
+            "X": 8,
+            "Y": 10
+          },
+          "outputs": {
+            "outside": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "other": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 12,
+            "B": 14,
+            "C": 6,
+            "H": 14,
+            "X": 8,
+            "Y": 10
+          },
+          "outputs": {
+            "table": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 8
+        },
+        "query_only": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "values_only": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 64,
+          "full": 8,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "writer": {
+          "correct": 62,
+          "full": 6,
+          "miss_by_key": {
+            "Y": 2
+          },
+          "outputs": {
+            "hit": 62,
+            "outside": 2
+          },
+          "qboth": 30,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 30,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 12,
+            "B": 14,
+            "C": 6,
+            "H": 14,
+            "X": 8,
+            "Y": 10
+          },
+          "outputs": {
+            "outside": 2,
+            "query": 62
+          },
+          "qboth": 0,
+          "qreverse": 6,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 12,
+            "B": 14,
+            "C": 6,
+            "H": 14,
+            "X": 8,
+            "Y": 10
+          },
+          "outputs": {
+            "query": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "1111": 64
+      },
+      "order": [
+        "visible",
+        "query_only",
+        "values_only",
+        "joint"
+      ],
+      "query_coverage": {
+        "A": 12,
+        "B": 14,
+        "C": 6,
+        "H": 14,
+        "X": 8,
+        "Y": 10
+      },
+      "rows": 64
+    },
+    "test": {
+      "answer_coverage": {
+        "388": 46,
+        "407": 37,
+        "410": 43,
+        "417": 41,
+        "502": 44,
+        "518": 45
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 34,
+            "B": 36,
+            "C": 40,
+            "H": 50,
+            "X": 46,
+            "Y": 50
+          },
+          "outputs": {
+            "outside": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "other": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 34,
+            "B": 36,
+            "C": 40,
+            "H": 50,
+            "X": 46,
+            "Y": 50
+          },
+          "outputs": {
+            "table": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 32
+        },
+        "query_only": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "values_only": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "writer": {
+          "correct": 256,
+          "full": 32,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 34,
+            "B": 36,
+            "C": 40,
+            "H": 50,
+            "X": 46,
+            "Y": 50
+          },
+          "outputs": {
+            "query": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "wrong": {
+          "correct": 0,
+          "full": 0,
+          "miss_by_key": {
+            "A": 34,
+            "B": 36,
+            "C": 40,
+            "H": 50,
+            "X": 46,
+            "Y": 50
+          },
+          "outputs": {
+            "query": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "1111": 256
+      },
+      "order": [
+        "visible",
+        "query_only",
+        "values_only",
+        "joint"
+      ],
+      "query_coverage": {
+        "A": 34,
+        "B": 36,
+        "C": 40,
+        "H": 50,
+        "X": 46,
+        "Y": 50
+      },
+      "rows": 256
+    },
+    "test_rows_repeating_dev_pair": 228,
+    "verdict": "pass"
+  }
+}

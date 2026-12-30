@@ -286,6 +286,7 @@ def main():
         run('overnight', 'relay_audit.py', '--check')
         run('overnight', 'contrast_replay.py')
         run('overnight', 'dual_replay.py')
+        run('overnight', 'dual_audit.py', '--check')
         run('overnight', 'contrast_audit.py', '--check')
         run('overnight', 'portable_audit.py', '--check')
         run('overnight', 'depth_audit.py', '--check')
