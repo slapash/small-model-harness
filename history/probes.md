@@ -4,7 +4,7 @@
 
 A probe can rank answers by risk, select a different option, or recover an intermediate fact. Those are three different outcomes. Only the second one changes the answer here. None of these probes writes into the model.
 
-[Aggregate measurements](probes.json) · [Earlier reader and writer experiments](README.md) · [Agent results](../harness/README.md)
+[Aggregate measurements](probes.json) · [Earlier reader and writer experiments](README.md) · [Agent results](../working/harness/README.md)
 
 ## Can a small head pick a better science answer?
 
@@ -45,7 +45,7 @@ In a separate allocation and scheduling study, we tried to recover both a bindin
 
 Prefill already includes the model’s internal state after reading the prompt. The tie tells us that adding **generation-time** states did not improve this count. It does not tell us that text alone is equivalent. [The full set of controls](probes.json) includes shuffled labels and random projection.
 
-The underlying model got 64/64 training and 40/42 development tasks right. Both scheduling misses ended at the generation limit, not with a completed wrong answer. The original rows record 2,048 generated tokens in each case; the public summary retains only the stop category and counts. Only two development worlds failed, below the minimum of ten for studying failure prediction. **Inconclusive for risk prediction.** Compare the [client budget correction](../harness/README.md) before treating a cutoff as a model error.
+The underlying model got 64/64 training and 40/42 development tasks right. Both scheduling misses ended at the generation limit, not with a completed wrong answer. The original rows record 2,048 generated tokens in each case; the public summary retains only the stop category and counts. Only two development worlds failed, below the minimum of ten for studying failure prediction. **Inconclusive for risk prediction.** Compare the [client budget correction](../working/harness/README.md) before treating a cutoff as a model error.
 
 **Run details.** Frozen LiquidAI/LFM3-1.7B (`f72dfe953f534820b0cbbbff63b003fd2d43ced5`), thinking enabled, 65,536-token context, seed 17. Each family had eight training and four development worlds with four variants each, plus five development controls. Variants of a world are correlated. The early-read counts reconstruct integer totals from the saved rates and assigned denominator; stop counts come from the 106 recorded outcomes.
 

@@ -44,3 +44,22 @@ def load_encoder(device="cpu"):
 
 def load_writer(device="cpu"):
     return _restore("e3r_writer", Writer(2048, 128, 6, 4, 4, 128), device)
+
+
+def load_receiver_lora(name, device="cpu"):
+    """Load one of the rank-8 FFN receiver LoRA state dicts (BF16 tensors)."""
+    if name not in {"receiver_text17", "receiver_mixed17", "receiver_mixed41"}:
+        raise ValueError(f"unknown receiver LoRA: {name}")
+    entry = json.loads((WEIGHTS / "manifest.json").read_text(encoding="utf-8"))[name]
+    data = (WEIGHTS / f"{name}.safetensors").read_bytes()
+    if hashlib.sha256(data).hexdigest() != entry["sha256"]:
+        raise ValueError(f"checksum mismatch: {name}")
+    tensors = load(data)
+    if {k: list(t.shape) for k, t in tensors.items()} != entry["tensors"]:
+        raise ValueError(f"invalid tensor inventory: {name}")
+    if not all(
+        t.dtype == torch.bfloat16 and torch.isfinite(t.float()).all()
+        for t in tensors.values()
+    ):
+        raise ValueError(f"expected finite bfloat16 tensors: {name}")
+    return {k: t.to(device) for k, t in tensors.items()}

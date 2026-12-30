@@ -10,7 +10,7 @@ The linked bus and transfer experiments use small randomly initialized transform
 
 ## Riemann-8K
 
-The authors report average pass@1 rising from 15.41% to 34.50% and pass@4 from 22.45% to 46.38% for Qwen3.8-27B after supervised training on verified Lean proofs. [6][7] These results do not measure the effect of adding examples at inference time to a 1.7B model, or count how many conversational turns a proof required. The [arithmetic pilot](../arithmetic/README.md) tests a separate hypothesis using original tasks, not these proofs or a fine-tuned checkpoint.
+The authors report average pass@1 rising from 15.41% to 34.50% and pass@4 from 22.45% to 46.38% for Qwen3.8-27B after supervised training on verified Lean proofs. [6][7] These results do not measure the effect of adding examples at inference time to a 1.7B model, or count how many conversational turns a proof required. The [arithmetic pilot](../fails/arithmetic/README.md) tests a separate hypothesis using original tasks, not these proofs or a fine-tuned checkpoint.
 
 ## Sources
 

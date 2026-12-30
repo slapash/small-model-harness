@@ -7,7 +7,8 @@ import torch
 from transformers import Lfm3Config, Lfm3ForCausalLM
 
 from . import kv_native as native
-from .checkpoints import load_encoder, load_reader, load_writer
+from .checkpoints import load_encoder, load_reader, load_receiver_lora, load_writer
+from .slot_patch import capture_slot, nearest_signature, swap_slot, write_slot
 from .decode import generate_with_taps
 from .gated_kv import Writer, memory_bank
 from .probe import LinearMulticlassProbe, SharedCandidateScorer
@@ -274,3 +275,30 @@ class InternalsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             generate_e3_forked(*args, mode="typo")
         self.assertFalse(any(m._forward_hooks for m in model.modules()))
+
+    def test_slot_patch_and_receiver_loras(self):
+        batch = torch.cat([self.ids, self.ids], dim=0)
+        pos = torch.tensor([2, 2])
+        with capture_slot(self.model.model.layers[2], pos) as cap:
+            base = self.model(batch, use_cache=False).logits
+        self.assertEqual(cap[0].shape, (2, 64))
+        with write_slot(self.model.model.layers[2], pos, cap[0]):
+            same = self.model(batch, use_cache=False).logits
+        self.assertTrue(torch.equal(base, same))
+        donor = torch.stack([cap[0][0] + 1.0, cap[0][1] - 1.0])
+        with write_slot(self.model.model.layers[2], pos, donor):
+            patched = self.model(batch, use_cache=False).logits
+        self.assertFalse(torch.equal(base, patched))
+        with write_slot(self.model.model.layers[2], pos, donor), swap_slot(
+            self.model.model.layers[3], pos, 1
+        ):
+            swapped = self.model(batch, use_cache=False).logits
+        self.assertFalse(torch.equal(patched, swapped))
+        ref = torch.tensor([[0.0, 0.0], [3.0, 0.0]])
+        idx, gap = nearest_signature(torch.tensor([[0.1, 0.0], [2.8, 0.0]]), ref)
+        self.assertEqual(idx.tolist(), [0, 1])
+        self.assertTrue((gap > 0).all())
+        self.assertFalse(any(m._forward_hooks for m in self.model.modules()))
+        for name in ("receiver_text17", "receiver_mixed17", "receiver_mixed41"):
+            sd = load_receiver_lora(name)
+            self.assertEqual(len(sd), 144)

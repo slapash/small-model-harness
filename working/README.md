@@ -1,0 +1,12 @@
+# Working Mechanisms & Positive Findings
+
+Everything in `working/` has replayable evidence (re-checked offline by `python3 -B scripts/verify --full`) and clear scope limits. These are **separate studies**—do not pool scores across them.
+
+| Directory | Mechanism | Headline Result | Scope / Next Step |
+|---|---|---|---|
+| [`slot_circuit`](slot_circuit/README.md) | Native block 0–2 residual transplant into `' item'` slot + causal circuit map | Frozen `LFM3-1.7B` solves **60/64** paired lookups vs **61/64** visible and **0/64** E3R bank. With `text17`/`mixed17`, transfers zero-shot to unseen `check` (Y/N): **56–60/64**. Maps exact circuit: slot read blocks 6–9 → unbound name at cue blocks 12–13 → attention binding blocks 14 & 22. | Proves the native receiver circuit exists; next step is training an open-vocabulary native-slot writer on hundreds of words. |
+| [`dispatch`](dispatch/README.md) | Grammar constraint + deterministic stock-rule executor | Paired inventory orders: `0/6 → 5/6` on `LFM3-1.7B` (`0/6` with grammar alone). | Dev pilot on 6 paired orders; validate on fresh orders. |
+| [`tools`](tools/README.md) (+ [`tools_dev`](tools_dev/README.md)) | State-aware deterministic tool-selection rule | `24/24` tool pairs (42 distinct states). Isolated contract patch in `tools_dev/`. | Retrieval arms B–D were invalidated by a binding defect (kept intact for audit). |
+| [`harness`](harness/README.md) | Advisory specialist checks + solver-first scheduling | SQL review caught `16/24` errors (`2` false alarms); GLiNER caught `8 → 16/20` swapped args; solver-first solved `3/3` schedules with 0 model calls. | Keep reviewers advisory; blind client assistance gave no net gain (`5/6` across clients). |
+| [`wtq_fallback`](wtq_fallback/README.md) | Cap-triggered 24-token short fallback on WikiTableQuestions | `115/200 → 126/200` (**+11 fixes, 0 regressions, +0.67% generated tokens**). Uncapped retry recovered `13/20` selected capped failures. | Post-hoc offline combination; validate on untouched questions with wall-clock latency. |
+| [`arc_lora`](arc_lora/README.md) | Ordinary task LoRA baseline + fixed-length KV prefill causality | ARC Challenge `41.55% → 67.21%`, Easy `52.14% → 84.02%` (seed 17). Fixed-length prefill causality: `0.0` leakage across 5 prefix lengths. | Ordinary LoRA is the baseline to beat; cached KV parity remains unresolved (`fails/kv_cache_and_b4_encoder`). |

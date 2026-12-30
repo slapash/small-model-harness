@@ -1,0 +1,93 @@
+{
+  "ep4": {
+    "loss": 0.7753,
+    "dev_k3": {
+      "native_acc": 0.9297,
+      "forced_acc": 0.9219,
+      "both_native": 0.8594,
+      "both_forced": 0.8594
+    },
+    "eval": {
+      "k=1": {
+        "d1_4": {
+          "native_acc": 0.8828,
+          "forced_acc": 0.8867,
+          "both_native": 0.8125,
+          "both_forced": 0.8203
+        },
+        "d5_8": {
+          "native_acc": 0.3125,
+          "forced_acc": 0.3164,
+          "both_native": 0.0859,
+          "both_forced": 0.0938
+        },
+        "shift_5_8": {
+          "native_acc": 0.2148,
+          "forced_acc": 0.2539,
+          "both_native": 0.0312,
+          "both_forced": 0.0547
+        }
+      },
+      "k=2": {
+        "d1_4": {
+          "native_acc": 0.9375,
+          "forced_acc": 0.9375,
+          "both_native": 0.8984,
+          "both_forced": 0.8984
+        },
+        "d5_8": {
+          "native_acc": 0.4609,
+          "forced_acc": 0.457,
+          "both_native": 0.2422,
+          "both_forced": 0.2422
+        },
+        "shift_5_8": {
+          "native_acc": 0.2852,
+          "forced_acc": 0.3164,
+          "both_native": 0.0781,
+          "both_forced": 0.0859
+        }
+      },
+      "k=3": {
+        "d1_4": {
+          "native_acc": 0.9414,
+          "forced_acc": 0.9414,
+          "both_native": 0.8906,
+          "both_forced": 0.8906
+        },
+        "d5_8": {
+          "native_acc": 0.4844,
+          "forced_acc": 0.4844,
+          "both_native": 0.25,
+          "both_forced": 0.25
+        },
+        "shift_5_8": {
+          "native_acc": 0.3008,
+          "forced_acc": 0.3125,
+          "both_native": 0.0859,
+          "both_forced": 0.0938
+        }
+      },
+      "k=4": {
+        "d1_4": {
+          "native_acc": 0.9219,
+          "forced_acc": 0.9219,
+          "both_native": 0.875,
+          "both_forced": 0.875
+        },
+        "d5_8": {
+          "native_acc": 0.457,
+          "forced_acc": 0.4609,
+          "both_native": 0.25,
+          "both_forced": 0.25
+        },
+        "shift_5_8": {
+          "native_acc": 0.293,
+          "forced_acc": 0.293,
+          "both_native": 0.0781,
+          "both_forced": 0.0781
+        }
+      }
+    }
+  }
+}

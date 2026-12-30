@@ -1,46 +1,46 @@
 # Small Model Harness
 
-Can a small, frozen language model use tools more reliably if a harness helps it read, decide or check its work? We study that question with LFM3-1.7B and smaller or specialized assistants. The unit of success is **a correct task outcome**, not a legal tool call or a convincing critique.
+Can a small language model (`LFM3-1.7B` and compact peers) become substantially more reliable through deterministic harnesses, internal-state interventions, or lightweight adapters—without hiding failures or inflating benchmarks? The unit of success is **a correct task outcome**, not a legal tool call, a lower distillation loss, or a plausible critique.
 
-The clearest gains came from giving the harness a narrow job it could check. In an inventory task, grammar alone solved 0/6 paired orders; grammar plus a stock rule solved 5/6. By contrast, adding a reviewer to a client that could already finish its answers fixed none of its errors. These are small, separate experiments, not a pooled benchmark.
+This repository consolidates our research into **four clear top-level buckets** so other researchers can inspect what works, learn from what failed, reuse the PyTorch intervention primitives, and verify every saved number offline:
 
-**[Run the internal read/write code](internals/README.md)** · [Trained weights](internals/weights/manifest.json). The optional Python package includes hidden-state probes, a reader, native KV injection, a gated KV writer and a rank-16 residual encoder. It is separate from the text harness and offline scoring scripts.
+- **[`working/`](working/README.md)** — Verified positive mechanisms and baselines (native-slot argument transplant & lookup circuit, deterministic dispatch/tool rules, cap-triggered WTQ fallback, ordinary ARC LoRA, fixed-length KV prefill causality).
+- **[`fails/`](fails/README.md)** — Preserved failures, negative results, and methodological traps (E3R open-vocab collapse & 2-way probe illusion, unvalidated `slot_trace` prompts, DORY-2 loop LoRA on ARC, B2 span-reader regression, cached KV parity & B4 encoder, saturated `w2` surgery & Fieldkit transfer, blind arithmetic review).
+- **[`internals/`](internals/README.md)** — Optional PyTorch package (`taps`, `probe`, `reader`, `kv_native`, `gated_kv`, `residual`, `slot_patch`) plus **6 verified auxiliary checkpoints** ([manifest](internals/weights/manifest.json)).
+- **[`history/`](history/README.md)** — Chronological archive of earlier graph, probe, Switchboard, and receipt studies.
 
-## Research guide
+## Research Guide: What Works vs. What Failed
 
-| Question | Finding | Evidence |
+| Question | Finding | Status & Evidence |
 |---|---|---|
-| Does a valid tool call do the right thing? | All 16 calls in one probe were legal; only two were right. | [Dispatch and routing](dispatch/README.md) |
-| Does the model need to decide at all? | A rule solved all 24 tool pairs. They contain only 42 distinct states. | [Tool selection](tools/README.md) |
-| Can a second pass repair an answer? | Blind arithmetic review fixed four answers and broke four. | [Arithmetic](arithmetic/README.md) |
-| Does a different client or reviewer help? | Pi, assisted Pi and Hermes missed the same task after the output cap was corrected. | [Client comparison](harness/README.md) |
-| Can specialists catch mistakes? | d1 flagged two correct queries. Role extraction helped detect swapped arguments, but could not establish intent. | [SQL review and GLiNER](harness/review.md) |
-| Can a reader use internal state better than text? | A graph reader solved 512/512 cases against 505/512 for a strong text baseline. Other controls closed much of the gap. | [Graph study](history/graph.md) · [ARC and early reading](history/probes.md) |
-| Can the model use a fact supplied mid-answer? | Text solved 6/8 development pairs. A learned internal update solved 2/8, tied with zero and random updates. | [Text vs internal updates](history/receipts.md) · [Earlier writer studies](history/README.md) |
+| Can a frozen model execute an operation on a latent argument? | **Yes.** Patching a native block 0–2 `"The object is NAME"` residual into the `' item'` slot solves **60/64** paired lookups on **frozen** `LFM3-1.7B` (vs **61/64** visible, **0/64** E3R bank), and transfers zero-shot to unseen Y/N `check` (**56–60/64**) once visible text works. | **Working:** [Native-slot circuit](working/slot_circuit/README.md) · [`slot_patch.py`](internals/slot_patch.py) |
+| Why did the E3R KV writer + receiver LoRA fail on unseen names? | `e3r_writer` was trained on only 12 words (~3× OOD distance collapse; 12/16 fresh words nearest `maple`), and 8-word LoRAs memorized 8 signatures. A 2-way zero-noise template probe scored 64/64 and falsely cleared the writer. | **Fail:** [E3R open-vocab collapse](fails/e3r_open_vocab_collapse/README.md) |
+| Does grammar + deterministic code beat unconstrained tool calls? | On six paired inventory orders, `LFM3-1.7B` went from **0/6** (stock or grammar alone) to **5/6** with grammar + stock rule. A state-aware tool rule solved **24/24** pairs. | **Working:** [Dispatch](working/dispatch/README.md) · [Tools](working/tools/README.md) |
+| Can decoding-budget fallback recover capped answers cheaply? | Falling back to a 24-token short answer *only* on 2,048-token cap hits raised WTQ from **115/200 → 126/200** (+11 fixes, 0 regressions, +0.67% tokens, offline replay). | **Working (needs fresh validation):** [WTQ fallback](working/wtq_fallback/README.md) |
+| Does looped LoRA (DORY-2) beat ordinary LoRA on real QA? | **Unproven.** Helped on synthetic 5–8-hop (`31.3% → 48.4%`), but on ARC Challenge ordinary LoRA already hit `41.55% → 67.21%` (Easy `84.02%`) and looping showed no clear win (`67.64%` Chal, `82.96%` Easy). | **Baseline:** [ARC LoRA](working/arc_lora/README.md) · **Fail:** [DORY-2 loop](fails/dory2_loop_lora/README.md) |
+| Does blind review, mid-answer residual encoding, or specialist switching help? | **No.** Blind arithmetic review fixed 4 and broke 4; B4 rank-16 encoder tied zero/noise (`2/8` vs text `6/8`); mismatched Switchboard specialist tied matched (`1,024/1,024`) and collapsed to `0/1,470` on Fieldkit. | **Fails:** [Arithmetic](fails/arithmetic/README.md) · [KV & B4](fails/kv_cache_and_b4_encoder/README.md) · [Surgery & transfer](fails/saturated_surgery_and_transfer/README.md) |
+| What about `slot_trace` 2-hop looping and frozen `check`? | **Invalidated by unvalidated prompts:** frozen `check` visible `13/64`; 2-hop `direct` visible `0/128`; `stage2` `oracle` `0/64` on `A:Y/B:X`; zero-shot block 14→10 repeat corrupted the frozen hybrid backbone. | **Fail:** [Broken slot prompts](fails/slot_broken_prompts/README.md) |
 
-**Open question:** [Can the harness learn when to intervene?](harness/calibration.md) This is a proposed experiment with independent feedback and a held-out evaluation, not a deployed learning loop. [Related work](history/related.md) distinguishes outside mechanisms from findings here.
+## Try It Offline
 
-## Try it offline
-
-Use Python 3.11+ and Git. No model download, API key, GPU or Python package installation is needed for the commands below.
+Use Python 3.11+ and Git. **No model download, API key, GPU, or external package installation is required** for the commands below:
 
 ```sh
 git clone https://github.com/slapash/small-model-harness.git
 cd small-model-harness
-printf '%s\n' '{"proposal":{"raw":"check(lake)","reason":"stop"},"catalog":["lake","oak"],"stock":{"lake":9,"oak":40},"quantity":7,"reserve":2}' | python3 -B dispatch/apply_policy.py
-```
 
-The decision is `release()` because 9 covers the order of 7 plus the reserve of 2. Change the stock for `lake` to 8 and the decision becomes `hold()`. Change `stop` to `length` to see the harness reject an incomplete response. **Nothing is ordered, released or modified.** The example supplies a model proposal by hand. [Use your own model output or adapt the lookup](dispatch/README.md).
+# 1. Try the deterministic inventory policy on a hand-supplied proposal:
+printf '%s\n' '{"proposal":{"raw":"check(lake)","reason":"stop"},"catalog":["lake","oak"],"stock":{"lake":9,"oak":40},"quantity":7,"reserve":2}' | python3 -B working/dispatch/apply_policy.py
 
-```sh
+# 2. Verify all SHA-256 digests, checkpoint headers, working/ replays, and fails/ replays:
 python3 -B scripts/verify --full
 ```
 
-This checks [data digests](SHA256SUMS), runs tests, replays saved decisions and scores, and checks the separate development fix. Omit `--full` to skip the Git-dependent patch test. A successful replay means the saved results check out, **including failed experiments**. It does not rerun inference or training.
+A green `scripts/verify --full` run confirms that every bundled artifact and saved result checks out offline—**including all archived failures**. It does not rerun GPU inference or training.
 
-## What changed the result?
+## What Changed the Result? (Paired Inventory Dispatch)
 
-An order counts only if the route is right **and** both inventory versions get the right decision. Each column is out of six orders, not twelve independent trials. The last two columns reuse the same route proposals and substitute code for the final decision.
+An order counts only if the route is right **and** both inventory states get the right decision (out of 6 paired orders):
 
 | Model | Ordinary | Grammar | Ordinary + rule | Grammar + rule |
 |---|---:|---:|---:|---:|
@@ -48,16 +48,15 @@ An order counts only if the route is right **and** both inventory versions get t
 | LFM2.5-1.2B | 0 | 0 | 0 | 2 |
 | Qwen3.5-4B | 3 | 3 | 5 | 5 |
 
-This is a development pilot, not a model ranking. These orders are now public. Use fresh, independently constructed cases to test generalization.
+## Where to Build Next
 
-## How to read the evidence
+If you want to push this work forward, the highest-leverage open problems are:
+1. **Open-vocabulary native-slot writer:** Train a lightweight projector on 500+ single- and multi-token concepts to target the block 0–2 `' item'` residual discovered in [`working/slot_circuit`](working/slot_circuit/README.md), evaluated zero-shot on held-out vocabulary on **frozen** `LFM3-1.7B` (with multi-way decoding, never 2-way template matching).
+2. **Trained recurrence over the binding window (blocks 11–14):** First enforce a visible-prompt preflight gate (`≥90%` across every mapping/order), then train recurrence against an iso-parameter non-looped LoRA.
+3. **Real-world validation:** Validate [`working/wtq_fallback`](working/wtq_fallback/README.md) on untouched questions with wall-clock latency, isolate formatting vs. token cap on Fieldkit, and resolve cached-generation parity before using KV banks in multi-token decode.
 
-The study pages explain the controls and what would change the conclusion. Evidence comes in three forms:
+## Repository Policy & Provenance
 
-- **Saved predictions:** the verifier can score them again, as in [dispatch](dispatch/README.md) and the [arithmetic pilot](arithmetic/README.md).
-- **Parsed answers, grades or votes:** the verifier can recount comparisons but cannot reconstruct the missing generations or private tests. See [client outcomes](harness/clients.json) and [receipt pairs](history/receipts.csv).
-- **Historical reports:** the [research history](history/README.md) preserves aggregate results, failed controls and limits on interpretation. Checking a file’s digest is not independent confirmation of a result.
-
-The repository contains selected code, synthetic examples, compact evidence and three trained auxiliary checkpoints. No conversation logs, base-model weights or third-party benchmark corpora are included.
-
-[MIT](LICENSE) covers the original code and documentation. References to other projects, datasets and model outputs do not relicense their source materials.
+- Contains selected code, synthetic examples, compact sanitized evidence, and six auxiliary `.safetensors` checkpoints (`r1_reader`, `e3r_writer`, `rank16_fact_encoder`, `receiver_text17`, `receiver_mixed17`, `receiver_mixed41`).
+- **No conversation logs, base-model weights, or third-party benchmark corpora** (e.g., WikiTableQuestions or ARC text) are redistributed.
+- [MIT](LICENSE) covers original code and documentation; referenced external models and datasets retain their own licenses.

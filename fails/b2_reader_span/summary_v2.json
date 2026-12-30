@@ -1,0 +1,82 @@
+{
+  "old_frozen_tap15_last_name": {
+    "exact_actions": "46/80",
+    "registry_triples": "1/16",
+    "reach_pairs": "11/16",
+    "spurious_total": 22
+  },
+  "rework_v2": {
+    "vague_sys_L14": {
+      "arm": "vague_sys_L14",
+      "n_params": 133446,
+      "fresh": {
+        "exact_actions": "33/80",
+        "exact_rate": 0.4125,
+        "registry_triples": "0/16",
+        "reach_pairs": "1/16",
+        "spurious_total": 0
+      },
+      "shuffled": {
+        "exact_actions": "22/80",
+        "exact_rate": 0.275,
+        "registry_triples": "0/16",
+        "reach_pairs": "0/16",
+        "spurious_total": 0
+      }
+    },
+    "vague_sys_L22": {
+      "arm": "vague_sys_L22",
+      "n_params": 133446,
+      "fresh": {
+        "exact_actions": "28/80",
+        "exact_rate": 0.35,
+        "registry_triples": "0/16",
+        "reach_pairs": "3/16",
+        "spurious_total": 0
+      },
+      "shuffled": {
+        "exact_actions": "16/80",
+        "exact_rate": 0.2,
+        "registry_triples": "0/16",
+        "reach_pairs": "0/16",
+        "spurious_total": 0
+      }
+    },
+    "policy_sys_L14": {
+      "arm": "policy_sys_L14",
+      "n_params": 133446,
+      "fresh": {
+        "exact_actions": "47/80",
+        "exact_rate": 0.5875,
+        "registry_triples": "5/16",
+        "reach_pairs": "2/16",
+        "spurious_total": 0
+      },
+      "shuffled": {
+        "exact_actions": "28/80",
+        "exact_rate": 0.35,
+        "registry_triples": "2/16",
+        "reach_pairs": "0/16",
+        "spurious_total": 0
+      }
+    },
+    "policy_sys_L22": {
+      "arm": "policy_sys_L22",
+      "n_params": 133446,
+      "fresh": {
+        "exact_actions": "30/80",
+        "exact_rate": 0.375,
+        "registry_triples": "0/16",
+        "reach_pairs": "3/16",
+        "spurious_total": 0
+      },
+      "shuffled": {
+        "exact_actions": "19/80",
+        "exact_rate": 0.2375,
+        "registry_triples": "0/16",
+        "reach_pairs": "0/16",
+        "spurious_total": 0
+      }
+    }
+  }
+}

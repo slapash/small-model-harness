@@ -1,0 +1,815 @@
+{
+  "dev": {
+    "bank": {
+      "edges": {
+        "mixed41": {
+          "amber/hazel": {
+            "answer_A": 6,
+            "correct": 14,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 6,
+            "n": 16
+          },
+          "basil/cedar": {
+            "answer_A": 9,
+            "correct": 9,
+            "first_row": 9,
+            "invalid": 0,
+            "lexical_first": 15,
+            "n": 16
+          },
+          "cobalt/ember": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "flint/grove": {
+            "answer_A": 10,
+            "correct": 10,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 14,
+            "n": 16
+          }
+        },
+        "v2": {
+          "amber/hazel": {
+            "answer_A": 7,
+            "correct": 13,
+            "first_row": 5,
+            "invalid": 0,
+            "lexical_first": 5,
+            "n": 16
+          },
+          "basil/cedar": {
+            "answer_A": 11,
+            "correct": 13,
+            "first_row": 11,
+            "invalid": 0,
+            "lexical_first": 9,
+            "n": 16
+          },
+          "cobalt/ember": {
+            "answer_A": 10,
+            "correct": 14,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 10,
+            "n": 16
+          },
+          "flint/grove": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 0,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 49,
+        "any_invalid": 0,
+        "both_right": 41,
+        "both_wrong": 8,
+        "n": 64
+      }
+    },
+    "blank": {
+      "edges": {
+        "mixed41": {
+          "amber/hazel": {
+            "answer_A": 12,
+            "correct": 8,
+            "first_row": 12,
+            "invalid": 0,
+            "lexical_first": 4,
+            "n": 16
+          },
+          "basil/cedar": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 0,
+            "n": 16
+          },
+          "cobalt/ember": {
+            "answer_A": 12,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "flint/grove": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 16,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        },
+        "v2": {
+          "amber/hazel": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 0,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "basil/cedar": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 0,
+            "n": 16
+          },
+          "cobalt/ember": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "flint/grove": {
+            "answer_A": 6,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 14,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 38,
+        "any_invalid": 0,
+        "both_right": 19,
+        "both_wrong": 19,
+        "n": 64
+      }
+    },
+    "text": {
+      "edges": {
+        "mixed41": {
+          "amber/hazel": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "basil/cedar": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "cobalt/ember": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "flint/grove": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        },
+        "v2": {
+          "amber/hazel": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "basil/cedar": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "cobalt/ember": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "flint/grove": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 64,
+        "any_invalid": 0,
+        "both_right": 64,
+        "both_wrong": 0,
+        "n": 64
+      }
+    }
+  },
+  "novel": {
+    "bank": {
+      "edges": {
+        "mixed41": {
+          "ivory/jasper": {
+            "answer_A": 9,
+            "correct": 7,
+            "first_row": 7,
+            "invalid": 0,
+            "lexical_first": 15,
+            "n": 16
+          },
+          "ivory/larch": {
+            "answer_A": 10,
+            "correct": 10,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 14,
+            "n": 16
+          },
+          "ivory/maple": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "jasper/larch": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 0,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "jasper/maple": {
+            "answer_A": 12,
+            "correct": 4,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 4,
+            "n": 16
+          },
+          "larch/maple": {
+            "answer_A": 14,
+            "correct": 6,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 6,
+            "n": 16
+          }
+        },
+        "v2": {
+          "ivory/jasper": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "ivory/larch": {
+            "answer_A": 10,
+            "correct": 10,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 14,
+            "n": 16
+          },
+          "ivory/maple": {
+            "answer_A": 9,
+            "correct": 9,
+            "first_row": 7,
+            "invalid": 0,
+            "lexical_first": 15,
+            "n": 16
+          },
+          "jasper/larch": {
+            "answer_A": 11,
+            "correct": 7,
+            "first_row": 3,
+            "invalid": 0,
+            "lexical_first": 5,
+            "n": 16
+          },
+          "jasper/maple": {
+            "answer_A": 14,
+            "correct": 6,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 6,
+            "n": 16
+          },
+          "larch/maple": {
+            "answer_A": 13,
+            "correct": 5,
+            "first_row": 7,
+            "invalid": 0,
+            "lexical_first": 7,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 88,
+        "any_invalid": 0,
+        "both_right": 40,
+        "both_wrong": 48,
+        "n": 96
+      }
+    },
+    "blank": {
+      "edges": {
+        "mixed41": {
+          "ivory/jasper": {
+            "answer_A": 14,
+            "correct": 8,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 10,
+            "n": 16
+          },
+          "ivory/larch": {
+            "answer_A": 16,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ivory/maple": {
+            "answer_A": 16,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "jasper/larch": {
+            "answer_A": 10,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 2,
+            "n": 16
+          },
+          "jasper/maple": {
+            "answer_A": 12,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 4,
+            "n": 16
+          },
+          "larch/maple": {
+            "answer_A": 14,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 10,
+            "n": 16
+          }
+        },
+        "v2": {
+          "ivory/jasper": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "ivory/larch": {
+            "answer_A": 10,
+            "correct": 8,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 14,
+            "n": 16
+          },
+          "ivory/maple": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "jasper/larch": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 0,
+            "n": 16
+          },
+          "jasper/maple": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 0,
+            "n": 16
+          },
+          "larch/maple": {
+            "answer_A": 4,
+            "correct": 8,
+            "first_row": 4,
+            "invalid": 0,
+            "lexical_first": 12,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 60,
+        "any_invalid": 0,
+        "both_right": 30,
+        "both_wrong": 30,
+        "n": 96
+      }
+    },
+    "text": {
+      "edges": {
+        "mixed41": {
+          "ivory/jasper": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ivory/larch": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ivory/maple": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "jasper/larch": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "jasper/maple": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "larch/maple": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        },
+        "v2": {
+          "ivory/jasper": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ivory/larch": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ivory/maple": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "jasper/larch": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "jasper/maple": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "larch/maple": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 96,
+        "any_invalid": 0,
+        "both_right": 96,
+        "both_wrong": 0,
+        "n": 96
+      }
+    }
+  },
+  "recombine": {
+    "bank": {
+      "edges": {
+        "mixed41": {
+          "amber/basil": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "cedar/cobalt": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ember/flint": {
+            "answer_A": 10,
+            "correct": 14,
+            "first_row": 6,
+            "invalid": 0,
+            "lexical_first": 6,
+            "n": 16
+          },
+          "grove/hazel": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        },
+        "v2": {
+          "amber/basil": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "cedar/cobalt": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ember/flint": {
+            "answer_A": 8,
+            "correct": 10,
+            "first_row": 2,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "grove/hazel": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 60,
+        "any_invalid": 0,
+        "both_right": 58,
+        "both_wrong": 2,
+        "n": 64
+      }
+    },
+    "blank": {
+      "edges": {
+        "mixed41": {
+          "amber/basil": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "cedar/cobalt": {
+            "answer_A": 12,
+            "correct": 8,
+            "first_row": 12,
+            "invalid": 0,
+            "lexical_first": 12,
+            "n": 16
+          },
+          "ember/flint": {
+            "answer_A": 10,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 14,
+            "n": 16
+          },
+          "grove/hazel": {
+            "answer_A": 14,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 6,
+            "n": 16
+          }
+        },
+        "v2": {
+          "amber/basil": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 16,
+            "n": 16
+          },
+          "cedar/cobalt": {
+            "answer_A": 6,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 6,
+            "n": 16
+          },
+          "ember/flint": {
+            "answer_A": 10,
+            "correct": 8,
+            "first_row": 10,
+            "invalid": 0,
+            "lexical_first": 2,
+            "n": 16
+          },
+          "grove/hazel": {
+            "answer_A": 8,
+            "correct": 8,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 0,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 40,
+        "any_invalid": 0,
+        "both_right": 20,
+        "both_wrong": 20,
+        "n": 64
+      }
+    },
+    "text": {
+      "edges": {
+        "mixed41": {
+          "amber/basil": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "cedar/cobalt": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ember/flint": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "grove/hazel": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        },
+        "v2": {
+          "amber/basil": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "cedar/cobalt": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "ember/flint": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          },
+          "grove/hazel": {
+            "answer_A": 8,
+            "correct": 16,
+            "first_row": 8,
+            "invalid": 0,
+            "lexical_first": 8,
+            "n": 16
+          }
+        }
+      },
+      "seeds": {
+        "agree": 64,
+        "any_invalid": 0,
+        "both_right": 64,
+        "both_wrong": 0,
+        "n": 64
+      }
+    }
+  }
+}

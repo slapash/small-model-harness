@@ -6,7 +6,7 @@
 
 The original question was whether a small module could make a frozen language model a better decision maker. The most useful distinction turned out to be between **choosing the right operation**, **computing its answer**, and **communicating that answer**. A system can be perfect at the last two while failing the first.
 
-This directory contains historical reports and sanitized aggregate audits, **not** a replay of the original training or inference. Some entries refer to original experiment labels and file names for provenance. The root verifier checks the integrity of the included data and recounts the compact-text receipt pairs, not the underlying historical runs. For replayable results, see [dispatch](../dispatch/README.md), [arithmetic](../arithmetic/README.md) and [tools](../tools/README.md). These are different experiments; do not pool the scores.
+This directory contains historical reports and sanitized aggregate audits, **not** a replay of the original training or inference. Some entries refer to original experiment labels and file names for provenance. The root verifier checks the integrity of the included data and recounts the compact-text receipt pairs, not the underlying historical runs. For replayable results, see [dispatch](../working/dispatch/README.md), [arithmetic](../fails/arithmetic/README.md) and [tools](../working/tools/README.md). These are different experiments; do not pool the scores.
 
 ## Graphs, hidden states and cache interventions
 
@@ -35,14 +35,14 @@ On 200 matched WikiTableQuestions examples the longer thinking condition (2,048 
 
 ## Reader transfer and writer readiness (B1–B2)
 
-The [first reader](reader-1.json) reported 95.83% on its triple metric. The uncertainty interval for the tap 15 advantage over tap 14 crossed zero. The [second reader](reader-2.json) had an invalid 144-case strict comparison. In the [frozen transfer test](../dispatch/README.md), replay was 20/20 but only one of 16 fresh groups had a correct triple. A prompt parser solved all 16. Reader-driven feedback stopped there.
+The [first reader](reader-1.json) reported 95.83% on its triple metric. The uncertainty interval for the tap 15 advantage over tap 14 crossed zero. The [second reader](reader-2.json) had an invalid 144-case strict comparison. In the [frozen transfer test](../working/dispatch/README.md), replay was 20/20 but only one of 16 fresh groups had a correct triple. A prompt parser solved all 16. Reader-driven feedback stopped there.
 
 The [writer audit](writer-audit.json) identified failures in the original offline checks and command-line behavior. The [repaired offline checks](writer-offline.json) covered 59 tests, 26 checks, 48 edge pairs and 48 distractor pairs; 83 historical and 22 rebuilt hashes matched. **Not validated on the real model runtime.** A passing offline test is not a successful hidden-state write.
 
 ## What survived in the public harness
 
-1. [Dispatch](../dispatch/README.md): constrain proposals and let trusted code apply evidence. On six development orders LFM3 went from zero complete successes to five with both interventions; the grammar alone did not help. A legal but wrong selection remains possible.
-2. [Arithmetic](../arithmetic/README.md): blind review fixed four and broke four. Under the 160-token limit, 66 of 120 measured calls hit the length limit. The prompt examples did not establish a replacement for review.
-3. [Tool policies](../tools/README.md): the state-aware rule was already perfect. A binding defect invalidated the retrieval comparison, and several states were repeated. The maintenance patch is not a corrected performance estimate.
+1. [Dispatch](../working/dispatch/README.md): constrain proposals and let trusted code apply evidence. On six development orders LFM3 went from zero complete successes to five with both interventions; the grammar alone did not help. A legal but wrong selection remains possible.
+2. [Arithmetic](../fails/arithmetic/README.md): blind review fixed four and broke four. Under the 160-token limit, 66 of 120 measured calls hit the length limit. The prompt examples did not establish a replacement for review.
+3. [Tool policies](../working/tools/README.md): the state-aware rule was already perfect. A binding defect invalidated the retrieval comparison, and several states were repeated. The maintenance patch is not a corrected performance estimate.
 
 [Related work and source checks](related.md) explain why the adapter and proof-training results motivated experiments rather than serving as evidence for this harness.

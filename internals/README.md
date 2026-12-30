@@ -1,15 +1,17 @@
 # Reading and writing LFM3 states
 
-This package contains the intervention code and **three trained auxiliary checkpoints**. The reader predicts an operation and two arguments. The two trained writers do different jobs: one carries an identity already supplied to it; the other tries to convey a fact without knowing which answer is wanted. Neither changes the backbone weights.
+This package contains the intervention code and **six trained auxiliary checkpoints** (three standalone heads plus three rank-8 FFN receiver LoRAs). The reader predicts an operation and two arguments. The two trained writers do different jobs: one carries a closed-vocabulary identity (`e3r_writer`, 12 training names); the other tries to convey a fact without knowing which answer is wanted (`rank16_fact_encoder`). `slot_patch.py` provides single-site residual write/swap/capture hooks for native-space slot transplants ([`working/slot_circuit`](../working/slot_circuit/README.md)). Neither changes the backbone weights.
 
 | Interface | Implementation | What to load | What it demonstrates |
 |---|---|---|---|
 | Read hidden states during generation | [Taps](taps.py) · [cached decode](decode.py) | No parameters | Capture a prefix without changing its tokens. |
+| Single-site residual transplant & swaps | [Slot patching](slot_patch.py) | No parameters | Frozen `LFM3-1.7B` solves [60/64 paired lookups](../working/slot_circuit/README.md) via block 0–2 slot writes and maps the blocks 6–22 binding circuit. |
 | Fit early-read probes | [Probes](probe.py) · [scoring](score.py) | Refit on your training records | At step eight, adding live hidden states tied the best comparison at [16/42](../history/probes.md). |
-| Read intent and arguments (R1) | [Reader](reader.py) | [567,556 parameters](weights/r1_reader.safetensors) | Four candidates, two pointers. This is a separate trained head, not the fitted early-read probes. |
+| Read intent and arguments (R1) | [Reader](reader.py) | [567,556 parameters](weights/r1_reader.safetensors) | Four candidates, two pointers. Separate trained head; rework regressed reachability ([`fails/b2_reader_span`](../fails/b2_reader_span/README.md)). |
 | Append four native KV positions | [Cache operations](kv_native.py) | Supply a block; no trained weights needed | Fork a cache without adding tokens or advancing convolutions. |
-| Supply a known identity (E3R) | [Gated KV writer](gated_kv.py) | [4,138,630 parameters](weights/e3r_writer.safetensors) | [256/256 vs 5/256 masked](../history/README.md) on the fresh set. This tests transport, not finding the answer. |
+| Supply a known identity (E3R) | [Gated KV writer](gated_kv.py) | [4,138,630 parameters](weights/e3r_writer.safetensors) | Closed 12-word hash ([256/256](../history/README.md) on trained names; collapses on open vocabulary: [`fails/e3r_open_vocab_collapse`](../fails/e3r_open_vocab_collapse/README.md)). |
 | Supply a receipt (B4 E3) | [Rank-16 encoder and residual write](residual.py) | [69,664 parameters](weights/rank16_fact_encoder.safetensors) | [2/8 pairs](../history/receipts.md), tied with zero and noise. Plain text won with 6/8. |
+| Receiver LoRA adapters (rank-8 FFN, BF16) | [`load_receiver_lora`](checkpoints.py) | [`receiver_text17`](weights/receiver_text17.safetensors) · [`receiver_mixed17`](weights/receiver_mixed17.safetensors) · [`receiver_mixed41`](weights/receiver_mixed41.safetensors) (5.60M params each) | `text17` (visible-only) and `mixed17`/`mixed41` (8-name E3R + visible). All three achieve 64/64 on native `slot2` lookup and `text17`/`mixed17` reach 56–60/64 on unseen `check`, while E3R fails on unseen names ([`fails/e3r_open_vocab_collapse`](../fails/e3r_open_vocab_collapse/README.md)). |
 
 ## Run without a pretrained model
 
@@ -137,6 +139,6 @@ Copying KV alone leaves the convolution state unchanged. `kv_native.replay` addi
 
 ## Checkpoint provenance
 
-The repository's MIT license covers the three auxiliary weight files, not the separately obtained backbone. A clone can verify the exported files and run the modules. Repeating the source-to-export comparison requires the original training checkpoints and runners, which are not included.
+The repository's MIT license covers the six auxiliary weight files (`r1_reader`, `e3r_writer`, `rank16_fact_encoder`, `receiver_text17`, `receiver_mixed17`, `receiver_mixed41`), not the separately obtained backbone. A clone can verify the exported files and run the modules. Repeating the source-to-export comparison requires the original training checkpoints and runners, which are not included.
 
-The [manifest](weights/manifest.json) lists original checkpoint basenames and hashes, exported SHA-256 digests, tensor names, shapes and parameter counts. The [loaders](checkpoints.py) validate the file, check finite FP32 tensors and restore strict state dictionaries. R1's two centering buffers are included but not counted as trainable parameters. No pickled objects, base-model embeddings, optimizer states or training examples are needed. The release checks compared exported tensors bit-for-bit against the original states and compared forward outputs on matching inputs. That is a conversion check, not a rerun of the studies.
+The [manifest](weights/manifest.json) lists original checkpoint basenames and hashes, exported SHA-256 digests, tensor names, shapes, dtypes (`F32` for the three heads, `BF16` for the three rank-8 FFN receiver LoRAs), and parameter counts. The [loaders](checkpoints.py) validate the file, check finite tensors, and restore strict state dictionaries. R1's two centering buffers are included but not counted as trainable parameters. No pickled objects, base-model embeddings, optimizer states or training examples are needed. The release checks compared exported tensors bit-for-bit against the original states and compared forward outputs on matching inputs. That is a conversion check, not a rerun of the studies.

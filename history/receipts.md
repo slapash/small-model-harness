@@ -24,7 +24,7 @@ With text, 14/16 individual answers were correct. Five of six changed-target pai
 
 ## Why the generation limit mattered
 
-The initial 1,024-token run scored **0/8** for compact text. With a 16,384-token ceiling, every successful pair included at least one continuation longer than 1,024 tokens. This makes the original limit a material confound. The first run retained only aggregate results, so we cannot classify each original failure. The [client comparison](../harness/README.md) encountered a separate output-budget issue.
+The initial 1,024-token run scored **0/8** for compact text. With a 16,384-token ceiling, every successful pair included at least one continuation longer than 1,024 tokens. This makes the original limit a material confound. The first run retained only aggregate results, so we cannot classify each original failure. The [client comparison](../working/harness/README.md) encountered a separate output-budget issue.
 
 ## What did the internal update learn?
 

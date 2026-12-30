@@ -1,0 +1,453 @@
+{
+ "checked_utc": "2026-12-29T15:02:03Z",
+ "status": "model_fail",
+ "ok": false,
+ "config_version": "b1-write-1228-v1",
+ "config_sha256": "a0e21ed1619d3c06710728234a2a6ee697d935ca88946a268c72be78095b1062",
+ "checks": [
+  {
+   "name": "manifest.present",
+   "ok": true,
+   "detail": {
+    "path": "/content/lfm3_rework/b2/writer/archive/e3r_artifacts/manifest.json",
+    "sha256": "3f92a2753c1e72dcac54161ff10b655a1932a313c8ebc0707a9563d8c3d6953a"
+   }
+  },
+  {
+   "name": "bank.executable_sha_matches_manifest",
+   "ok": true,
+   "detail": {
+    "archive_sha256": "24e73e05bbd55d50cd2db84e855f294f6f0278a490ccf5e323df24b7bb83d6a0",
+    "manifest_bank_src_sha256": "24e73e05bbd55d50cd2db84e855f294f6f0278a490ccf5e323df24b7bb83d6a0",
+    "config_sha256": "24e73e05bbd55d50cd2db84e855f294f6f0278a490ccf5e323df24b7bb83d6a0"
+   }
+  },
+  {
+   "name": "bank_src.is_notebook_json_evidence",
+   "ok": true,
+   "detail": {
+    "sha256": "f7500f8625cc35eabbfc062787b3e3f8a038c32905cbe52d062789fb05cd6edb",
+    "declared_hash": "24e73e05bbd55d50cd2db84e855f294f6f0278a490ccf5e323df24b7bb83d6a0",
+    "note": "retained as evidence only; not imported; does not match declared source hash"
+   }
+  },
+  {
+   "name": "bank_src.sha_differs_from_declared",
+   "ok": true,
+   "detail": {
+    "actual_sha256": "f7500f8625cc35eabbfc062787b3e3f8a038c32905cbe52d062789fb05cd6edb",
+    "declared": "24e73e05bbd55d50cd2db84e855f294f6f0278a490ccf5e323df24b7bb83d6a0"
+   }
+  },
+  {
+   "name": "bank_src.extracted_ast_equals_executable_bank",
+   "ok": true,
+   "detail": {
+    "extracted_len": 8182,
+    "bank_len": 8194
+   }
+  },
+  {
+   "name": "fixture.sha256_matches_expected",
+   "ok": true,
+   "detail": {
+    "path": "/content/lfm3_rework/b2/writer/inputs/2026-12-28_215408-lfm3-bridge-pilot.jsonl",
+    "actual_sha256": "cf2afe430fcde65297ef73eb43645dfb822ecbfdec4d80a2c0fc2dbff7c3546a",
+    "expected": "cf2afe430fcde65297ef73eb43645dfb822ecbfdec4d80a2c0fc2dbff7c3546a"
+   }
+  },
+  {
+   "name": "fixture.structure_and_hygiene",
+   "ok": true,
+   "detail": {
+    "rows": 128,
+    "groups": 16,
+    "distinct_prompt_bank": 64,
+    "distinct_prompt_text": 128,
+    "distinct_target_modules": 12,
+    "target_counts": {
+     "amber": 8,
+     "basil": 16,
+     "cedar": 16,
+     "cobalt": 4,
+     "ember": 8,
+     "flint": 20,
+     "grove": 12,
+     "hazel": 8,
+     "ivory": 4,
+     "jasper": 16,
+     "larch": 8,
+     "maple": 8
+    },
+    "goal_counts": {
+     "retest": 64,
+     "prereq": 64
+    },
+    "pairs": {
+     "key": 64,
+     "map": 64,
+     "goal": 64
+    }
+   }
+  },
+  {
+   "name": "e3r.ckpt_sha_matches_manifest",
+   "ok": true,
+   "detail": {
+    "archive_sha256": "e61172faccd0c3e828120c5f91603cf7fdb1fe4885fa7faf877bb7e62320655f",
+    "manifest_sha256": "e61172faccd0c3e828120c5f91603cf7fdb1fe4885fa7faf877bb7e62320655f",
+    "config_sha256": "e61172faccd0c3e828120c5f91603cf7fdb1fe4885fa7faf877bb7e62320655f"
+   }
+  },
+  {
+   "name": "adapter.e8.sha_matches_frozen",
+   "ok": true,
+   "detail": {
+    "sha256": "814f1baf50d6bcca57075b5b66f9c5b531ccb74309e61f73914aca4dc138dbc1",
+    "expected": "814f1baf50d6bcca57075b5b66f9c5b531ccb74309e61f73914aca4dc138dbc1"
+   }
+  },
+  {
+   "name": "adapter.e8.config_expected",
+   "ok": true,
+   "detail": {
+    "config_sha256": "ad5861cfb29247bbd07446449fc5f7cb3535765cf1b1c8b3a227fc1dcb672f42",
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+     "k_proj",
+     "v_proj",
+     "o_proj",
+     "w1",
+     "w3",
+     "q_proj",
+     "w2"
+    ],
+    "peft_version": "0.22.0"
+   }
+  },
+  {
+   "name": "adapter.e8b.sha_matches_frozen",
+   "ok": true,
+   "detail": {
+    "sha256": "df5dda7c7e954e6ad776c0eab4f994aea3f581f57cb29f5425adc4c6788ad6dd",
+    "expected": "df5dda7c7e954e6ad776c0eab4f994aea3f581f57cb29f5425adc4c6788ad6dd"
+   }
+  },
+  {
+   "name": "adapter.e8b.config_expected",
+   "ok": true,
+   "detail": {
+    "config_sha256": "2b43ed3ca5ba2b21ff457d692869691e240d5f5df867711db39077c626b2ff24",
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+     "w1",
+     "w2",
+     "o_proj",
+     "q_proj",
+     "k_proj",
+     "v_proj",
+     "w3"
+    ],
+    "peft_version": "0.22.0"
+   }
+  }
+ ],
+ "n_checks": 12,
+ "n_failed": 0,
+ "files": {
+  "config.json": {
+   "sha256": "a0e21ed1619d3c06710728234a2a6ee697d935ca88946a268c72be78095b1062",
+   "path": "/content/lfm3_rework/b2/writer/config.json"
+  },
+  "fixture": {
+   "sha256": "cf2afe430fcde65297ef73eb43645dfb822ecbfdec4d80a2c0fc2dbff7c3546a",
+   "path": "/content/lfm3_rework/b2/writer/inputs/2026-12-28_215408-lfm3-bridge-pilot.jsonl"
+  },
+  "protocol/2026-12-28_215408-lfm3-AGY-read.md": {
+   "sha256": "8aff7df1b5ca1c490b24984cf14f1d0a86acf9002422b0d26f3fd565ec8c01f7",
+   "path": "/content/lfm3_rework/b2/writer/inputs/protocol/2026-12-28_215408-lfm3-AGY-read.md"
+  },
+  "protocol/2026-12-28_215408-lfm3-Hermes-write.md": {
+   "sha256": "b18e710d0e76519c36348b73868f247f3131db3eed4493be43085941bf066ad9",
+   "path": "/content/lfm3_rework/b2/writer/inputs/protocol/2026-12-28_215408-lfm3-Hermes-write.md"
+  },
+  "protocol/AGY.md": {
+   "sha256": "53bfbbb69d861a57fa525d89b5e6c7426507937437c87d2683df217ea08514db",
+   "path": "/content/lfm3_rework/b2/writer/inputs/protocol/AGY.md"
+  },
+  "protocol/Hermes.md": {
+   "sha256": "3440ba19591b47b50b15f172335267347eb95c526a4804032dd25c1bf80f1701",
+   "path": "/content/lfm3_rework/b2/writer/inputs/protocol/Hermes.md"
+  },
+  "protocol/Integrity.md": {
+   "sha256": "4e95029d2f9748ac5876b99d814b4ec104fefdb1370635a56386e973a13e5b08",
+   "path": "/content/lfm3_rework/b2/writer/inputs/protocol/Integrity.md"
+  }
+ },
+ "mirrored_files": [],
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch_available": true,
+  "cuda_available": false,
+  "runtime_status": "no authorized suitable idle runtime available at offline pass; prior Colab session gone; local laptop has no CUDA and heavy inference is disallowed; machine.local belongs to AGY"
+ },
+ "model": {
+  "status": "fail",
+  "checks": [
+   {
+    "name": "disabled_vs_native",
+    "ok": true,
+    "detail": {
+     "max_logit_diff": 0.0,
+     "native_tokens": [
+      13573,
+      603,
+      16,
+      11412,
+      17,
+      309,
+      43685,
+      16
+     ],
+     "disabled_tokens": [
+      13573,
+      603,
+      16,
+      11412,
+      17,
+      309,
+      43685,
+      16
+     ]
+    }
+   },
+   {
+    "name": "masked_vs_disabled",
+    "ok": true,
+    "detail": {
+     "max_logit_diff": 0.0,
+     "masked_tokens": [
+      13573,
+      603,
+      16,
+      11412,
+      17,
+      309,
+      43685,
+      16
+     ],
+     "writer_kv_sha256": "f774b73ae4363baa79696b44572f5c26e55c468fadf8f399c76009536586388a",
+     "writer_input": "amber"
+    }
+   },
+   {
+    "name": "cached_manual_greedy_parity",
+    "ok": false,
+    "detail": {
+     "nocache_tokens": [
+      125019,
+      207,
+      125021,
+      13573,
+      603,
+      16,
+      11412,
+      514
+     ],
+     "nocache_stop": "cap",
+     "cached_tokens": [
+      13573,
+      603,
+      16,
+      11412,
+      17,
+      309,
+      43685,
+      16
+     ],
+     "cached_stop": "cap"
+    }
+   },
+   {
+    "name": "causality_future_suffix_invariant",
+    "ok": false,
+    "detail": {
+     "bank_off_max_diff": 0.0,
+     "bool_mask_max_diff": 0.0,
+     "bank_on_max_diff": 0.6875,
+     "bool_mask_error": null,
+     "note": "exact zero required; any positive diff means future tokens changed earlier logits"
+    }
+   },
+   {
+    "name": "cached_multi_token_bank_active_parity",
+    "ok": false,
+    "detail": {
+     "prefix_max_diff": 0.8125,
+     "continuation_max_diff": 0.453125,
+     "split": 129
+    }
+   },
+   {
+    "name": "cached_future_token_does_not_change_earlier",
+    "ok": true,
+    "detail": {
+     "cached_continuation_max_diff": 0.0,
+     "split": 130
+    }
+   },
+   {
+    "name": "no_carryover_after_clear",
+    "ok": true,
+    "detail": {
+     "max_logit_diff_vs_disabled": 0.0,
+     "after_tokens": [
+      13573,
+      603,
+      16,
+      11412,
+      17,
+      309,
+      43685,
+      16
+     ],
+     "disabled_tokens": [
+      13573,
+      603,
+      16,
+      11412,
+      17,
+      309,
+      43685,
+      16
+     ],
+     "active_bank_changed_output": true
+    }
+   },
+   {
+    "name": "adapter_applied_and_embeddings_frozen",
+    "ok": true,
+    "detail": {
+     "lora_layers_checked": 24,
+     "expected": 24,
+     "adapter_on_off_max_logit_diff": 22.6875,
+     "input_embeddings_equal_to_base": true,
+     "embeddings_sha256_base": "3465929cf2bf62d67fb7d790c94ad054d3430ae99ed6880e721e9eed98176210",
+     "embeddings_sha256_e8b": "3465929cf2bf62d67fb7d790c94ad054d3430ae99ed6880e721e9eed98176210",
+     "n_lora_params": 13549568
+    }
+   },
+   {
+    "name": "patched_path_with_lora_active_bank_runs",
+    "ok": false,
+    "detail": {
+     "masked_tokens": [
+      3104,
+      603,
+      16,
+      11412,
+      17
+     ],
+     "active_tokens": [
+      3104,
+      603,
+      16,
+      11412,
+      17
+     ],
+     "outputs_differ": false,
+     "lora_modules_ok": true,
+     "adapter_effect_with_bank": 11.5,
+     "writer_kv_sha256_e8b": "f774b73ae4363baa79696b44572f5c26e55c468fadf8f399c76009536586388a",
+     "writer_kv_sha256_base": "f774b73ae4363baa79696b44572f5c26e55c468fadf8f399c76009536586388a",
+     "writer_kv_hashes_equal": true,
+     "writer_kv_equal_must_hold": true,
+     "note": "writer KV is conditioned on frozen embeddings; mismatch invalidates the score"
+    }
+   }
+  ],
+  "n_checks": 9,
+  "n_failed": 4,
+  "elapsed_s": 38.64,
+  "cap_s": 1200,
+  "model_meta": {
+   "base": {
+    "model": "base",
+    "repo": "LiquidAI/LFM3-1.7B",
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "dtype": "bfloat16",
+    "device": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "tokenizer_len": 125033,
+    "bos_token_id": 124894,
+    "eos_token_id": 124900,
+    "layer_types_present": true,
+    "adapter": null,
+    "load_seconds": 1.53,
+    "config_sha256": "a0e21ed1619d3c06710728234a2a6ee697d935ca88946a268c72be78095b1062"
+   },
+   "e8b": {
+    "model": "e8b",
+    "repo": "LiquidAI/LFM3-1.7B",
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "dtype": "bfloat16",
+    "device": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "tokenizer_len": 125033,
+    "bos_token_id": 124894,
+    "eos_token_id": 124900,
+    "layer_types_present": true,
+    "adapter": {
+     "name": "e8b",
+     "dir": "/content/lfm3_rework/b2/writer/out/prepared_adapters/e8b",
+     "config_sha256": "2b43ed3ca5ba2b21ff457d692869691e240d5f5df867711db39077c626b2ff24",
+     "weights_sha256": "df5dda7c7e954e6ad776c0eab4f994aea3f581f57cb29f5425adc4c6788ad6dd",
+     "n_lora_params": 13549568,
+     "active_adapters": [
+      "default"
+     ]
+    },
+    "load_seconds": 2.41,
+    "config_sha256": "a0e21ed1619d3c06710728234a2a6ee697d935ca88946a268c72be78095b1062"
+   }
+  },
+  "writer_meta": {
+   "epoch": 3,
+   "config": {
+    "d_in": 2048,
+    "d_mid": 128,
+    "n_layers": 6,
+    "heads": 4,
+    "slots": 4,
+    "hd": 128,
+    "gain_init": 0.1
+   },
+   "gains": [
+    0.09103596210479736,
+    0.09301847219467163,
+    0.09558586031198502,
+    0.088407963514328,
+    0.11314857006072998,
+    0.08511783182621002
+   ],
+   "ckpt_sha256": "e61172faccd0c3e828120c5f91603cf7fdb1fe4885fa7faf877bb7e62320655f",
+   "full_layers": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+   ]
+  },
+  "bank_source": "/content/lfm3_rework/b2/writer/archive/bank.py",
+  "bank_source_sha256": "24e73e05bbd55d50cd2db84e855f294f6f0278a490ccf5e323df24b7bb83d6a0"
+ }
+}

@@ -1,0 +1,868 @@
+{
+  "active": 18.09375,
+  "gains": [
+    0.09103596210479736,
+    0.09301847219467163,
+    0.09558586031198502,
+    0.088407963514328,
+    0.11314857006072998,
+    0.08511783182621002
+  ],
+  "masked": 0.0,
+  "off": 0.0,
+  "payload": 23.1875,
+  "prefill_pass": true,
+  "reset": 0.0,
+  "tests": [
+    {
+      "append": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          125019,
+          125019
+        ],
+        "n": 132
+      },
+      "append_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          125019,
+          125019
+        ],
+        "n": 132
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          125019,
+          125019
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.46875,
+        "flips": 1,
+        "last": [
+          125019,
+          13573
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.390625,
+        "flips": 0,
+        "last": [
+          34,
+          34
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 15.875,
+        "flips": 3,
+        "last": [
+          34,
+          39
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          125019,
+          125019
+        ],
+        "n": 132
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          125019,
+          125019
+        ],
+        "n": 132
+      },
+      "mode": "off",
+      "n": 132,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          125019,
+          125019
+        ],
+        "n": 132
+      }
+    },
+    {
+      "append": {
+        "amax": 0.1875,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 132
+      },
+      "append_bool": {
+        "amax": 0.1875,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 132
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.5625,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.5,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 13.6875,
+        "flips": 3,
+        "last": [
+          22,
+          11412
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 132
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 132
+      },
+      "mode": "on",
+      "n": 132,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          43685,
+          43685
+        ],
+        "n": 132
+      }
+    },
+    {
+      "append": {
+        "amax": 1.5703125,
+        "flips": 6,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "append_bool": {
+        "amax": 1.5703125,
+        "flips": 6,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.25,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.625,
+        "flips": 0,
+        "last": [
+          39,
+          39
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 15.609375,
+        "flips": 3,
+        "last": [
+          39,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "mode": "off",
+      "n": 255,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      }
+    },
+    {
+      "append": {
+        "amax": 1.859375,
+        "flips": 7,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "append_bool": {
+        "amax": 1.859375,
+        "flips": 7,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.375,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.578125,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 18.75,
+        "flips": 2,
+        "last": [
+          22,
+          22
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      },
+      "mode": "on",
+      "n": 255,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          92510,
+          92510
+        ],
+        "n": 255
+      }
+    },
+    {
+      "append": {
+        "amax": 1.5078125,
+        "flips": 7,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 256
+      },
+      "append_bool": {
+        "amax": 1.5078125,
+        "flips": 7,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 256
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.4375,
+        "flips": 0,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.4375,
+        "flips": 0,
+        "last": [
+          39,
+          39
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 14.34375,
+        "flips": 2,
+        "last": [
+          39,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 256
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 256
+      },
+      "mode": "off",
+      "n": 256,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          63908,
+          63908
+        ],
+        "n": 256
+      }
+    },
+    {
+      "append": {
+        "amax": 2.26171875,
+        "flips": 6,
+        "last": [
+          309,
+          309
+        ],
+        "n": 256
+      },
+      "append_bool": {
+        "amax": 2.26171875,
+        "flips": 6,
+        "last": [
+          309,
+          309
+        ],
+        "n": 256
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          309,
+          309
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.5,
+        "flips": 0,
+        "last": [
+          309,
+          309
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.53125,
+        "flips": 1,
+        "last": [
+          39,
+          39
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 16.09375,
+        "flips": 2,
+        "last": [
+          39,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          309,
+          309
+        ],
+        "n": 256
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          309,
+          309
+        ],
+        "n": 256
+      },
+      "mode": "on",
+      "n": 256,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          309,
+          309
+        ],
+        "n": 256
+      }
+    },
+    {
+      "append": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          64019,
+          64019
+        ],
+        "n": 257
+      },
+      "append_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          64019,
+          64019
+        ],
+        "n": 257
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          63990,
+          63990
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.5625,
+        "flips": 0,
+        "last": [
+          64019,
+          64019
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.6015625,
+        "flips": 1,
+        "last": [
+          39,
+          39
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 17.5625,
+        "flips": 3,
+        "last": [
+          39,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          64019,
+          64019
+        ],
+        "n": 257
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          64019,
+          64019
+        ],
+        "n": 257
+      },
+      "mode": "off",
+      "n": 257,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          64019,
+          64019
+        ],
+        "n": 257
+      }
+    },
+    {
+      "append": {
+        "amax": 0.3125,
+        "flips": 3,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 257
+      },
+      "append_bool": {
+        "amax": 0.3125,
+        "flips": 3,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 257
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.6875,
+        "flips": 0,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.65625,
+        "flips": 0,
+        "last": [
+          39,
+          39
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 18.03125,
+        "flips": 3,
+        "last": [
+          39,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 257
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 257
+      },
+      "mode": "on",
+      "n": 257,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          51961,
+          51961
+        ],
+        "n": 257
+      }
+    },
+    {
+      "append": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "append_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.375,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.46875,
+        "flips": 0,
+        "last": [
+          39,
+          39
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 17.637451171875,
+        "flips": 2,
+        "last": [
+          39,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "mode": "off",
+      "n": 513,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      }
+    },
+    {
+      "append": {
+        "amax": 1.224609375,
+        "flips": 4,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "append_bool": {
+        "amax": 1.224609375,
+        "flips": 4,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "cache_future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 3
+      },
+      "cache_one": {
+        "amax": 0.40625,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 1
+      },
+      "cache_vs_full": {
+        "amax": 0.4580078125,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 6
+      },
+      "changed": {
+        "amax": 17.3125,
+        "flips": 3,
+        "last": [
+          22,
+          334
+        ],
+        "n": 3
+      },
+      "future": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "future_bool": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      },
+      "mode": "on",
+      "n": 513,
+      "repeat": {
+        "amax": 0.0,
+        "flips": 0,
+        "last": [
+          22,
+          22
+        ],
+        "n": 513
+      }
+    }
+  ]
+}

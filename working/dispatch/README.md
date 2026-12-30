@@ -28,7 +28,7 @@ assert verdict["decision"] == "on time"
 
 ## What we measured
 
-The B2 development pilot used the Hermes `AIAgent` in isolation with native tools disabled. Each of six orders offered three choices. The selected key was reused in two different stock states. We evaluated the model's own second decision and then replayed the selection with a deterministic rule. These are not four independent runs. See the [paired results](../README.md#what-changed-the-result) and [scorer](recheck.py). The larger comparator changed before evaluation because the original model's context fell below the agent minimum.
+The B2 development pilot used the Hermes `AIAgent` in isolation with native tools disabled. Each of six orders offered three choices. The selected key was reused in two different stock states. We evaluated the model's own second decision and then replayed the selection with a deterministic rule. These are not four independent runs. See the [paired results](../../README.md#what-changed-the-result) and [scorer](recheck.py). The larger comparator changed before evaluation because the original model's context fell below the agent minimum.
 
 LFM3 could repeatedly choose `release()` under a grammar and still fail a pair. A rule can fix that comparison, but cannot redirect an incorrect lookup. Across the three models, two decoding modes and two stock states per order, the [CLI check](verify_cli.py) covers 72 decisions including 8 abstentions.
 

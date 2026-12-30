@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check evidence and tensor files without running a model or using a network."""
+"""Check evidence, working studies, archived failures, and tensor files offline."""
 
 import argparse
 import csv
@@ -12,10 +12,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+DTYPE_BYTES = {'F32': 4, 'BF16': 2}
+
 
 def run(folder, *args):
-    result = subprocess.run([sys.executable, '-B', *args], cwd=ROOT / folder,
-                            capture_output=True, text=True, check=False)
+    result = subprocess.run(
+        [sys.executable, '-B', *args],
+        cwd=ROOT / folder,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
     if result.returncode:
         raise SystemExit(f'{folder} {args} failed: {result.stdout} {result.stderr}')
     print('PASS', folder, *args)
@@ -23,12 +30,20 @@ def run(folder, *args):
 
 
 def check_weights(seen):
-    """Validate the three tensor-only artifacts without importing Torch."""
+    """Validate all six safetensors artifacts without importing Torch."""
     root = 'internals/weights'
     index = f'{root}/manifest.json'
     assert index in seen, 'Missing weight manifest digest'
     weights = json.loads((ROOT / index).read_text(encoding='utf-8'))
-    assert set(weights) == {'rank16_fact_encoder', 'e3r_writer', 'r1_reader'}
+    expected = {
+        'rank16_fact_encoder',
+        'e3r_writer',
+        'r1_reader',
+        'receiver_text17',
+        'receiver_mixed17',
+        'receiver_mixed41',
+    }
+    assert set(weights) == expected, set(weights)
     for name, entry in weights.items():
         path = f'{root}/{name}.safetensors'
         assert path in seen, f'Missing digest: {path}'
@@ -39,26 +54,30 @@ def check_weights(seen):
         header = json.loads(data[8:8 + length])
         header.pop('__metadata__', None)
         assert {k: v['shape'] for k, v in header.items()} == entry['tensors'], path
+        want_dtype = entry.get('dtype', 'F32')
+        elem_bytes = DTYPE_BYTES[want_dtype]
         cursor = params = 0
         for key, tensor in sorted(header.items(), key=lambda item: item[1]['data_offsets']):
             count = math.prod(tensor['shape'])
-            assert tensor['dtype'] == 'F32' and count > 0, path
-            assert tensor['data_offsets'] == [cursor, cursor + 4 * count], path
-            cursor += 4 * count
+            assert tensor['dtype'] == want_dtype and count > 0, (path, key, tensor['dtype'])
+            assert tensor['data_offsets'] == [cursor, cursor + elem_bytes * count], path
+            cursor += elem_bytes * count
             if key not in {'q_mean', 'c_mean'}:
                 params += count
         assert params == entry['parameters'] and cursor + 8 + length == len(data), path
-    print('PASS reader, KV writer and rank-16 encoder: shapes, dtypes and byte ranges')
+    print('PASS 6 checkpoints (3 F32 heads + 3 BF16 receiver LoRAs): shapes, dtypes and byte ranges')
 
 
 def check_arithmetic_followups():
-    folder = ROOT / 'arithmetic'
+    folder = ROOT / 'fails' / 'arithmetic'
     keys = json.loads((folder / 'keys.json').read_text())
     with (folder / 'followups.csv').open(encoding='utf-8', newline='') as stream:
         rows = list(csv.DictReader(stream))
     assert len(rows) == 24 and {r['case_id'] for r in rows} == set(keys)
-    for variant, counts, pairs in [('multi', [13, 0, 0, 0, 13], [4, 0, 0, 0, 5]),
-                                   ('bias', [14, 6, 9, 6, 13], [5, 0, 1, 1, 5])]:
+    for variant, counts, pairs in [
+        ('multi', [13, 0, 0, 0, 13], [4, 0, 0, 0, 5]),
+        ('bias', [14, 6, 9, 6, 13], [5, 0, 1, 1, 5]),
+    ]:
         solved = {}
         limits = valid_examples = 0
         for arm in 'ABCDE':
@@ -100,14 +119,79 @@ def check_receipts():
     assert summary['n_dev_pairs'] == len(pairs) and summary['seed'] == 17
     totals = summary['both_world_pairs']
     assert sum(map(both, pairs)) == totals['compact_text'] == 6
-    # Only text has paired predictions. The other numbers are archived totals.
-    other_arms = {'uninterrupted', 'carrier_only', 'internal_correct',
-                  'internal_alt_matches_alt', 'internal_zero', 'internal_noise'}
+    other_arms = {
+        'uninterrupted',
+        'carrier_only',
+        'internal_correct',
+        'internal_alt_matches_alt',
+        'internal_zero',
+        'internal_noise',
+    }
     assert set(totals) == other_arms | {'compact_text'}
     assert all(totals[arm] == 2 for arm in other_arms)
     assert len(changed) == 6 and sum(map(both, changed)) == 5
     assert all(max(int(r['tokens_0']), int(r['tokens_1'])) > 1024 for r in pairs if both(r))
     print('PASS text: 6/8 pairs (5/6 changed targets); archived learned/zero/noise totals: 2/8 each')
+
+
+def check_consolidated_working_and_fails():
+    # --- working/slot_circuit ---
+    run('working/slot_circuit', '-m', 'unittest', '-q')
+    sc = json.loads(run('working/slot_circuit', 'replay.py'))
+    assert sc['frozen']['lookup']['scores']['slot2']['both'] == 60
+    assert sc['frozen']['lookup']['scores']['visible']['both'] == 61
+    assert sc['frozen']['lookup']['scores']['bank']['both'] == 0
+    assert sc['text17']['check']['scores']['slot2']['both'] == 56
+    assert sc['mixed17']['check']['scores']['slot2']['both'] == 60
+    print('  slot_circuit: frozen 60/64 (vis 61, E3R 0); unseen check text17 56/64, mixed17 60/64')
+
+    # --- working/wtq_fallback ---
+    wtq = json.loads(run('working/wtq_fallback', 'replay.py'))
+    assert (wtq['think2048_correct'], wtq['prefill24_correct'], wtq['cap_fallback_correct']) == (115, 72, 126)
+    assert wtq['fixes'] == 11 and wtq['regressions'] == 0 and wtq['uncapped_selected_correct'] == 13
+    print('  wtq_fallback: 115 -> 126/200 (+11 fixes, 0 regressions, +0.67% tokens); uncapped retry 13/20')
+
+    # --- working/arc_lora ---
+    arc = json.loads(run('working/arc_lora', 'replay.py'))
+    assert arc['arc_lora_ep1_chal'] == 67.21 and arc['arc_lora_ep1_easy'] == 84.02
+    assert arc['prefill_pass'] is True and arc['fixed_len_future_max_diff'] == 0.0
+    print('  arc_lora: Chal 41.55 -> 67.21%, Easy 52.14 -> 84.02%; fixed-len prefill diff 0.0')
+
+    # --- fails/e3r_open_vocab_collapse ---
+    e3r = json.loads(run('fails/e3r_open_vocab_collapse', 'replay.py'))
+    assert e3r['fresh_nearest_maple_count'] == 12
+    assert e3r['fresh_bank_pairs_of_64']['mixed17'] == 6 and e3r['fresh_2way_probe_l23_of_64']['frozen'] == 64
+    print('  fails/e3r: 3x OOD distance collapse (12/16->maple); 2-way probe 64/64 vs bank 4-6/64')
+
+    # --- fails/slot_broken_prompts ---
+    bp = json.loads(run('fails/slot_broken_prompts', 'replay.py'))
+    assert bp['frozen_check_visible_pairs_of_64'] == 13
+    assert bp['loop_native_pairs_of_128']['visible'] == 0 and bp['loop_native_pairs_of_128']['repeat'] == 0
+    assert bp['loop_oracle_sec0_AY_no_swap'] == 64 and bp['loop_oracle_sec1_AY_swapped'] == 0
+    print('  fails/slot_broken_prompts: frozen check vis 13/64; 2-hop vis 0/128; stage2 oracle 64 vs 0')
+
+    # --- fails/dory2_loop_lora ---
+    d2 = json.loads(run('fails/dory2_loop_lora', 'replay.py'))
+    assert d2['synthetic_d5_8_native_acc_pct']['k=3'] == 48.44
+    assert d2['arc_ep1_chal_iso_vs_loop_k2'] == [67.21, 67.64]
+    print('  fails/dory2_loop_lora: synth d5-8 31.25->48.44%, ARC ep1 no clear advantage over ordinary LoRA')
+
+    # --- fails/b2_reader_span ---
+    b2 = json.loads(run('fails/b2_reader_span', 'replay.py'))
+    assert b2['rework_spurious_total'] == 0 and b2['rework_reach_pairs'] == '2/16'
+    print('  fails/b2_reader_span: spurious 22->0, reachability collapsed 11/16 -> 2/16')
+
+    # --- fails/kv_cache_and_b4_encoder ---
+    kv = json.loads(run('fails/kv_cache_and_b4_encoder', 'replay.py'))
+    assert kv['preflight_status'] == 'model_fail' and kv['cached_vs_full_max_diff_on'] > 0.5
+    assert kv['b4_compact_text_pairs_of_8'] == 6 and kv['b4_internal_learned_pairs_of_8'] == 2
+    print('  fails/kv_cache_and_b4_encoder: cache diff 0.656 unresolved; B4 encoder 2/8 vs text 6/8')
+
+    # --- fails/saturated_surgery_and_transfer ---
+    sat = json.loads(run('fails/saturated_surgery_and_transfer', 'replay.py'))
+    assert sat['switchboard_1024_mismatched_specialist_seed17'] == 1024
+    assert sat['fieldkit_shared17_direct_grounded'] == 0 and sat['fieldkit_rules_grounded'] == 1050
+    print('  fails/saturated_surgery_and_transfer: mismatched 1024/1024; 128/128 surgery; Fieldkit 0/1470')
 
 
 def main():
@@ -128,29 +212,29 @@ def main():
     assert seen, 'Empty digest list'
     check_weights(seen)
     print(f'PASS {len(seen)} file digests')
-    run('dispatch', '-m', 'unittest', '-q')
-    decisions = json.loads(run('dispatch', 'recheck.py'))['dispatch']
+    run('working/dispatch', '-m', 'unittest', '-q')
+    decisions = json.loads(run('working/dispatch', 'recheck.py'))['dispatch']
     for model, counts in [('lfm3', [0, 0, 4, 5]), ('lfm2', [0, 0, 0, 2]), ('qwen4', [3, 3, 5, 5])]:
         observed = [decisions[model][arm][field] for field in ('both', 'policy_both') for arm in ('stock', 'guard')]
         assert observed == counts, (model, observed)
         print(' ', model, 'paired dispatch (out of 6):', *observed)
     for script in ('diagnostics.py', 'verify_cli.py', 'reader_review.py'):
-        run('dispatch', script)
-    math = json.loads(run('arithmetic', 'verify.py'))
-    assert math['measured'] == 120 and not math['gate']
-    arms = [math['arms'][a] for a in 'ABCDE']
+        run('working/dispatch', script)
+    math_res = json.loads(run('fails/arithmetic', 'verify.py'))
+    assert math_res['measured'] == 120 and not math_res['gate']
+    arms = [math_res['arms'][a] for a in 'ABCDE']
     assert [a['correct'] for a in arms] == [13, 9, 7, 4, 13]
     assert [a['both'] for a in arms] == [4, 2, 1, 0, 5]
     assert sum(a['stops']['length'] for a in arms) == 66
     print('  arithmetic correct (out of 24):', *(a['correct'] for a in arms))
     check_arithmetic_followups()
-    tools = json.loads(run('tools', 'verify.py'))
+    tools = json.loads(run('working/tools', 'verify.py'))
     assert (tools['rows'], tools['unique_states'], tools['disjoint_state_components']) == (336, 42, 18)
     assert tools['arms']['rule']['first_pairs'] == 24
     assert [tools['arms'][a]['bad_bindings'] for a in 'BCD'] == [7, 44, 44]
     assert all(a['final_rows'] == 48 for a in tools['arms'].values())
     print('  tool decisions: rule 24/24 pairs; retrieval comparison invalid')
-    lab = json.loads(run('harness', 'replay.py'))
+    lab = json.loads(run('working/harness', 'replay.py'))
     assert lab['d1']['caught'] == 16 and lab['d1']['false_alarms'] == 2
     assert lab['d1']['complete'] == 4 and lab['d1']['screen'] == 'FAIL'
     assert lab['d1']['abstained'] == 1
@@ -168,8 +252,9 @@ def main():
     assert clients['solver_passes'] == 3 and clients['solver_calls'] == 0
     print('  clients: all policies 5/6; solver-first: 3/3 schedules, no model calls')
     check_receipts()
+    check_consolidated_working_and_fails()
     if args.full:
-        run('tools_dev', 'check.py')
+        run('working/tools_dev', 'check.py')
     print('Saved-row checks passed. Historical summaries are not inference reproductions.')
 
 
