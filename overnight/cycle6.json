@@ -1,0 +1,761 @@
+{
+  "experiments": {
+    "bos": {
+      "dev": {
+        "bands_by_lower_bound": {
+          "0": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          },
+          "20000": {
+            "blank": 0,
+            "native": 64,
+            "raw": 1,
+            "rows": 64,
+            "short": 64,
+            "short_wrong": 0,
+            "standalone": 64,
+            "standalone_wrong": 0,
+            "visible": 64,
+            "writer": 53,
+            "wrong": 0
+          },
+          "60000": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          }
+        },
+        "base": "writer_below_gate",
+        "challenger": "pass",
+        "distinct_payloads": 64,
+        "misses": 11,
+        "misses_despite_both": 11,
+        "pairs": {
+          "native": {
+            "rows": {
+              "both_wrong": 0,
+              "comparator_only": 11,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 0,
+              "comparator_only": 8,
+              "writer_only": 0
+            }
+          },
+          "raw": {
+            "rows": {
+              "both_wrong": 11,
+              "comparator_only": 0,
+              "writer_only": 52
+            },
+            "sets": {
+              "both_wrong": 8,
+              "comparator_only": 0,
+              "writer_only": 8
+            }
+          },
+          "standalone": {
+            "rows": {
+              "both_wrong": 0,
+              "comparator_only": 11,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 0,
+              "comparator_only": 8,
+              "writer_only": 0
+            }
+          },
+          "visible": {
+            "rows": {
+              "both_wrong": 0,
+              "comparator_only": 11,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 0,
+              "comparator_only": 8,
+              "writer_only": 0
+            }
+          }
+        },
+        "rows": 64,
+        "short_errors_with_good_controls": 0,
+        "verdict": "pass",
+        "vs_base": {
+          "rows": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 11
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 8
+          }
+        },
+        "vs_donor": {
+          "rows": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 0
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 0
+          }
+        }
+      },
+      "test": {
+        "bands_by_lower_bound": {
+          "0": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          },
+          "20000": {
+            "blank": 0,
+            "native": 254,
+            "raw": 6,
+            "rows": 256,
+            "short": 251,
+            "short_wrong": 0,
+            "standalone": 254,
+            "standalone_wrong": 0,
+            "visible": 255,
+            "writer": 220,
+            "wrong": 0
+          },
+          "60000": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          }
+        },
+        "base": "writer_below_gate",
+        "challenger": "pass",
+        "distinct_payloads": 256,
+        "misses": 36,
+        "misses_despite_both": 35,
+        "pairs": {
+          "native": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 35,
+              "writer_only": 1
+            },
+            "sets": {
+              "both_wrong": 2,
+              "comparator_only": 28,
+              "writer_only": 0
+            }
+          },
+          "raw": {
+            "rows": {
+              "both_wrong": 36,
+              "comparator_only": 0,
+              "writer_only": 214
+            },
+            "sets": {
+              "both_wrong": 30,
+              "comparator_only": 0,
+              "writer_only": 34
+            }
+          },
+          "standalone": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 35,
+              "writer_only": 1
+            },
+            "sets": {
+              "both_wrong": 2,
+              "comparator_only": 28,
+              "writer_only": 0
+            }
+          },
+          "visible": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 35,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 1,
+              "comparator_only": 29,
+              "writer_only": 0
+            }
+          }
+        },
+        "rows": 256,
+        "short_errors_with_good_controls": 3,
+        "verdict": "pass",
+        "vs_base": {
+          "rows": {
+            "left_only": 1,
+            "neither": 4,
+            "right_only": 32
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 4,
+            "right_only": 26
+          }
+        },
+        "vs_donor": {
+          "rows": {
+            "left_only": 0,
+            "neither": 2,
+            "right_only": 3
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 2,
+            "right_only": 2
+          }
+        }
+      }
+    },
+    "repeat": {
+      "dev": {
+        "bands_by_lower_bound": {
+          "0": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          },
+          "20000": {
+            "blank": 0,
+            "native": 64,
+            "raw": 1,
+            "rows": 64,
+            "short": 64,
+            "short_wrong": 0,
+            "standalone": 64,
+            "standalone_wrong": 0,
+            "visible": 63,
+            "writer": 55,
+            "wrong": 0
+          },
+          "60000": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          }
+        },
+        "base": "writer_below_gate",
+        "challenger": "pass",
+        "distinct_payloads": 64,
+        "misses": 9,
+        "misses_despite_both": 8,
+        "pairs": {
+          "native": {
+            "rows": {
+              "both_wrong": 0,
+              "comparator_only": 9,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 0,
+              "comparator_only": 6,
+              "writer_only": 0
+            }
+          },
+          "raw": {
+            "rows": {
+              "both_wrong": 9,
+              "comparator_only": 0,
+              "writer_only": 54
+            },
+            "sets": {
+              "both_wrong": 6,
+              "comparator_only": 0,
+              "writer_only": 10
+            }
+          },
+          "standalone": {
+            "rows": {
+              "both_wrong": 0,
+              "comparator_only": 9,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 0,
+              "comparator_only": 6,
+              "writer_only": 0
+            }
+          },
+          "visible": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 8,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 1,
+              "comparator_only": 5,
+              "writer_only": 0
+            }
+          }
+        },
+        "rows": 64,
+        "short_errors_with_good_controls": 0,
+        "verdict": "pass",
+        "vs_base": {
+          "rows": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 9
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 6
+          }
+        },
+        "vs_donor": {
+          "rows": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 0
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 0,
+            "right_only": 0
+          }
+        }
+      },
+      "test": {
+        "bands_by_lower_bound": {
+          "0": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          },
+          "20000": {
+            "blank": 0,
+            "native": 253,
+            "raw": 9,
+            "rows": 256,
+            "short": 255,
+            "short_wrong": 0,
+            "standalone": 252,
+            "standalone_wrong": 0,
+            "visible": 253,
+            "writer": 223,
+            "wrong": 0
+          },
+          "60000": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          }
+        },
+        "base": "writer_below_gate",
+        "challenger": "pass",
+        "distinct_payloads": 256,
+        "misses": 33,
+        "misses_despite_both": 30,
+        "pairs": {
+          "native": {
+            "rows": {
+              "both_wrong": 3,
+              "comparator_only": 30,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 3,
+              "comparator_only": 25,
+              "writer_only": 0
+            }
+          },
+          "raw": {
+            "rows": {
+              "both_wrong": 33,
+              "comparator_only": 0,
+              "writer_only": 214
+            },
+            "sets": {
+              "both_wrong": 28,
+              "comparator_only": 0,
+              "writer_only": 36
+            }
+          },
+          "standalone": {
+            "rows": {
+              "both_wrong": 3,
+              "comparator_only": 30,
+              "writer_only": 1
+            },
+            "sets": {
+              "both_wrong": 3,
+              "comparator_only": 25,
+              "writer_only": 1
+            }
+          },
+          "visible": {
+            "rows": {
+              "both_wrong": 3,
+              "comparator_only": 30,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 3,
+              "comparator_only": 25,
+              "writer_only": 0
+            }
+          }
+        },
+        "rows": 256,
+        "short_errors_with_good_controls": 0,
+        "verdict": "pass",
+        "vs_base": {
+          "rows": {
+            "left_only": 0,
+            "neither": 1,
+            "right_only": 32
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 1,
+            "right_only": 27
+          }
+        },
+        "vs_donor": {
+          "rows": {
+            "left_only": 3,
+            "neither": 1,
+            "right_only": 0
+          },
+          "sets": {
+            "left_only": 3,
+            "neither": 1,
+            "right_only": 0
+          }
+        }
+      }
+    },
+    "solo": {
+      "dev": {
+        "bands_by_lower_bound": {
+          "0": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          },
+          "20000": {
+            "blank": 0,
+            "native": 63,
+            "raw": 4,
+            "rows": 64,
+            "short": 60,
+            "short_wrong": 0,
+            "standalone": 63,
+            "standalone_wrong": 0,
+            "visible": 63,
+            "writer": 53,
+            "wrong": 0
+          },
+          "60000": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          }
+        },
+        "base": "writer_below_gate",
+        "challenger": "pass",
+        "distinct_payloads": 64,
+        "misses": 11,
+        "misses_despite_both": 10,
+        "pairs": {
+          "native": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 10,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 1,
+              "comparator_only": 7,
+              "writer_only": 0
+            }
+          },
+          "raw": {
+            "rows": {
+              "both_wrong": 11,
+              "comparator_only": 0,
+              "writer_only": 49
+            },
+            "sets": {
+              "both_wrong": 8,
+              "comparator_only": 0,
+              "writer_only": 8
+            }
+          },
+          "standalone": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 10,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 1,
+              "comparator_only": 7,
+              "writer_only": 0
+            }
+          },
+          "visible": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 10,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 1,
+              "comparator_only": 7,
+              "writer_only": 0
+            }
+          }
+        },
+        "rows": 64,
+        "short_errors_with_good_controls": 3,
+        "verdict": "writer_below_gate",
+        "vs_base": {
+          "rows": {
+            "left_only": 2,
+            "neither": 2,
+            "right_only": 9
+          },
+          "sets": {
+            "left_only": 1,
+            "neither": 2,
+            "right_only": 6
+          }
+        },
+        "vs_donor": {
+          "rows": {
+            "left_only": 1,
+            "neither": 0,
+            "right_only": 4
+          },
+          "sets": {
+            "left_only": 1,
+            "neither": 0,
+            "right_only": 3
+          }
+        }
+      },
+      "test": {
+        "bands_by_lower_bound": {
+          "0": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          },
+          "20000": {
+            "blank": 0,
+            "native": 253,
+            "raw": 3,
+            "rows": 256,
+            "short": 237,
+            "short_wrong": 0,
+            "standalone": 255,
+            "standalone_wrong": 0,
+            "visible": 253,
+            "writer": 203,
+            "wrong": 0
+          },
+          "60000": {
+            "blank": 0,
+            "native": 0,
+            "raw": 0,
+            "rows": 0,
+            "short": 0,
+            "short_wrong": 0,
+            "standalone": 0,
+            "standalone_wrong": 0,
+            "visible": 0,
+            "writer": 0,
+            "wrong": 0
+          }
+        },
+        "base": "writer_below_gate",
+        "challenger": "pass",
+        "distinct_payloads": 256,
+        "misses": 53,
+        "misses_despite_both": 50,
+        "pairs": {
+          "native": {
+            "rows": {
+              "both_wrong": 3,
+              "comparator_only": 50,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 3,
+              "comparator_only": 36,
+              "writer_only": 0
+            }
+          },
+          "raw": {
+            "rows": {
+              "both_wrong": 53,
+              "comparator_only": 0,
+              "writer_only": 200
+            },
+            "sets": {
+              "both_wrong": 39,
+              "comparator_only": 0,
+              "writer_only": 25
+            }
+          },
+          "standalone": {
+            "rows": {
+              "both_wrong": 1,
+              "comparator_only": 52,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 1,
+              "comparator_only": 38,
+              "writer_only": 0
+            }
+          },
+          "visible": {
+            "rows": {
+              "both_wrong": 3,
+              "comparator_only": 50,
+              "writer_only": 0
+            },
+            "sets": {
+              "both_wrong": 3,
+              "comparator_only": 36,
+              "writer_only": 0
+            }
+          }
+        },
+        "rows": 256,
+        "short_errors_with_good_controls": 16,
+        "verdict": "writer_below_gate",
+        "vs_base": {
+          "rows": {
+            "left_only": 6,
+            "neither": 13,
+            "right_only": 40
+          },
+          "sets": {
+            "left_only": 4,
+            "neither": 13,
+            "right_only": 26
+          }
+        },
+        "vs_donor": {
+          "rows": {
+            "left_only": 0,
+            "neither": 1,
+            "right_only": 18
+          },
+          "sets": {
+            "left_only": 0,
+            "neither": 1,
+            "right_only": 16
+          }
+        }
+      }
+    }
+  },
+  "ids": 8160
+}

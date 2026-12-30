@@ -1,0 +1,2034 @@
+{
+  "eight": {
+    "choice": 0,
+    "dev": {
+      "answer_coverage": {
+        "1392": 8,
+        "356": 8,
+        "372": 8,
+        "402": 8,
+        "408": 8,
+        "427": 8,
+        "480": 8,
+        "483": 8
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 12,
+            "b": 4,
+            "d": 20,
+            "e": 4,
+            "f": 8,
+            "g": 8,
+            "h": 8
+          },
+          "outputs": {
+            "outside": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "early": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "early_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 8,
+          "miss_by_key": {
+            "a": 12,
+            "b": 4,
+            "d": 20,
+            "e": 4,
+            "f": 8,
+            "g": 8,
+            "h": 8
+          },
+          "outputs": {
+            "kswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "exposed": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "kswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 8,
+          "miss_by_key": {
+            "a": 12,
+            "b": 4,
+            "d": 20,
+            "e": 4,
+            "f": 8,
+            "g": 8,
+            "h": 8
+          },
+          "outputs": {
+            "kswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "native0": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "qswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 12,
+            "b": 4,
+            "d": 20,
+            "e": 4,
+            "f": 8,
+            "g": 8,
+            "h": 8
+          },
+          "outputs": {
+            "qswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "vswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 12,
+            "b": 4,
+            "d": 20,
+            "e": 4,
+            "f": 8,
+            "g": 8,
+            "h": 8
+          },
+          "outputs": {
+            "vswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 8
+        },
+        "writer": {
+          "correct": 57,
+          "full": 1,
+          "kboth": 25,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 3,
+            "b": 1,
+            "e": 1,
+            "f": 1,
+            "h": 1
+          },
+          "outputs": {
+            "hit": 57,
+            "outside": 6,
+            "tie": 1
+          },
+          "qboth": 25,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 25,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 1,
+          "miss_by_key": {
+            "a": 12,
+            "b": 4,
+            "d": 20,
+            "e": 4,
+            "f": 8,
+            "g": 8,
+            "h": 8
+          },
+          "outputs": {
+            "kswap": 57,
+            "outside": 6,
+            "tie": 1
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "11110": 7,
+        "11111": 57
+      },
+      "order": [
+        "visible",
+        "joint",
+        "early",
+        "exposed",
+        "writer"
+      ],
+      "query_coverage": {
+        "a": 12,
+        "b": 4,
+        "d": 20,
+        "e": 4,
+        "f": 8,
+        "g": 8,
+        "h": 8
+      },
+      "rows": 64
+    },
+    "test": {
+      "answer_coverage": {
+        "334": 32,
+        "340": 32,
+        "378": 32,
+        "388": 32,
+        "403": 32,
+        "407": 32,
+        "410": 32,
+        "417": 32
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 32,
+            "l": 48,
+            "m": 36,
+            "n": 40,
+            "o": 20,
+            "p": 32,
+            "q": 28,
+            "r": 20
+          },
+          "outputs": {
+            "outside": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "early": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "early_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 32,
+          "miss_by_key": {
+            "k": 32,
+            "l": 48,
+            "m": 36,
+            "n": 40,
+            "o": 20,
+            "p": 32,
+            "q": 28,
+            "r": 20
+          },
+          "outputs": {
+            "kswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "exposed": {
+          "correct": 252,
+          "full": 28,
+          "kboth": 124,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 1,
+            "m": 2,
+            "q": 1
+          },
+          "outputs": {
+            "hit": 252,
+            "other_table": 4
+          },
+          "qboth": 124,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 124,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "kswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 32,
+          "miss_by_key": {
+            "k": 32,
+            "l": 48,
+            "m": 36,
+            "n": 40,
+            "o": 20,
+            "p": 32,
+            "q": 28,
+            "r": 20
+          },
+          "outputs": {
+            "kswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "native0": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "qswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 32,
+            "l": 48,
+            "m": 36,
+            "n": 40,
+            "o": 20,
+            "p": 32,
+            "q": 28,
+            "r": 20
+          },
+          "outputs": {
+            "qswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "vswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 32,
+            "l": 48,
+            "m": 36,
+            "n": 40,
+            "o": 20,
+            "p": 32,
+            "q": 28,
+            "r": 20
+          },
+          "outputs": {
+            "vswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 32
+        },
+        "writer": {
+          "correct": 226,
+          "full": 15,
+          "kboth": 100,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 9,
+            "l": 4,
+            "m": 1,
+            "n": 8,
+            "q": 7,
+            "r": 1
+          },
+          "outputs": {
+            "hit": 226,
+            "kswap": 3,
+            "other_table": 13,
+            "qswap": 4,
+            "tie": 5,
+            "vswap": 5
+          },
+          "qboth": 99,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 5,
+          "vboth": 105,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 3,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 15,
+          "miss_by_key": {
+            "k": 31,
+            "l": 48,
+            "m": 36,
+            "n": 38,
+            "o": 20,
+            "p": 32,
+            "q": 28,
+            "r": 20
+          },
+          "outputs": {
+            "hit": 3,
+            "kswap": 226,
+            "other_table": 16,
+            "qswap": 2,
+            "tie": 5,
+            "vswap": 4
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 5,
+          "vboth": 1,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "11101": 4,
+        "11110": 30,
+        "11111": 222
+      },
+      "order": [
+        "visible",
+        "joint",
+        "early",
+        "exposed",
+        "writer"
+      ],
+      "query_coverage": {
+        "k": 32,
+        "l": 48,
+        "m": 36,
+        "n": 40,
+        "o": 20,
+        "p": 32,
+        "q": 28,
+        "r": 20
+      },
+      "rows": 256
+    },
+    "verdict": "pass"
+  },
+  "nine": {
+    "choice": 0,
+    "dev": {
+      "answer_coverage": {
+        "1392": 8,
+        "325": 8,
+        "356": 8,
+        "372": 6,
+        "402": 7,
+        "408": 8,
+        "427": 8,
+        "480": 6,
+        "483": 5
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 8,
+            "b": 4,
+            "c": 4,
+            "e": 8,
+            "f": 4,
+            "g": 8,
+            "h": 12,
+            "i": 16
+          },
+          "outputs": {
+            "outside": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "early": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "early_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 8,
+          "miss_by_key": {
+            "a": 8,
+            "b": 4,
+            "c": 4,
+            "e": 8,
+            "f": 4,
+            "g": 8,
+            "h": 12,
+            "i": 16
+          },
+          "outputs": {
+            "kswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "exposed": {
+          "correct": 61,
+          "full": 6,
+          "kboth": 29,
+          "kreverse": 0,
+          "miss_by_key": {
+            "i": 3
+          },
+          "outputs": {
+            "hit": 61,
+            "other_table": 1,
+            "qswap": 1,
+            "tie": 1
+          },
+          "qboth": 29,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 30,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 63,
+          "full": 7,
+          "kboth": 31,
+          "kreverse": 0,
+          "miss_by_key": {
+            "e": 1
+          },
+          "outputs": {
+            "hit": 63,
+            "tie": 1
+          },
+          "qboth": 31,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 31,
+          "vreverse": 0
+        },
+        "kswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 7,
+          "miss_by_key": {
+            "a": 8,
+            "b": 4,
+            "c": 4,
+            "e": 8,
+            "f": 4,
+            "g": 8,
+            "h": 12,
+            "i": 16
+          },
+          "outputs": {
+            "kswap": 63,
+            "tie": 1
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "native0": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "qswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 8,
+            "b": 4,
+            "c": 4,
+            "e": 8,
+            "f": 4,
+            "g": 8,
+            "h": 12,
+            "i": 16
+          },
+          "outputs": {
+            "qswap": 63,
+            "tie": 1
+          },
+          "qboth": 0,
+          "qreverse": 7,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "vswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 8,
+            "b": 4,
+            "c": 4,
+            "e": 8,
+            "f": 4,
+            "g": 8,
+            "h": 12,
+            "i": 16
+          },
+          "outputs": {
+            "tie": 1,
+            "vswap": 63
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 1,
+          "vboth": 0,
+          "vreverse": 7
+        },
+        "writer": {
+          "correct": 52,
+          "full": 0,
+          "kboth": 21,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 2,
+            "b": 1,
+            "e": 1,
+            "f": 3,
+            "g": 2,
+            "h": 3
+          },
+          "outputs": {
+            "hit": 52,
+            "other_table": 4,
+            "outside": 6,
+            "vswap": 2
+          },
+          "qboth": 20,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 22,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "a": 8,
+            "b": 4,
+            "c": 4,
+            "e": 8,
+            "f": 4,
+            "g": 8,
+            "h": 12,
+            "i": 16
+          },
+          "outputs": {
+            "kswap": 52,
+            "other_table": 6,
+            "outside": 6
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "10111": 1,
+        "11101": 3,
+        "11110": 12,
+        "11111": 48
+      },
+      "order": [
+        "visible",
+        "joint",
+        "early",
+        "exposed",
+        "writer"
+      ],
+      "query_coverage": {
+        "a": 8,
+        "b": 4,
+        "c": 4,
+        "e": 8,
+        "f": 4,
+        "g": 8,
+        "h": 12,
+        "i": 16
+      },
+      "rows": 64
+    },
+    "test": {
+      "answer_coverage": {
+        "334": 28,
+        "340": 27,
+        "358": 30,
+        "378": 28,
+        "388": 27,
+        "403": 28,
+        "407": 29,
+        "410": 31,
+        "417": 28
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 32,
+            "l": 40,
+            "m": 32,
+            "n": 28,
+            "o": 20,
+            "p": 24,
+            "q": 36,
+            "r": 28,
+            "s": 16
+          },
+          "outputs": {
+            "outside": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "early": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "early_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 32,
+          "miss_by_key": {
+            "k": 32,
+            "l": 40,
+            "m": 32,
+            "n": 28,
+            "o": 20,
+            "p": 24,
+            "q": 36,
+            "r": 28,
+            "s": 16
+          },
+          "outputs": {
+            "kswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "exposed": {
+          "correct": 247,
+          "full": 25,
+          "kboth": 120,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 2,
+            "l": 1,
+            "m": 2,
+            "r": 3,
+            "s": 1
+          },
+          "outputs": {
+            "hit": 247,
+            "kswap": 1,
+            "other_table": 7,
+            "vswap": 1
+          },
+          "qboth": 119,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 120,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "kswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 32,
+          "miss_by_key": {
+            "k": 32,
+            "l": 40,
+            "m": 32,
+            "n": 28,
+            "o": 20,
+            "p": 24,
+            "q": 36,
+            "r": 28,
+            "s": 16
+          },
+          "outputs": {
+            "kswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "native0": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "qswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 32,
+            "l": 40,
+            "m": 32,
+            "n": 28,
+            "o": 20,
+            "p": 24,
+            "q": 36,
+            "r": 28,
+            "s": 16
+          },
+          "outputs": {
+            "qswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "vswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 32,
+            "l": 40,
+            "m": 32,
+            "n": 28,
+            "o": 20,
+            "p": 24,
+            "q": 36,
+            "r": 28,
+            "s": 16
+          },
+          "outputs": {
+            "vswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 32
+        },
+        "writer": {
+          "correct": 226,
+          "full": 19,
+          "kboth": 101,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 8,
+            "l": 4,
+            "m": 2,
+            "n": 8,
+            "q": 7,
+            "r": 1
+          },
+          "outputs": {
+            "hit": 226,
+            "kswap": 6,
+            "other_table": 17,
+            "qswap": 2,
+            "tie": 2,
+            "vswap": 3
+          },
+          "qboth": 100,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 2,
+          "vboth": 106,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 6,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 19,
+          "miss_by_key": {
+            "k": 31,
+            "l": 39,
+            "m": 32,
+            "n": 26,
+            "o": 20,
+            "p": 24,
+            "q": 34,
+            "r": 28,
+            "s": 16
+          },
+          "outputs": {
+            "hit": 6,
+            "kswap": 226,
+            "other_table": 15,
+            "qswap": 4,
+            "tie": 2,
+            "vswap": 3
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 2,
+          "vboth": 1,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "11100": 2,
+        "11101": 7,
+        "11110": 28,
+        "11111": 219
+      },
+      "order": [
+        "visible",
+        "joint",
+        "early",
+        "exposed",
+        "writer"
+      ],
+      "query_coverage": {
+        "k": 32,
+        "l": 40,
+        "m": 32,
+        "n": 28,
+        "o": 20,
+        "p": 24,
+        "q": 36,
+        "r": 28,
+        "s": 16
+      },
+      "rows": 256
+    },
+    "verdict": "pass"
+  },
+  "ten": {
+    "choice": 0,
+    "dev": {
+      "answer_coverage": {
+        "1392": 4,
+        "325": 6,
+        "336": 7,
+        "356": 7,
+        "372": 6,
+        "402": 6,
+        "408": 7,
+        "427": 7,
+        "480": 7,
+        "483": 7
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "b": 12,
+            "c": 4,
+            "d": 8,
+            "e": 8,
+            "f": 4,
+            "g": 4,
+            "h": 8,
+            "i": 8,
+            "j": 8
+          },
+          "outputs": {
+            "outside": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "early": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "early_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 8,
+          "miss_by_key": {
+            "b": 12,
+            "c": 4,
+            "d": 8,
+            "e": 8,
+            "f": 4,
+            "g": 4,
+            "h": 8,
+            "i": 8,
+            "j": 8
+          },
+          "outputs": {
+            "kswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "exposed": {
+          "correct": 62,
+          "full": 6,
+          "kboth": 30,
+          "kreverse": 0,
+          "miss_by_key": {
+            "i": 2
+          },
+          "outputs": {
+            "hit": 62,
+            "other_table": 2
+          },
+          "qboth": 30,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 30,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "kswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 8,
+          "miss_by_key": {
+            "b": 12,
+            "c": 4,
+            "d": 8,
+            "e": 8,
+            "f": 4,
+            "g": 4,
+            "h": 8,
+            "i": 8,
+            "j": 8
+          },
+          "outputs": {
+            "kswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "native0": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "qswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "b": 12,
+            "c": 4,
+            "d": 8,
+            "e": 8,
+            "f": 4,
+            "g": 4,
+            "h": 8,
+            "i": 8,
+            "j": 8
+          },
+          "outputs": {
+            "qswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 8,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 64,
+          "full": 8,
+          "kboth": 32,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 64
+          },
+          "qboth": 32,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 32,
+          "vreverse": 0
+        },
+        "vswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "b": 12,
+            "c": 4,
+            "d": 8,
+            "e": 8,
+            "f": 4,
+            "g": 4,
+            "h": 8,
+            "i": 8,
+            "j": 8
+          },
+          "outputs": {
+            "vswap": 64
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 8
+        },
+        "writer": {
+          "correct": 54,
+          "full": 3,
+          "kboth": 23,
+          "kreverse": 0,
+          "miss_by_key": {
+            "b": 1,
+            "d": 1,
+            "i": 3,
+            "j": 5
+          },
+          "outputs": {
+            "hit": 54,
+            "other_table": 6,
+            "outside": 4
+          },
+          "qboth": 22,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 25,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 3,
+          "miss_by_key": {
+            "b": 12,
+            "c": 4,
+            "d": 8,
+            "e": 8,
+            "f": 4,
+            "g": 4,
+            "h": 8,
+            "i": 8,
+            "j": 8
+          },
+          "outputs": {
+            "kswap": 54,
+            "other_table": 6,
+            "outside": 4
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 64,
+          "sets": 8,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "11101": 2,
+        "11110": 10,
+        "11111": 52
+      },
+      "order": [
+        "visible",
+        "joint",
+        "early",
+        "exposed",
+        "writer"
+      ],
+      "query_coverage": {
+        "b": 12,
+        "c": 4,
+        "d": 8,
+        "e": 8,
+        "f": 4,
+        "g": 4,
+        "h": 8,
+        "i": 8,
+        "j": 8
+      },
+      "rows": 64
+    },
+    "test": {
+      "answer_coverage": {
+        "334": 29,
+        "340": 24,
+        "358": 26,
+        "378": 23,
+        "388": 28,
+        "403": 28,
+        "407": 24,
+        "410": 25,
+        "417": 21,
+        "461": 28
+      },
+      "arms": {
+        "blank": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 40,
+            "l": 40,
+            "m": 16,
+            "n": 24,
+            "o": 16,
+            "p": 16,
+            "q": 12,
+            "r": 20,
+            "s": 20,
+            "t": 52
+          },
+          "outputs": {
+            "outside": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "early": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "early_wrong": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 32,
+          "miss_by_key": {
+            "k": 40,
+            "l": 40,
+            "m": 16,
+            "n": 24,
+            "o": 16,
+            "p": 16,
+            "q": 12,
+            "r": 20,
+            "s": 20,
+            "t": 52
+          },
+          "outputs": {
+            "kswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "exposed": {
+          "correct": 247,
+          "full": 23,
+          "kboth": 119,
+          "kreverse": 0,
+          "miss_by_key": {
+            "l": 1,
+            "m": 1,
+            "q": 1,
+            "r": 1,
+            "t": 5
+          },
+          "outputs": {
+            "hit": 247,
+            "kswap": 2,
+            "other_table": 4,
+            "tie": 2,
+            "vswap": 1
+          },
+          "qboth": 119,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 2,
+          "vboth": 119,
+          "vreverse": 0
+        },
+        "joint": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "kswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 32,
+          "miss_by_key": {
+            "k": 40,
+            "l": 40,
+            "m": 16,
+            "n": 24,
+            "o": 16,
+            "p": 16,
+            "q": 12,
+            "r": 20,
+            "s": 20,
+            "t": 52
+          },
+          "outputs": {
+            "kswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "native": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "native0": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "qswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 40,
+            "l": 40,
+            "m": 16,
+            "n": 24,
+            "o": 16,
+            "p": 16,
+            "q": 12,
+            "r": 20,
+            "s": 20,
+            "t": 52
+          },
+          "outputs": {
+            "qswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 32,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 0
+        },
+        "visible": {
+          "correct": 256,
+          "full": 32,
+          "kboth": 128,
+          "kreverse": 0,
+          "miss_by_key": {},
+          "outputs": {
+            "hit": 256
+          },
+          "qboth": 128,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 128,
+          "vreverse": 0
+        },
+        "vswap": {
+          "correct": 0,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 40,
+            "l": 40,
+            "m": 16,
+            "n": 24,
+            "o": 16,
+            "p": 16,
+            "q": 12,
+            "r": 20,
+            "s": 20,
+            "t": 52
+          },
+          "outputs": {
+            "vswap": 256
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 0,
+          "vboth": 0,
+          "vreverse": 32
+        },
+        "writer": {
+          "correct": 237,
+          "full": 20,
+          "kboth": 110,
+          "kreverse": 0,
+          "miss_by_key": {
+            "k": 7,
+            "n": 6,
+            "o": 1,
+            "q": 2,
+            "r": 2,
+            "t": 1
+          },
+          "outputs": {
+            "hit": 237,
+            "kswap": 1,
+            "other_table": 10,
+            "qswap": 2,
+            "tie": 5,
+            "vswap": 1
+          },
+          "qboth": 109,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 5,
+          "vboth": 113,
+          "vreverse": 0
+        },
+        "writer_wrong": {
+          "correct": 1,
+          "full": 0,
+          "kboth": 0,
+          "kreverse": 20,
+          "miss_by_key": {
+            "k": 39,
+            "l": 40,
+            "m": 16,
+            "n": 24,
+            "o": 16,
+            "p": 16,
+            "q": 12,
+            "r": 20,
+            "s": 20,
+            "t": 52
+          },
+          "outputs": {
+            "hit": 1,
+            "kswap": 237,
+            "other_table": 10,
+            "qswap": 2,
+            "tie": 5,
+            "vswap": 1
+          },
+          "qboth": 0,
+          "qreverse": 0,
+          "rows": 256,
+          "sets": 32,
+          "ties": 5,
+          "vboth": 0,
+          "vreverse": 0
+        }
+      },
+      "cases": {
+        "11101": 9,
+        "11110": 19,
+        "11111": 228
+      },
+      "order": [
+        "visible",
+        "joint",
+        "early",
+        "exposed",
+        "writer"
+      ],
+      "query_coverage": {
+        "k": 40,
+        "l": 40,
+        "m": 16,
+        "n": 24,
+        "o": 16,
+        "p": 16,
+        "q": 12,
+        "r": 20,
+        "s": 20,
+        "t": 52
+      },
+      "rows": 256
+    },
+    "verdict": "pass"
+  }
+}

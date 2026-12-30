@@ -1,0 +1,1112 @@
+{
+  "four": {
+    "dev": {
+      "blank": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          60,
+          0,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          60,
+          0,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "bridge": {
+        "guaranteed_90pct_mass": 0,
+        "max_margin": 13.875,
+        "min_margin": 2.375,
+        "n": 180,
+        "soft_hard_observation_changes": 121
+      },
+      "distinct_downstream_queries": 49,
+      "hard": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "path_discordance": {
+        "hard": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "native": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "visible": {
+          "other_only": 0,
+          "soft_only": 0
+        }
+      },
+      "query_histogram": {
+        "3": 0,
+        "4": 2,
+        "5": 7,
+        "6": 1
+      },
+      "reversal": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "soft": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "visible": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "wrong": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          60,
+          0,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          60,
+          0,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "test": {
+      "blank": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          180,
+          0,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          180,
+          0,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          24,
+          0
+        ]
+      },
+      "bridge": {
+        "guaranteed_90pct_mass": 0,
+        "max_margin": 13.75,
+        "min_margin": 2.0,
+        "n": 540,
+        "soft_hard_observation_changes": 341
+      },
+      "distinct_downstream_queries": 146,
+      "hard": {
+        "both": 89,
+        "correct": 179,
+        "final": 179,
+        "first_loss": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "full": 29,
+        "prefix": [
+          180,
+          179,
+          179,
+          179
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180,
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "path_discordance": {
+        "hard": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "native": {
+          "other_only": 1,
+          "soft_only": 0
+        },
+        "visible": {
+          "other_only": 1,
+          "soft_only": 0
+        }
+      },
+      "query_histogram": {
+        "3": 0,
+        "4": 8,
+        "5": 18,
+        "6": 4
+      },
+      "reversal": {
+        "both": 89,
+        "correct": 179,
+        "final": 179,
+        "first_loss": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "full": 29,
+        "prefix": [
+          180,
+          179,
+          179,
+          179
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "soft": {
+        "both": 89,
+        "correct": 179,
+        "final": 179,
+        "first_loss": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "full": 29,
+        "prefix": [
+          180,
+          179,
+          179,
+          179
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "visible": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180,
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "wrong": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          180,
+          0,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          180,
+          0,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "three": {
+    "dev": {
+      "blank": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          60,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          60,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          18
+        ]
+      },
+      "bridge": {
+        "guaranteed_90pct_mass": 0,
+        "max_margin": 13.75,
+        "min_margin": 1.25,
+        "n": 120,
+        "soft_hard_observation_changes": 79
+      },
+      "distinct_downstream_queries": 50,
+      "hard": {
+        "both": 29,
+        "correct": 59,
+        "final": 59,
+        "first_loss": [
+          0,
+          1,
+          0
+        ],
+        "full": 9,
+        "prefix": [
+          60,
+          59,
+          59
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "native": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "path_discordance": {
+        "hard": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "native": {
+          "other_only": 1,
+          "soft_only": 0
+        },
+        "visible": {
+          "other_only": 1,
+          "soft_only": 0
+        }
+      },
+      "query_histogram": {
+        "3": 0,
+        "4": 2,
+        "5": 6,
+        "6": 2
+      },
+      "reversal": {
+        "both": 29,
+        "correct": 59,
+        "final": 59,
+        "first_loss": [
+          0,
+          1,
+          0
+        ],
+        "full": 9,
+        "prefix": [
+          60,
+          59,
+          59
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "soft": {
+        "both": 29,
+        "correct": 59,
+        "final": 59,
+        "first_loss": [
+          0,
+          1,
+          0
+        ],
+        "full": 9,
+        "prefix": [
+          60,
+          59,
+          59
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visible": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wrong": {
+        "both": 0,
+        "correct": 1,
+        "final": 1,
+        "first_loss": [
+          0,
+          59,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          60,
+          1,
+          1
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "test": {
+      "blank": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          180,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          180,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "bridge": {
+        "guaranteed_90pct_mass": 4,
+        "max_margin": 14.125,
+        "min_margin": 3.25,
+        "n": 360,
+        "soft_hard_observation_changes": 247
+      },
+      "distinct_downstream_queries": 139,
+      "hard": {
+        "both": 88,
+        "correct": 178,
+        "final": 178,
+        "first_loss": [
+          0,
+          2,
+          0
+        ],
+        "full": 29,
+        "prefix": [
+          180,
+          178,
+          178
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "native": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "path_discordance": {
+        "hard": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "native": {
+          "other_only": 2,
+          "soft_only": 0
+        },
+        "visible": {
+          "other_only": 2,
+          "soft_only": 0
+        }
+      },
+      "query_histogram": {
+        "3": 2,
+        "4": 9,
+        "5": 17,
+        "6": 2
+      },
+      "reversal": {
+        "both": 88,
+        "correct": 178,
+        "final": 178,
+        "first_loss": [
+          0,
+          2,
+          0
+        ],
+        "full": 29,
+        "prefix": [
+          180,
+          178,
+          178
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "soft": {
+        "both": 88,
+        "correct": 178,
+        "final": 178,
+        "first_loss": [
+          0,
+          2,
+          0
+        ],
+        "full": 29,
+        "prefix": [
+          180,
+          178,
+          178
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visible": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wrong": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          180,
+          0
+        ],
+        "full": 0,
+        "prefix": [
+          180,
+          0,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "two": {
+    "dev": {
+      "blank": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          60
+        ],
+        "full": 0,
+        "prefix": [
+          60,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "bridge": {
+        "guaranteed_90pct_mass": 0,
+        "max_margin": 13.75,
+        "min_margin": 9.375,
+        "n": 60,
+        "soft_hard_observation_changes": 36
+      },
+      "distinct_downstream_queries": 46,
+      "hard": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "native": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "path_discordance": {
+        "hard": {
+          "other_only": 1,
+          "soft_only": 0
+        },
+        "native": {
+          "other_only": 1,
+          "soft_only": 0
+        },
+        "visible": {
+          "other_only": 1,
+          "soft_only": 0
+        }
+      },
+      "query_histogram": {
+        "3": 0,
+        "4": 5,
+        "5": 4,
+        "6": 1
+      },
+      "reversal": {
+        "both": 29,
+        "correct": 59,
+        "final": 59,
+        "first_loss": [
+          0,
+          1
+        ],
+        "full": 9,
+        "prefix": [
+          60,
+          59
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "soft": {
+        "both": 29,
+        "correct": 59,
+        "final": 59,
+        "first_loss": [
+          0,
+          1
+        ],
+        "full": 9,
+        "prefix": [
+          60,
+          59
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "visible": {
+        "both": 30,
+        "correct": 60,
+        "final": 60,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 10,
+        "prefix": [
+          60,
+          60
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "wrong": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          60
+        ],
+        "full": 0,
+        "prefix": [
+          60,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      }
+    },
+    "test": {
+      "blank": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          180
+        ],
+        "full": 0,
+        "prefix": [
+          180,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "bridge": {
+        "guaranteed_90pct_mass": 1,
+        "max_margin": 14.0,
+        "min_margin": 8.0,
+        "n": 180,
+        "soft_hard_observation_changes": 113
+      },
+      "distinct_downstream_queries": 148,
+      "hard": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "native": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "path_discordance": {
+        "hard": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "native": {
+          "other_only": 0,
+          "soft_only": 0
+        },
+        "visible": {
+          "other_only": 0,
+          "soft_only": 0
+        }
+      },
+      "query_histogram": {
+        "3": 0,
+        "4": 11,
+        "5": 10,
+        "6": 9
+      },
+      "reversal": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "soft": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "visible": {
+        "both": 90,
+        "correct": 180,
+        "final": 180,
+        "first_loss": [
+          0,
+          0
+        ],
+        "full": 30,
+        "prefix": [
+          180,
+          180
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      },
+      "wrong": {
+        "both": 0,
+        "correct": 0,
+        "final": 0,
+        "first_loss": [
+          0,
+          180
+        ],
+        "full": 0,
+        "prefix": [
+          180,
+          0
+        ],
+        "recovered": 0,
+        "ties": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
