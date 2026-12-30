@@ -62,6 +62,7 @@ If you want to push this work forward, the highest-leverage open problems are:
 
 ## Repository Policy & Provenance
 
+- **Branch workflow:** Autonomous overnight runs work on the `overnight` branch (`git checkout overnight` from `main`), push experiment commits there, and never push unverified work straight to `main`. During the day, overnight results are audited, corrected, verified with `python3 -B scripts/verify --full`, merged into `main`, and `overnight` is fast-forwarded back to `main`.
 - Contains selected code, synthetic examples, compact sanitized evidence, and eight auxiliary `.safetensors` checkpoints (`r1_reader`, `e3r_writer`, `rank16_fact_encoder`, `native_slot_writer`, `universal_slot_writer_b2` — both slot writers **need a refit** for other backbones/layers/domains — plus `receiver_text17`, `receiver_mixed17`, `receiver_mixed41`).
 - **No conversation logs, base-model weights, or third-party benchmark corpora** (e.g., WikiTableQuestions or ARC text) are redistributed.
 - [MIT](LICENSE) covers original code and documentation; referenced external models and datasets retain their own licenses.
