@@ -6,6 +6,7 @@ This package contains the intervention code and **six trained auxiliary checkpoi
 |---|---|---|---|
 | Read hidden states during generation | [Taps](taps.py) · [cached decode](decode.py) | No parameters | Capture a prefix without changing its tokens. |
 | Single-site residual transplant & swaps | [Slot patching](slot_patch.py) | No parameters | Frozen `LFM3-1.7B` solves [60/64 paired lookups](../working/slot_circuit/README.md) via block 0–2 slot writes and maps the blocks 6–22 binding circuit. |
+| Open-vocab causal native-slot writer | [Slot writer](slot_writer.py) | Refit in ~2s on 6,144 words (589,920 params) | Frozen `LFM3-1.7B` achieves [128/128 (1-tok) and 121–128/128 (2-tok)](../working/native_slot_writer/README.md) zero-shot on unseen words with zero receiver LoRA. |
 | Fit early-read probes | [Probes](probe.py) · [scoring](score.py) | Refit on your training records | At step eight, adding live hidden states tied the best comparison at [16/42](../history/probes.md). |
 | Read intent and arguments (R1) | [Reader](reader.py) | [567,556 parameters](weights/r1_reader.safetensors) | Four candidates, two pointers. Separate trained head; rework regressed reachability ([`fails/b2_reader_span`](../fails/b2_reader_span/README.md)). |
 | Append four native KV positions | [Cache operations](kv_native.py) | Supply a block; no trained weights needed | Fork a cache without adding tokens or advancing convolutions. |

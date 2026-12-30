@@ -1,0 +1,116 @@
+{
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+  "hardware": "Tesla T4",
+  "dtype": "torch.bfloat16",
+  "runs": {
+    "nativeA30": {
+      "seconds": 63.61,
+      "purpose": "visible prompt screen for check, stage2, and direct 2-hop",
+      "check_1_dev": {"correct": 32, "n": 32, "both": 16, "pass": true},
+      "check_2_dev": {"correct": 32, "n": 32, "both": 16, "pass": true},
+      "check_1_test": {"correct": 91, "n": 96, "both": 43, "pass": false},
+      "stage2_best_dev": {"name": "stage2-3-dev", "correct": 7, "n": 8, "both": 3, "pass": false},
+      "direct_best_dev": {"name": "direct-2-dev", "correct": 43, "n": 64, "both": 18, "invalid": 12, "pass": false}
+    },
+    "nativeB30": {
+      "seconds": 67.22,
+      "purpose": "confirm check-2; screen stage2/direct; gate natural-language lookup on diverse words (no fit)",
+      "eligible": [],
+      "check_2_old": {"correct": 96, "n": 96, "both": 48, "pass": true},
+      "check_2_fresh": {"correct": 128, "n": 128, "both": 64, "pass": true},
+      "lookup_1tok_visible": {"correct": 193, "n": 256, "both": 66, "invalid": 0, "pass": false},
+      "lookup_2tok_visible": {"correct": 200, "n": 256, "both": 72, "invalid": 0, "pass": false}
+    },
+    "nativeBfix30": {
+      "seconds": 67.96,
+      "purpose": "matched-spacing list reformat on untouched words (still below 90% per-cell gate, no fit)",
+      "eligible": [],
+      "lookup_1tok_visible": {"correct": 215, "n": 256, "both": 88, "invalid": 2, "pass": false},
+      "lookup_2tok_visible": {"correct": 231, "n": 256, "both": 103, "invalid": 0, "pass": false}
+    },
+    "nativeBcopy30": {
+      "seconds": 299.36,
+      "purpose": "matching-line completion with assistant prefix on untouched 64+64 unseen words; fit & eval 590K writer",
+      "eligible": ["1", "2"],
+      "stage2_16_dev": {"correct": 8, "n": 8, "both": 4, "invalid": 0, "pass": true},
+      "fit": {
+        "train_words": 6144,
+        "val_words": 256,
+        "parameters": 589920,
+        "best_epoch": 12,
+        "epoch0_val_mse": 0.926522,
+        "best_train_mse": 0.652452,
+        "best_val_mse": 0.747416,
+        "checkpoint_sha256": "c9b0634dc395a622027a29aaa76ee237ee6feadafcfa4643614180a097577086",
+        "reload_exact": true
+      },
+      "one_token_to_one_slot": {
+        "n_pairs": 128,
+        "n_tables": 32,
+        "visible": {"correct": 256, "both": 128, "invalid": 0, "pass": true},
+        "native": {"correct": 256, "both": 128, "all8": 32, "reverse": 0, "invalid": 0, "pass": true},
+        "blank": {"correct": 59, "both": 0, "all8": 0, "reverse": 0, "invalid": 138, "pass": false},
+        "raw": {"correct": 153, "both": 36, "all8": 0, "reverse": 5, "invalid": 19, "pass": false},
+        "affine": {"both": 13, "all8": 0, "reverse": 0, "pass": false},
+        "writer": {"correct": 256, "both": 128, "all8": 32, "reverse": 0, "invalid": 0, "ties": 0, "pass": true},
+        "wrong": {"both": 0, "all8": 0, "reverse": 128, "pass": false}
+      },
+      "two_token_to_one_slot": {
+        "n_pairs": 128,
+        "n_tables": 32,
+        "visible": {"correct": 256, "both": 128, "invalid": 0, "pass": true},
+        "native": {"both": 128, "all8": 32, "reverse": 0, "pass": true},
+        "blank": {"both": 0, "all8": 0, "reverse": 0, "pass": false},
+        "raw": {"both": 28, "all8": 0, "reverse": 13, "pass": false},
+        "affine": {"both": 64, "all8": 10, "reverse": 2, "pass": false},
+        "writer": {
+          "correct": 249,
+          "both": 121,
+          "all8": 28,
+          "reverse": 0,
+          "invalid": 0,
+          "ties": 1,
+          "cells_both": [29, 31, 30, 31],
+          "pass": true
+        },
+        "wrong": {"correct": 7, "both": 0, "all8": 0, "reverse": 121, "invalid": 0, "pass": false}
+      },
+      "two_token_to_two_slots": {
+        "n_pairs": 128,
+        "n_tables": 32,
+        "span_native": {"correct": 256, "both": 128, "all8": 32, "reverse": 0, "invalid": 0, "pass": true},
+        "span_blank": {"correct": 48, "both": 0, "all8": 0, "reverse": 0, "invalid": 160, "pass": false},
+        "span_raw": {"correct": 140, "both": 21, "all8": 0, "reverse": 5, "invalid": 10, "pass": false},
+        "span_writer": {"correct": 256, "both": 128, "all8": 32, "reverse": 0, "invalid": 0, "ties": 0, "pass": true},
+        "span_wrong": {"correct": 0, "both": 0, "all8": 0, "reverse": 128, "invalid": 0, "pass": false}
+      },
+      "identity_decoding_of_64": {
+        "universe_all": 24040,
+        "universe_1tok": 7613,
+        "universe_2tok": 16427,
+        "vocab_size": 128000,
+        "one_token": {
+          "group_16": 62,
+          "group_span_16": 62,
+          "open_24040": 43,
+          "same_length_7613": 43,
+          "oracle_24040": 64,
+          "vocab_cosine_all_pos": 64,
+          "native_vocab_cosine": 63
+        },
+        "two_token": {
+          "group_16": 33,
+          "group_span_16": 47,
+          "open_24040": 0,
+          "same_length_16427": 15,
+          "oracle_24040": 64,
+          "vocab_cosine_all_pos": 64,
+          "native_vocab_cosine": 30,
+          "train_val_piece_overlap_of_128": 90,
+          "words_both_pieces_seen_of_64": 28
+        }
+      }
+    }
+  }
+}

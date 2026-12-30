@@ -4,9 +4,9 @@ Can a small language model (`LFM3-1.7B` and compact peers) become substantially 
 
 This repository consolidates our research into **four clear top-level buckets** so other researchers can inspect what works, learn from what failed, reuse the PyTorch intervention primitives, and verify every saved number offline:
 
-- **[`working/`](working/README.md)** — Verified positive mechanisms and baselines (native-slot argument transplant & lookup circuit, deterministic dispatch/tool rules, cap-triggered WTQ fallback, ordinary ARC LoRA, fixed-length KV prefill causality).
+- **[`working/`](working/README.md)** — Verified positive mechanisms and baselines (open-vocabulary native-slot writer, native-slot lookup circuit, deterministic dispatch/tool rules, cap-triggered WTQ fallback, ordinary ARC LoRA, fixed-length KV prefill causality).
 - **[`fails/`](fails/README.md)** — Preserved failures, negative results, and methodological traps (E3R open-vocab collapse & 2-way probe illusion, unvalidated `slot_trace` prompts, DORY-2 loop LoRA on ARC, B2 span-reader regression, cached KV parity & B4 encoder, saturated `w2` surgery & Fieldkit transfer, blind arithmetic review).
-- **[`internals/`](internals/README.md)** — Optional PyTorch package (`taps`, `probe`, `reader`, `kv_native`, `gated_kv`, `residual`, `slot_patch`) plus **6 verified auxiliary checkpoints** ([manifest](internals/weights/manifest.json)).
+- **[`internals/`](internals/README.md)** — Optional PyTorch package (`taps`, `probe`, `reader`, `kv_native`, `gated_kv`, `residual`, `slot_patch`, `slot_writer`) plus **6 verified auxiliary checkpoints** ([manifest](internals/weights/manifest.json)).
 - **[`history/`](history/README.md)** — Chronological archive of earlier graph, probe, Switchboard, and receipt studies.
 
 ## Research Guide: What Works vs. What Failed
@@ -14,6 +14,7 @@ This repository consolidates our research into **four clear top-level buckets** 
 | Question | Finding | Status & Evidence |
 |---|---|---|
 | Can a frozen model execute an operation on a latent argument? | **Yes.** Patching a native block 0–2 `"The object is NAME"` residual into the `' item'` slot solves **60/64** paired lookups on **frozen** `LFM3-1.7B` (vs **61/64** visible, **0/64** E3R bank), and transfers zero-shot to unseen Y/N `check` (**56–60/64**) once visible text works. | **Working:** [Native-slot circuit](working/slot_circuit/README.md) · [`slot_patch.py`](internals/slot_patch.py) |
+| Can an external writer generalize zero-shot to unseen words without a receiver LoRA? | **Yes (on gated matching-line completion).** A 590K-param causal writer trained on 6,144 words (zero lookup labels) achieved **128/128** (1-tok→1-slot), **121/128** (2-tok→1-slot), and **128/128** (2-tok→2-slots) on unseen words on **frozen** `LFM3-1.7B` (vs `21–36/128` raw embeddings, `0/128` blank). | **Working:** [Open-vocab native writer](working/native_slot_writer/README.md) · [`slot_writer.py`](internals/slot_writer.py) |
 | Why did the E3R KV writer + receiver LoRA fail on unseen names? | `e3r_writer` was trained on only 12 words (~3× OOD distance collapse; 12/16 fresh words nearest `maple`), and 8-word LoRAs memorized 8 signatures. A 2-way zero-noise template probe scored 64/64 and falsely cleared the writer. | **Fail:** [E3R open-vocab collapse](fails/e3r_open_vocab_collapse/README.md) |
 | Does grammar + deterministic code beat unconstrained tool calls? | On six paired inventory orders, `LFM3-1.7B` went from **0/6** (stock or grammar alone) to **5/6** with grammar + stock rule. A state-aware tool rule solved **24/24** pairs. | **Working:** [Dispatch](working/dispatch/README.md) · [Tools](working/tools/README.md) |
 | Can decoding-budget fallback recover capped answers cheaply? | Falling back to a 24-token short answer *only* on 2,048-token cap hits raised WTQ from **115/200 → 126/200** (+11 fixes, 0 regressions, +0.67% tokens, offline replay). | **Working (needs fresh validation):** [WTQ fallback](working/wtq_fallback/README.md) |
@@ -51,8 +52,8 @@ An order counts only if the route is right **and** both inventory states get the
 ## Where to Build Next
 
 If you want to push this work forward, the highest-leverage open problems are:
-1. **Open-vocabulary native-slot writer:** Train a lightweight projector on 500+ single- and multi-token concepts to target the block 0–2 `' item'` residual discovered in [`working/slot_circuit`](working/slot_circuit/README.md), evaluated zero-shot on held-out vocabulary on **frozen** `LFM3-1.7B` (with multi-way decoding, never 2-way template matching).
-2. **Trained recurrence over the binding window (blocks 11–14):** First enforce a visible-prompt preflight gate (`≥90%` across every mapping/order), then train recurrence against an iso-parameter non-looped LoRA.
+1. **Scale the open-vocabulary native-slot writer:** Extend [`working/native_slot_writer`](working/native_slot_writer/README.md) with same-suffix distractors, natural-language QA, multi-word structured facts (>2 tokens), and cached multi-token generation.
+2. **Trained recurrence & 2-step latent chaining:** With both `stage2-16` (`8/8`) and the 590K native-slot writer (`128/128`) now passing, test 2-step latent chaining and trained recurrence across the blocks 11–14 binding window against an iso-parameter non-looped LoRA.
 3. **Real-world validation:** Validate [`working/wtq_fallback`](working/wtq_fallback/README.md) on untouched questions with wall-clock latency, isolate formatting vs. token cap on Fieldkit, and resolve cached-generation parity before using KV banks in multi-token decode.
 
 ## Repository Policy & Provenance

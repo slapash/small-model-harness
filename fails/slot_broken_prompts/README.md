@@ -14,7 +14,7 @@
 
 ## Lesson for future work
 
-- **Always run a 5-second visible-prompt gate (`≥90%` on every mapping and row order)** before launching multi-arm causal sweeps or looping experiments.
+- **Always run a 5-second visible-prompt gate (`≥90%` on every mapping and row order)** before launching multi-arm causal sweeps or looping experiments. *(Follow-up update: [`working/native_slot_writer`](../../working/native_slot_writer/README.md) subsequently repaired visible `check-2` to **64/64** and visible `stage2-16` to **8/8**, while 8/8 tested `direct` 2-hop phrasings remained failing.)*
 - Never evaluate zero-shot layer recycling on an untrained hybrid conv+attention backbone; recurrence must be trained against an iso-parameter non-looped baseline.
 
 ## Replay offline

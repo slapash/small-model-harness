@@ -145,6 +145,15 @@ def check_consolidated_working_and_fails():
     assert sc['mixed17']['check']['scores']['slot2']['both'] == 60
     print('  slot_circuit: frozen 60/64 (vis 61, E3R 0); unseen check text17 56/64, mixed17 60/64')
 
+    # --- working/native_slot_writer ---
+    run('working/native_slot_writer', '-m', 'unittest', '-q')
+    nsw = json.loads(run('working/native_slot_writer', 'replay.py'))
+    assert nsw['one_tok_writer_vs_raw_of_128'] == [128, 36]
+    assert nsw['two_tok_1slot_writer_vs_raw_of_128'] == [121, 28]
+    assert nsw['two_tok_2slot_writer_vs_raw_of_128'] == [128, 21]
+    assert nsw['check_2_fresh_pairs_of_64'] == 64 and nsw['stage2_16_dev_of_8'] == 8
+    print('  native_slot_writer: 1-tok 128/128, 2-tok 121/128 (1-slot) & 128/128 (2-slot); check-2 64/64, stage2 8/8')
+
     # --- working/wtq_fallback ---
     wtq = json.loads(run('working/wtq_fallback', 'replay.py'))
     assert (wtq['think2048_correct'], wtq['prefill24_correct'], wtq['cap_fallback_correct']) == (115, 72, 126)

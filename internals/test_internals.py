@@ -9,6 +9,7 @@ from transformers import Lfm3Config, Lfm3ForCausalLM
 from . import kv_native as native
 from .checkpoints import load_encoder, load_reader, load_receiver_lora, load_writer
 from .slot_patch import capture_slot, nearest_signature, swap_slot, write_slot
+from .slot_writer import NativeSlotWriter, expand_slot, fit_slot_writer, insert_span, nearest_l2, vocab_cosine
 from .decode import generate_with_taps
 from .gated_kv import Writer, memory_bank
 from .probe import LinearMulticlassProbe, SharedCandidateScorer
@@ -302,3 +303,25 @@ class InternalsTest(unittest.TestCase):
         for name in ("receiver_text17", "receiver_mixed17", "receiver_mixed41"):
             sd = load_receiver_lora(name)
             self.assertEqual(len(sd), 144)
+
+    def test_native_slot_writer_fit_and_span(self):
+        torch.manual_seed(7)
+        w = NativeSlotWriter(hidden_size=16, width=8)
+        x = torch.randn(32, 2, 16)
+        x[:16, 1] = 0.0
+        y = x * 0.5 + 0.1
+        y[:16, 1] = 0.0
+        trace = fit_slot_writer(w, x[:24], y[:24], x[24:], y[24:], epochs=3, batch_size=8)
+        self.assertEqual(len(trace), 4)
+        self.assertLessEqual(trace[-1]["val"], trace[0]["val"] + 1e-4)
+        self.assertEqual(expand_slot([1, 2, 3], 1, [9, 10]), [1, 9, 10, 3])
+        h = torch.zeros(2, 5, 16)
+        out = insert_span(h, torch.tensor([1, 2]), torch.ones(2, 2, 16))
+        self.assertTrue(torch.equal(out[0, 1:3], torch.ones(2, 16)))
+        self.assertTrue(torch.equal(out[1, 2:4], torch.ones(2, 16)))
+        idx, gap = nearest_l2(torch.tensor([[0.1, 0.0]]), torch.tensor([[0.0, 0.0], [2.0, 0.0]]))
+        self.assertEqual(idx.tolist(), [0])
+        self.assertGreater(gap.item(), 0.0)
+        vid, vgap = vocab_cosine(torch.tensor([[1.0, 0.0]]), torch.tensor([[1.0, 0.0], [0.0, 1.0]]))
+        self.assertEqual(vid.tolist(), [0])
+        self.assertGreater(vgap.item(), 0.0)
