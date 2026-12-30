@@ -283,6 +283,7 @@ def main():
         run('overnight', 'depth_replay.py')
         run('overnight', 'portable_replay.py')
         run('overnight', 'relay_replay.py')
+        run('overnight', 'relay_audit.py', '--check')
         run('overnight', 'portable_audit.py', '--check')
         run('overnight', 'depth_audit.py', '--check')
         run('overnight', 'span_audit.py', '--check')
