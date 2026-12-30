@@ -267,6 +267,8 @@ def main():
     check_consolidated_working_and_fails()
     if args.full:
         run('working/tools_dev', 'check.py')
+        run('overnight', '-m', 'unittest', '-q')
+        run('overnight', 'replay.py')
     print('Saved-row checks passed. Historical summaries are not inference reproductions.')
 
 
