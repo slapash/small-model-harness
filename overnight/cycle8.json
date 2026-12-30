@@ -1,0 +1,716 @@
+{
+  "experiments": {
+    "four": {
+      "dev": {
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            20,
+            20
+          ],
+          "first_error": {
+            "blank": 40
+          },
+          "full": 0,
+          "losses": [
+            40,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "joint": {
+          "both": 4,
+          "errors_by_key": [
+            11,
+            13
+          ],
+          "first_error": {
+            "outside": 24
+          },
+          "full": 0,
+          "losses": [
+            1,
+            11,
+            5,
+            7
+          ],
+          "prefix": [
+            39,
+            28,
+            23,
+            16
+          ]
+        },
+        "native": {
+          "both": 9,
+          "errors_by_key": [
+            5,
+            10
+          ],
+          "first_error": {
+            "outside": 15
+          },
+          "full": 2,
+          "losses": [
+            0,
+            8,
+            2,
+            5
+          ],
+          "prefix": [
+            40,
+            32,
+            30,
+            25
+          ]
+        },
+        "native_vs_visible": {
+          "only_a": 0,
+          "only_b": 8
+        },
+        "short": {
+          "both": 4,
+          "errors_by_key": [
+            10,
+            11
+          ],
+          "first_error": {
+            "outside": 21
+          },
+          "full": 0,
+          "losses": [
+            1,
+            11,
+            5,
+            4
+          ],
+          "prefix": [
+            39,
+            28,
+            23,
+            19
+          ]
+        },
+        "short_vs_joint": {
+          "only_a": 0,
+          "only_b": 0
+        },
+        "visible": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40,
+            40
+          ]
+        }
+      },
+      "fixed_identity_misses": 0,
+      "form": 1,
+      "test": {
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            64,
+            64
+          ],
+          "first_error": {
+            "blank": 128
+          },
+          "full": 0,
+          "losses": [
+            128,
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "joint": {
+          "both": 23,
+          "errors_by_key": [
+            24,
+            28
+          ],
+          "first_error": {
+            "outside": 51,
+            "tie": 1
+          },
+          "full": 5,
+          "losses": [
+            1,
+            21,
+            12,
+            18
+          ],
+          "prefix": [
+            127,
+            106,
+            94,
+            76
+          ]
+        },
+        "native": {
+          "both": 38,
+          "errors_by_key": [
+            16,
+            13
+          ],
+          "first_error": {
+            "outside": 29
+          },
+          "full": 11,
+          "losses": [
+            1,
+            12,
+            6,
+            10
+          ],
+          "prefix": [
+            127,
+            115,
+            109,
+            99
+          ]
+        },
+        "native_vs_visible": {
+          "only_a": 0,
+          "only_b": 18
+        },
+        "short": {
+          "both": 12,
+          "errors_by_key": [
+            36,
+            36
+          ],
+          "first_error": {
+            "outside": 63,
+            "same_span": 5,
+            "tie": 4
+          },
+          "full": 1,
+          "losses": [
+            2,
+            33,
+            18,
+            19
+          ],
+          "prefix": [
+            126,
+            93,
+            75,
+            56
+          ]
+        },
+        "short_vs_joint": {
+          "only_a": 0,
+          "only_b": 4
+        },
+        "visible": {
+          "both": 61,
+          "errors_by_key": [
+            2,
+            1
+          ],
+          "first_error": {
+            "outside": 3
+          },
+          "full": 29,
+          "losses": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "prefix": [
+            128,
+            126,
+            126,
+            125
+          ]
+        }
+      }
+    },
+    "three": {
+      "dev": {
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            20,
+            20
+          ],
+          "first_error": {
+            "blank": 40
+          },
+          "full": 0,
+          "losses": [
+            40,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        "joint": {
+          "both": 7,
+          "errors_by_key": [
+            7,
+            9
+          ],
+          "first_error": {
+            "outside": 15,
+            "tie": 1
+          },
+          "full": 1,
+          "losses": [
+            0,
+            11,
+            5
+          ],
+          "prefix": [
+            40,
+            29,
+            24
+          ]
+        },
+        "native": {
+          "both": 11,
+          "errors_by_key": [
+            5,
+            4
+          ],
+          "first_error": {
+            "outside": 8,
+            "same_span": 1
+          },
+          "full": 1,
+          "losses": [
+            0,
+            6,
+            3
+          ],
+          "prefix": [
+            40,
+            34,
+            31
+          ]
+        },
+        "native_vs_visible": {
+          "only_a": 0,
+          "only_b": 9
+        },
+        "short": {
+          "both": 9,
+          "errors_by_key": [
+            6,
+            7
+          ],
+          "first_error": {
+            "outside": 12,
+            "same_span": 1
+          },
+          "full": 2,
+          "losses": [
+            0,
+            7,
+            6
+          ],
+          "prefix": [
+            40,
+            33,
+            27
+          ]
+        },
+        "short_vs_joint": {
+          "only_a": 1,
+          "only_b": 0
+        },
+        "visible": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40,
+            40
+          ]
+        }
+      },
+      "fixed_identity_misses": 0,
+      "form": 0,
+      "test": {
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            64,
+            64
+          ],
+          "first_error": {
+            "blank": 128
+          },
+          "full": 0,
+          "losses": [
+            128,
+            0,
+            0
+          ],
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        "joint": {
+          "both": 35,
+          "errors_by_key": [
+            19,
+            17
+          ],
+          "first_error": {
+            "other_key": 1,
+            "outside": 33,
+            "same_span": 1,
+            "tie": 1
+          },
+          "full": 9,
+          "losses": [
+            2,
+            22,
+            12
+          ],
+          "prefix": [
+            126,
+            104,
+            92
+          ]
+        },
+        "native": {
+          "both": 46,
+          "errors_by_key": [
+            12,
+            9
+          ],
+          "first_error": {
+            "outside": 17,
+            "same_span": 1,
+            "tie": 3
+          },
+          "full": 16,
+          "losses": [
+            0,
+            11,
+            10
+          ],
+          "prefix": [
+            128,
+            117,
+            107
+          ]
+        },
+        "native_vs_visible": {
+          "only_a": 0,
+          "only_b": 16
+        },
+        "short": {
+          "both": 28,
+          "errors_by_key": [
+            25,
+            19
+          ],
+          "first_error": {
+            "outside": 40,
+            "same_span": 3,
+            "tie": 1
+          },
+          "full": 6,
+          "losses": [
+            3,
+            25,
+            16
+          ],
+          "prefix": [
+            125,
+            100,
+            84
+          ]
+        },
+        "short_vs_joint": {
+          "only_a": 1,
+          "only_b": 4
+        },
+        "visible": {
+          "both": 64,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 32,
+          "losses": [
+            0,
+            0,
+            0
+          ],
+          "prefix": [
+            128,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    "two": {
+      "dev": {
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            20,
+            20
+          ],
+          "first_error": {
+            "blank": 40
+          },
+          "full": 0,
+          "losses": [
+            40,
+            0
+          ],
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        "joint": {
+          "both": 10,
+          "errors_by_key": [
+            7,
+            5
+          ],
+          "first_error": {
+            "outside": 10,
+            "tie": 2
+          },
+          "full": 5,
+          "losses": [
+            0,
+            12
+          ],
+          "prefix": [
+            40,
+            28
+          ]
+        },
+        "native": {
+          "both": 12,
+          "errors_by_key": [
+            5,
+            3
+          ],
+          "first_error": {
+            "outside": 8
+          },
+          "full": 3,
+          "losses": [
+            0,
+            8
+          ],
+          "prefix": [
+            40,
+            32
+          ]
+        },
+        "native_vs_visible": {
+          "only_a": 0,
+          "only_b": 7
+        },
+        "short": {
+          "both": 10,
+          "errors_by_key": [
+            7,
+            5
+          ],
+          "first_error": {
+            "outside": 12
+          },
+          "full": 4,
+          "losses": [
+            1,
+            11
+          ],
+          "prefix": [
+            39,
+            28
+          ]
+        },
+        "short_vs_joint": {
+          "only_a": 0,
+          "only_b": 1
+        },
+        "visible": {
+          "both": 20,
+          "errors_by_key": [
+            0,
+            0
+          ],
+          "first_error": {},
+          "full": 10,
+          "losses": [
+            0,
+            0
+          ],
+          "prefix": [
+            40,
+            40
+          ]
+        }
+      },
+      "fixed_identity_misses": 0,
+      "form": 0,
+      "test": {
+        "blank": {
+          "both": 0,
+          "errors_by_key": [
+            64,
+            64
+          ],
+          "first_error": {
+            "blank": 128
+          },
+          "full": 0,
+          "losses": [
+            128,
+            0
+          ],
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        "joint": {
+          "both": 31,
+          "errors_by_key": [
+            17,
+            22
+          ],
+          "first_error": {
+            "outside": 39
+          },
+          "full": 8,
+          "losses": [
+            2,
+            37
+          ],
+          "prefix": [
+            126,
+            89
+          ]
+        },
+        "native": {
+          "both": 42,
+          "errors_by_key": [
+            12,
+            10
+          ],
+          "first_error": {
+            "outside": 21,
+            "tie": 1
+          },
+          "full": 14,
+          "losses": [
+            0,
+            22
+          ],
+          "prefix": [
+            128,
+            106
+          ]
+        },
+        "native_vs_visible": {
+          "only_a": 0,
+          "only_b": 16
+        },
+        "short": {
+          "both": 32,
+          "errors_by_key": [
+            18,
+            20
+          ],
+          "first_error": {
+            "outside": 36,
+            "same_span": 1,
+            "tie": 1
+          },
+          "full": 9,
+          "losses": [
+            4,
+            34
+          ],
+          "prefix": [
+            124,
+            90
+          ]
+        },
+        "short_vs_joint": {
+          "only_a": 3,
+          "only_b": 2
+        },
+        "visible": {
+          "both": 62,
+          "errors_by_key": [
+            1,
+            1
+          ],
+          "first_error": {
+            "outside": 2
+          },
+          "full": 30,
+          "losses": [
+            0,
+            2
+          ],
+          "prefix": [
+            128,
+            126
+          ]
+        }
+      }
+    }
+  },
+  "ids": 12244
+}

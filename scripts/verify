@@ -280,6 +280,7 @@ def main():
         run('overnight', 'quad_replay.py')
         run('overnight', 'quad_audit.py', '--check')
         run('overnight', 'span_replay.py')
+        run('overnight', 'span_audit.py', '--check')
         run('overnight', 'gain_audit.py', '--check')
         run('overnight', 'strata_audit.py', '--check')
         run('overnight', 'audit.py', '--check')
