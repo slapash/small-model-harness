@@ -1,0 +1,28 @@
+{
+  "kv": {
+    "blocks0.safetensors": 720984,
+    "blocks128.safetensors": 720984,
+    "blocks32.safetensors": 720984,
+    "blocks64.safetensors": 720984,
+    "blocks96.safetensors": 720984
+  },
+  "post": {
+    "bank128.safetensors": 131152,
+    "bank32.safetensors": 131152,
+    "bank64.safetensors": 131152,
+    "bank96.safetensors": 131152,
+    "input.safetensors": 57888,
+    "value.safetensors": 14872
+  },
+  "tail": {
+    "dynamic-17.safetensors": 1122136,
+    "dynamic-41.safetensors": 1122136,
+    "dynamic-73.safetensors": 1122136,
+    "residual-17.safetensors": 1388376,
+    "residual-41.safetensors": 1388376,
+    "residual-73.safetensors": 1388376,
+    "static-17.safetensors": 16464,
+    "static-41.safetensors": 16464,
+    "static-73.safetensors": 16464
+  }
+}

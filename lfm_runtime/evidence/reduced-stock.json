@@ -1,0 +1,140 @@
+{
+  "arm": "stock",
+  "task": "manifest",
+  "exclude": "e3r_writer.safetensors",
+  "seconds": 10.076,
+  "api_calls": 2,
+  "tool_calls": 1,
+  "final": "{\"files\": 7, \"bytes\": 11220112 + 11220112 + 11220112 + 2442344 + 2288344 + 279112 + 2442344}",
+  "completed": true,
+  "error": null,
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "tool_outputs": [
+    "File sizes in bytes:\nnative_slot_writer.safetensors: 2442344\nr1_reader.safetensors: 2288344\nrank16_fact_encoder.safetensors: 279112\nreceiver_mixed17.safetensors: 11220112\nreceiver_mixed41.safetensors: 11220112\nreceiver_text17.safetensors: 11220112\nuniversal_slot_writer_b2.safetensors: 2442344"
+  ],
+  "calls": [
+    {
+      "index": 0,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with two integer fields: \"files\" (the number of files) and \"bytes\" (the sum of all their sizes). No other text."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "<tool_call>\n<function=list_artifacts>\n</function>\n</tool_call>",
+      "arm": "stock",
+      "request": "78b499028a7de60e776f13da6fd6c6cddd4c32037e110369ef6ec866879dca2e",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "6d90b0669554947f00ac0c115bb7874bb51b2f66a4da8ab1270e299d5f5d6724",
+      "recipient": "6d90b0669554947f00ac0c115bb7874bb51b2f66a4da8ab1270e299d5f5d6724",
+      "prompt": 147,
+      "completion": 12,
+      "eos": true,
+      "prefill_s": 0.9624,
+      "decode_s": 1.2861,
+      "generated": "e1a169ba080b22fc5c802324c64dbcc96f8267ce85c179497ebbcde286234caf",
+      "finish": "tool_calls"
+    },
+    {
+      "index": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with two integer fields: \"files\" (the number of files) and \"bytes\" (the sum of all their sizes). No other text."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_1",
+              "type": "function",
+              "function": {
+                "name": "list_artifacts",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "File sizes in bytes:\nnative_slot_writer.safetensors: 2442344\nr1_reader.safetensors: 2288344\nrank16_fact_encoder.safetensors: 279112\nreceiver_mixed17.safetensors: 11220112\nreceiver_mixed41.safetensors: 11220112\nreceiver_text17.safetensors: 11220112\nuniversal_slot_writer_b2.safetensors: 2442344",
+          "tool_call_id": "call_1"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "{\"files\": 7, \"bytes\": 11220112 + 11220112 + 11220112 + 2442344 + 2288344 + 279112 + 2442344}",
+      "arm": "stock",
+      "request": "23c94691da8f255d9f19408a53b96cda16f11ff6b98be82a990380321c584cf3",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "3dc8e2f9971ad1ecba929e1d20f938e1903734177665885e10a7c87b3627f378",
+      "recipient": "3dc8e2f9971ad1ecba929e1d20f938e1903734177665885e10a7c87b3627f378",
+      "prompt": 283,
+      "completion": 44,
+      "eos": true,
+      "prefill_s": 2.3778,
+      "decode_s": 4.7739,
+      "generated": "44bbb3973d1a5146aa297029f8402e1190d2677b2c0dbfbbe69facc0084083f9",
+      "finish": "stop"
+    }
+  ]
+}
