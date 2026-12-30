@@ -43,6 +43,22 @@ def replay():
     ident = bc["identity_decoding_of_64"]
     assert ident["universe_1tok"] + ident["universe_2tok"] == ident["universe_all"] == 24040
 
+    # Verify follow-up 4-part edge evaluation (same-suffix, check-2 NL, 2-step chain, cached multi-token & print(var))
+    edge = json.loads((ROOT / "edge_probe_report.json").read_text(encoding="utf-8"))["tests"]
+    ss = edge["same_suffix_2tok"]
+    assert ss["visible"]["both"] == 128 and ss["writer_suffix_only_1slot"]["both"] == 0
+    assert ss["native_1slot"]["both"] == 128 and ss["writer_1slot"]["both"] == 101 and ss["wrong_1slot"]["reverse"] == 101
+    assert ss["writer_2slot"]["both"] == 128 and ss["wrong_2slot"]["reverse"] == 128
+    c2 = edge["check2_nl_unseen"]
+    assert c2["visible"]["both"] == 63 and c2["native"]["both"] == 61 and c2["writer"]["both"] == 54 and c2["wrong"]["reverse"] == 54
+    ch = edge["two_step_latent_chain"]
+    assert ch["step1_lookup"]["both"] == 126 and ch["oracle_visible"]["both"] == 128 and ch["oracle_writer_stage2"]["both"] == 0
+    cm = edge["cached_multitoken_parity"]
+    assert cm["visible_echo_hits"] == 8 and cm["writer_echo_hits"] == 8 and cm["blank_echo_hits"] == 0
+    assert cm["visible_total_token_matches"] == 94 and cm["writer_total_token_matches"] == 95
+    pv = edge["print_var_defined_check"]
+    assert pv["visible"]["both"] == 24 and pv["native"]["both"] == 18 and pv["writer"]["both"] == 0
+
     return {
         "check_2_fresh_pairs_of_64": b["check_2_fresh"]["both"],
         "stage2_16_dev_of_8": bc["stage2_16_dev"]["correct"],
@@ -62,6 +78,15 @@ def replay():
             ident["two_token"]["same_length_16427"],
             ident["two_token"]["vocab_cosine_all_pos"],
         ],
+        "edge_same_suffix_1slot_vs_sufonly_vs_2slot": [
+            ss["writer_1slot"]["both"],
+            ss["writer_suffix_only_1slot"]["both"],
+            ss["writer_2slot"]["both"],
+        ],
+        "edge_check2_nl_vis_nat_wr_of_64": [c2["visible"]["both"], c2["native"]["both"], c2["writer"]["both"]],
+        "edge_cached_echo_and_tok_matches": [cm["writer_echo_hits"], cm["writer_total_token_matches"], cm["visible_total_token_matches"]],
+        "edge_chain_oracle_writer_stage2": ch["oracle_writer_stage2"]["both"],
+        "edge_print_var_vis_nat_wr_of_32": [pv["visible"]["both"], pv["native"]["both"], pv["writer"]["both"]],
     }
 
 

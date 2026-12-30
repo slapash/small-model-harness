@@ -15,6 +15,11 @@ class NativeSlotWriterTests(unittest.TestCase):
         self.assertEqual(out["two_tok_2slot_writer_vs_raw_of_128"], [128, 21])
         self.assertEqual(out["id_1tok_group16_open24k_vocab"], [62, 43, 64])
         self.assertEqual(out["id_2tok_group16_open24k_span16k_vocab"], [33, 0, 15, 64])
+        self.assertEqual(out["edge_same_suffix_1slot_vs_sufonly_vs_2slot"], [101, 0, 128])
+        self.assertEqual(out["edge_check2_nl_vis_nat_wr_of_64"], [63, 61, 54])
+        self.assertEqual(out["edge_cached_echo_and_tok_matches"], [8, 95, 94])
+        self.assertEqual(out["edge_chain_oracle_writer_stage2"], 0)
+        self.assertEqual(out["edge_print_var_vis_nat_wr_of_32"], [24, 18, 0])
 
 
 if __name__ == "__main__":

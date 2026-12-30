@@ -30,6 +30,19 @@ Training used 3,072 1-token + 3,072 2-token English words (128 val each) predict
 - **Stage 2 (`A:X/B:Y` and `A:Y/B:X` via matching-line completion, `stage2-16`):** Passed **`8/8`** (`4/4` pairs, both mappings and orders).
 - **Direct 2-hop (without thinking/training):** Failed across all 8 tested phrasings (best: `43/64` answers, `18/32` pairs, `12` invalid tokens).
 
+## 4. Follow-Up Edge Evaluation (`edge_probe_report.json`, frozen `LFM3-1.7B` + frozen `native_slot_writer.safetensors`)
+
+Tested the **exact same frozen 590K checkpoint** (zero retraining, zero receiver LoRA) beyond 1-step matching-line lookup:
+
+| Follow-up test | Visible | Native oracle | Blank / Raw | **Frozen writer** | Wrong reversals | Verdict |
+|---|---:|---:|---:|---:|---:|---|
+| **Same-suffix 2-tok → 1 slot** (`worthless`/`hapless`, 128 pairs) | 128/128 | **128/128** | 0 / 0 (`suffix_only = 0`) | **101/128** | 101/128 | **Pass** — rules out suffix-matching shortcut |
+| **Same-suffix 2-tok → 2 slots** (128 pairs) | 128/128 | 128/128 | 0 / 12 | **128/128** | 128/128 | **Pass** |
+| **Unseen NL `check-2` Yes/No** (no assistant prefill, 64 pairs) | 63/64 | 61/64 | 0 / 2 (`affine = 0`) | **54/64** | 54/64 | **Pass** — transfers outside completion format |
+| **Cached multi-token free generation** (8 unseen words × 12 steps) | **8/8** echo (`94/96` cache match) | — | **0/8** blank | **8/8** echo (**`95/96`** cache match) | — | **Pass** — stock-equivalent hybrid cache parity (`max diff 0.516` vs stock `0.492`) |
+| **2-step latent chaining** (`lookup → stage2-16`, 128 pairs) | 128/128 (`step1 = 126/128`) | — | 0 | **0/128** (`oracle_writer_stage2 = 0`) | 0 | **Fail (OOD symbol gap)** — writer trained only on lowercase 4–11-char words, never `' A'`/`' B'` |
+| **Code `print( var )` defined check** (32 pairs) | 24/32 (75%) | 18/32 | 0 / 0 | **0/32** | 0 | **Fail (code-context shift)** — `print(` conv context differs from prose `"The object is "` prefix |
+
 ## Scope & Caveats
 
 - **Completion format:** The passing visible lookup used matching-line completion with an assistant prefix (`- <key>:` / `- item:`), because two earlier natural-language diverse-word layouts failed their 90% per-cell visible gates (`66/128` & `72/128`; `88/128` & `103/128`) and were correctly gated out with zero fitting.

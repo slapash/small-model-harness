@@ -1,0 +1,1433 @@
+{
+  "gpu": "Tesla T4",
+  "peak_vram_bytes": 4854528512,
+  "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+  "seconds": 416.84,
+  "tests": {
+    "cached_multitoken_parity": {
+      "blank_echo_hits": 0,
+      "n_prompts": 8,
+      "rows": [
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The letter \"a\" in \"addressed\" is part",
+            "max_abs_logit_diff": 0.25,
+            "step_diffs": [
+              0.0,
+              0.1562,
+              0.1875,
+              0.1562,
+              0.1562,
+              0.25,
+              0.1641,
+              0.1875,
+              0.1914,
+              0.2188,
+              0.1875,
+              0.1875
+            ],
+            "token_matches_of_12": 12
+          },
+          "word": "addressed",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The teacher asked the class to be addressed as addressed.",
+            "max_abs_logit_diff": 0.25,
+            "step_diffs": [
+              0.0,
+              0.1562,
+              0.125,
+              0.25,
+              0.1562,
+              0.1914,
+              0.1377,
+              0.1719,
+              0.1719,
+              0.1875,
+              0.2188,
+              0.1875
+            ],
+            "token_matches_of_12": 12
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The concept of concurrence is central to the law.\n",
+            "max_abs_logit_diff": 0.416,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.25,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1406,
+              0.1875,
+              0.2188,
+              0.1875,
+              0.2812,
+              0.416
+            ],
+            "token_matches_of_12": 12
+          },
+          "word": "concurrence",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The team discussed the importance of concurrence.\n   -",
+            "max_abs_logit_diff": 0.4062,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.125,
+              0.125,
+              0.1875,
+              0.2734,
+              0.1562,
+              0.1875,
+              0.2188,
+              0.3594,
+              0.4062,
+              0.2812
+            ],
+            "token_matches_of_12": 12
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The company decided to consign the goods.\n   -",
+            "max_abs_logit_diff": 0.4922,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1562,
+              0.168,
+              0.1641,
+              0.1875,
+              0.2188,
+              0.1875,
+              0.2266,
+              0.4922,
+              0.4844,
+              0.2188
+            ],
+            "token_matches_of_12": 12
+          },
+          "word": "consign",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The consignors must carefully handle the consignments.\n",
+            "max_abs_logit_diff": 0.2812,
+            "step_diffs": [
+              0.0,
+              0.1562,
+              0.2812,
+              0.1875,
+              0.1406,
+              0.1731,
+              0.125,
+              0.1504,
+              0.2188,
+              0.2031,
+              0.25,
+              0.2812
+            ],
+            "token_matches_of_12": 11
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The consumer is very important.\n   - Wait,",
+            "max_abs_logit_diff": 0.3984,
+            "step_diffs": [
+              0.0,
+              0.2188,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.25,
+              0.2031,
+              0.3789,
+              0.3984,
+              0.25,
+              0.2812,
+              0.25
+            ],
+            "token_matches_of_12": 11
+          },
+          "word": "consumer",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The company focuses on its consumer and employee needs.  \nA",
+            "max_abs_logit_diff": 0.25,
+            "step_diffs": [
+              0.0,
+              0.125,
+              0.1875,
+              0.1406,
+              0.125,
+              0.1406,
+              0.1562,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.25,
+              0.1875
+            ],
+            "token_matches_of_12": 12
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The financier advised the company to manage its finances wisely.",
+            "max_abs_logit_diff": 0.3125,
+            "step_diffs": [
+              0.0,
+              0.1797,
+              0.25,
+              0.2188,
+              0.1719,
+              0.25,
+              0.1562,
+              0.1797,
+              0.1562,
+              0.125,
+              0.1875,
+              0.3125
+            ],
+            "token_matches_of_12": 11
+          },
+          "word": "financier",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The financier is a key figure in finance.\n  ",
+            "max_abs_logit_diff": 0.4326,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.25,
+              0.4326,
+              0.375,
+              0.3281,
+              0.25,
+              0.3125,
+              0.1875,
+              0.25,
+              0.4297,
+              0.4062
+            ],
+            "token_matches_of_12": 12
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The modal verb can change the meaning of a sentence.",
+            "max_abs_logit_diff": 0.2812,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.25,
+              0.2705,
+              0.1875,
+              0.25,
+              0.1875,
+              0.125,
+              0.25,
+              0.2812,
+              0.1406,
+              0.1875
+            ],
+            "token_matches_of_12": 12
+          },
+          "word": "modal",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The word \"modal\" is used in a sentence.",
+            "max_abs_logit_diff": 0.25,
+            "step_diffs": [
+              0.0,
+              0.1406,
+              0.1602,
+              0.1875,
+              0.2188,
+              0.1875,
+              0.1562,
+              0.1562,
+              0.1875,
+              0.1875,
+              0.25,
+              0.1562
+            ],
+            "token_matches_of_12": 12
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "\"Mon monsieur a besoin d'aide aujourd'hui.\"\n",
+            "max_abs_logit_diff": 0.375,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1562,
+              0.1719,
+              0.1875,
+              0.1602,
+              0.1348,
+              0.2344,
+              0.1797,
+              0.2188,
+              0.375
+            ],
+            "token_matches_of_12": 12
+          },
+          "word": "monsieur",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The mascot is a boy named monsieur.\n  ",
+            "max_abs_logit_diff": 0.5156,
+            "step_diffs": [
+              0.0,
+              0.125,
+              0.2812,
+              0.125,
+              0.125,
+              0.125,
+              0.1562,
+              0.125,
+              0.1875,
+              0.1641,
+              0.3281,
+              0.5156
+            ],
+            "token_matches_of_12": 12
+          }
+        },
+        {
+          "blank": {
+            "contains_word": false,
+            "generated_text": "The item is on the table.\n   - This",
+            "max_abs_logit_diff": 0.3584,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1875,
+              0.1875,
+              0.1494,
+              0.1328,
+              0.25,
+              0.25,
+              0.3438,
+              0.3584,
+              0.25,
+              0.2188
+            ],
+            "token_matches_of_12": 11
+          },
+          "visible": {
+            "contains_word": true,
+            "generated_text": "The nitrate ion is essential in many chemical reactions.\n",
+            "max_abs_logit_diff": 0.4453,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1406,
+              0.1562,
+              0.1455,
+              0.1484,
+              0.25,
+              0.125,
+              0.125,
+              0.1562,
+              0.1562,
+              0.4453
+            ],
+            "token_matches_of_12": 12
+          },
+          "word": "nitrate",
+          "writer": {
+            "contains_word": true,
+            "generated_text": "The water in the tank is nitrate-free, but it contains",
+            "max_abs_logit_diff": 0.25,
+            "step_diffs": [
+              0.0,
+              0.1875,
+              0.1562,
+              0.1445,
+              0.1562,
+              0.1875,
+              0.1875,
+              0.25,
+              0.125,
+              0.1875,
+              0.125,
+              0.125
+            ],
+            "token_matches_of_12": 12
+          }
+        }
+      ],
+      "steps_per_prompt": 12,
+      "visible_echo_hits": 8,
+      "visible_max_diff": 0.4922,
+      "visible_total_token_matches": 94,
+      "writer_echo_hits": 8,
+      "writer_max_diff": 0.5156,
+      "writer_total_token_matches": 95
+    },
+    "check2_nl_unseen": {
+      "affine": {
+        "both": 0,
+        "cells": {
+          "00": [
+            16,
+            0,
+            16
+          ],
+          "01": [
+            16,
+            0,
+            16
+          ],
+          "10": [
+            16,
+            0,
+            16
+          ],
+          "11": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 64,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 0
+      },
+      "blank": {
+        "both": 0,
+        "cells": {
+          "00": [
+            16,
+            0,
+            16
+          ],
+          "01": [
+            16,
+            0,
+            16
+          ],
+          "10": [
+            16,
+            0,
+            16
+          ],
+          "11": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 64,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 0
+      },
+      "native": {
+        "both": 61,
+        "cells": {
+          "00": [
+            32,
+            16,
+            16
+          ],
+          "01": [
+            31,
+            15,
+            16
+          ],
+          "10": [
+            32,
+            16,
+            16
+          ],
+          "11": [
+            30,
+            14,
+            16
+          ]
+        },
+        "correct": 125,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 0
+      },
+      "raw": {
+        "both": 2,
+        "cells": {
+          "00": [
+            17,
+            1,
+            16
+          ],
+          "01": [
+            16,
+            0,
+            16
+          ],
+          "10": [
+            17,
+            1,
+            16
+          ],
+          "11": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 66,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 0
+      },
+      "visible": {
+        "both": 63,
+        "cells": {
+          "00": [
+            32,
+            16,
+            16
+          ],
+          "01": [
+            31,
+            15,
+            16
+          ],
+          "10": [
+            32,
+            16,
+            16
+          ],
+          "11": [
+            32,
+            16,
+            16
+          ]
+        },
+        "correct": 127,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 0
+      },
+      "writer": {
+        "both": 54,
+        "cells": {
+          "00": [
+            31,
+            15,
+            16
+          ],
+          "01": [
+            29,
+            13,
+            16
+          ],
+          "10": [
+            30,
+            14,
+            16
+          ],
+          "11": [
+            28,
+            12,
+            16
+          ]
+        },
+        "correct": 118,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 0
+      },
+      "wrong": {
+        "both": 0,
+        "cells": {
+          "00": [
+            1,
+            0,
+            16
+          ],
+          "01": [
+            3,
+            0,
+            16
+          ],
+          "10": [
+            2,
+            0,
+            16
+          ],
+          "11": [
+            4,
+            0,
+            16
+          ]
+        },
+        "correct": 10,
+        "invalid": 0,
+        "n": 128,
+        "pairs": 64,
+        "reverse": 54
+      }
+    },
+    "print_var_defined_check": {
+      "blank": {
+        "both": 0,
+        "cells": {
+          "0": [
+            16,
+            0,
+            16
+          ],
+          "1": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 32,
+        "invalid": 0,
+        "n": 64,
+        "pairs": 32,
+        "reverse": 0
+      },
+      "native": {
+        "both": 18,
+        "cells": {
+          "0": [
+            24,
+            8,
+            16
+          ],
+          "1": [
+            26,
+            10,
+            16
+          ]
+        },
+        "correct": 50,
+        "invalid": 0,
+        "n": 64,
+        "pairs": 32,
+        "reverse": 0
+      },
+      "raw": {
+        "both": 0,
+        "cells": {
+          "0": [
+            16,
+            0,
+            16
+          ],
+          "1": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 32,
+        "invalid": 0,
+        "n": 64,
+        "pairs": 32,
+        "reverse": 0
+      },
+      "visible": {
+        "both": 24,
+        "cells": {
+          "0": [
+            30,
+            14,
+            16
+          ],
+          "1": [
+            26,
+            10,
+            16
+          ]
+        },
+        "correct": 56,
+        "invalid": 0,
+        "n": 64,
+        "pairs": 32,
+        "reverse": 0
+      },
+      "writer": {
+        "both": 0,
+        "cells": {
+          "0": [
+            16,
+            0,
+            16
+          ],
+          "1": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 32,
+        "invalid": 0,
+        "n": 64,
+        "pairs": 32,
+        "reverse": 0
+      },
+      "wrong": {
+        "both": 0,
+        "cells": {
+          "0": [
+            16,
+            0,
+            16
+          ],
+          "1": [
+            16,
+            0,
+            16
+          ]
+        },
+        "correct": 32,
+        "invalid": 0,
+        "n": 64,
+        "pairs": 32,
+        "reverse": 0
+      }
+    },
+    "same_suffix_2tok": {
+      "blank_1slot": {
+        "both": 0,
+        "cells": {
+          "00": [
+            8,
+            0,
+            32
+          ],
+          "01": [
+            22,
+            0,
+            32
+          ],
+          "10": [
+            9,
+            0,
+            32
+          ],
+          "11": [
+            26,
+            0,
+            32
+          ]
+        },
+        "correct": 65,
+        "invalid": 126,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "blank_2slot": {
+        "both": 0,
+        "cells": {
+          "00": [
+            1,
+            0,
+            32
+          ],
+          "01": [
+            22,
+            0,
+            32
+          ],
+          "10": [
+            3,
+            0,
+            32
+          ],
+          "11": [
+            25,
+            0,
+            32
+          ]
+        },
+        "correct": 51,
+        "invalid": 154,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "native_1slot": {
+        "both": 128,
+        "cells": {
+          "00": [
+            64,
+            32,
+            32
+          ],
+          "01": [
+            64,
+            32,
+            32
+          ],
+          "10": [
+            64,
+            32,
+            32
+          ],
+          "11": [
+            64,
+            32,
+            32
+          ]
+        },
+        "correct": 256,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "native_2slot": {
+        "both": 128,
+        "cells": {
+          "00": [
+            64,
+            32,
+            32
+          ],
+          "01": [
+            64,
+            32,
+            32
+          ],
+          "10": [
+            64,
+            32,
+            32
+          ],
+          "11": [
+            64,
+            32,
+            32
+          ]
+        },
+        "correct": 256,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "raw_1slot": {
+        "both": 0,
+        "cells": {
+          "00": [
+            30,
+            0,
+            32
+          ],
+          "01": [
+            31,
+            0,
+            32
+          ],
+          "10": [
+            30,
+            0,
+            32
+          ],
+          "11": [
+            31,
+            0,
+            32
+          ]
+        },
+        "correct": 122,
+        "invalid": 12,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "raw_2slot": {
+        "both": 12,
+        "cells": {
+          "00": [
+            33,
+            3,
+            32
+          ],
+          "01": [
+            35,
+            3,
+            32
+          ],
+          "10": [
+            36,
+            4,
+            32
+          ],
+          "11": [
+            32,
+            2,
+            32
+          ]
+        },
+        "correct": 136,
+        "invalid": 5,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 2
+      },
+      "visible": {
+        "both": 128,
+        "cells": {
+          "00": [
+            64,
+            32,
+            32
+          ],
+          "01": [
+            64,
+            32,
+            32
+          ],
+          "10": [
+            64,
+            32,
+            32
+          ],
+          "11": [
+            64,
+            32,
+            32
+          ]
+        },
+        "correct": 256,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "writer_1slot": {
+        "both": 101,
+        "cells": {
+          "00": [
+            57,
+            25,
+            32
+          ],
+          "01": [
+            59,
+            27,
+            32
+          ],
+          "10": [
+            58,
+            26,
+            32
+          ],
+          "11": [
+            55,
+            23,
+            32
+          ]
+        },
+        "correct": 229,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "writer_2slot": {
+        "both": 128,
+        "cells": {
+          "00": [
+            64,
+            32,
+            32
+          ],
+          "01": [
+            64,
+            32,
+            32
+          ],
+          "10": [
+            64,
+            32,
+            32
+          ],
+          "11": [
+            64,
+            32,
+            32
+          ]
+        },
+        "correct": 256,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "writer_suffix_only_1slot": {
+        "both": 0,
+        "cells": {
+          "00": [
+            32,
+            0,
+            32
+          ],
+          "01": [
+            32,
+            0,
+            32
+          ],
+          "10": [
+            32,
+            0,
+            32
+          ],
+          "11": [
+            32,
+            0,
+            32
+          ]
+        },
+        "correct": 128,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "wrong_1slot": {
+        "both": 0,
+        "cells": {
+          "00": [
+            7,
+            0,
+            32
+          ],
+          "01": [
+            5,
+            0,
+            32
+          ],
+          "10": [
+            6,
+            0,
+            32
+          ],
+          "11": [
+            9,
+            0,
+            32
+          ]
+        },
+        "correct": 27,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 101
+      },
+      "wrong_2slot": {
+        "both": 0,
+        "cells": {
+          "00": [
+            0,
+            0,
+            32
+          ],
+          "01": [
+            0,
+            0,
+            32
+          ],
+          "10": [
+            0,
+            0,
+            32
+          ],
+          "11": [
+            0,
+            0,
+            32
+          ]
+        },
+        "correct": 0,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 128
+      }
+    },
+    "two_step_latent_chain": {
+      "blank_stage2": {
+        "both": 0,
+        "cells": {
+          "00": [
+            0,
+            0,
+            32
+          ],
+          "01": [
+            0,
+            0,
+            32
+          ],
+          "10": [
+            0,
+            0,
+            32
+          ],
+          "11": [
+            0,
+            0,
+            32
+          ]
+        },
+        "correct": 0,
+        "invalid": 256,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "hard_latent_chain": {
+        "both": 0,
+        "cells": {
+          "00": [
+            31,
+            0,
+            32
+          ],
+          "01": [
+            31,
+            0,
+            32
+          ],
+          "10": [
+            32,
+            0,
+            32
+          ],
+          "11": [
+            32,
+            0,
+            32
+          ]
+        },
+        "correct": 126,
+        "invalid": 2,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "oracle_visible": {
+        "both": 128,
+        "cells": {
+          "00": [
+            64,
+            32,
+            32
+          ],
+          "01": [
+            64,
+            32,
+            32
+          ],
+          "10": [
+            64,
+            32,
+            32
+          ],
+          "11": [
+            64,
+            32,
+            32
+          ]
+        },
+        "correct": 256,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "oracle_writer_stage2": {
+        "both": 0,
+        "cells": {
+          "00": [
+            32,
+            0,
+            32
+          ],
+          "01": [
+            32,
+            0,
+            32
+          ],
+          "10": [
+            32,
+            0,
+            32
+          ],
+          "11": [
+            32,
+            0,
+            32
+          ]
+        },
+        "correct": 128,
+        "invalid": 0,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "soft_latent_chain": {
+        "both": 0,
+        "cells": {
+          "00": [
+            32,
+            0,
+            32
+          ],
+          "01": [
+            31,
+            0,
+            32
+          ],
+          "10": [
+            32,
+            0,
+            32
+          ],
+          "11": [
+            32,
+            0,
+            32
+          ]
+        },
+        "correct": 127,
+        "invalid": 1,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "step1_lookup": {
+        "both": 126,
+        "cells": {
+          "00": [
+            63,
+            31,
+            32
+          ],
+          "01": [
+            63,
+            31,
+            32
+          ],
+          "10": [
+            64,
+            32,
+            32
+          ],
+          "11": [
+            64,
+            32,
+            32
+          ]
+        },
+        "correct": 254,
+        "invalid": 2,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      },
+      "wrong_soft_chain": {
+        "both": 0,
+        "cells": {
+          "00": [
+            32,
+            0,
+            32
+          ],
+          "01": [
+            32,
+            0,
+            32
+          ],
+          "10": [
+            32,
+            0,
+            32
+          ],
+          "11": [
+            32,
+            0,
+            32
+          ]
+        },
+        "correct": 128,
+        "invalid": 1,
+        "n": 256,
+        "pairs": 128,
+        "reverse": 0
+      }
+    }
+  }
+}
