@@ -218,3 +218,13 @@ Review: the block-0 two-token oracle passed but had access to the visible list. 
 - `e2d61c0a2271b427c3af074f37081ff74c399468` · pt10 portable_two **dev_visible_gate** (dev only) visible/blank/joint/late/native/single full 7/0/8/4/7/9 of 10, exact 37/0/38/32/37/39 of 40, both 17/0/18/13/17/19 of 20; swapped reverse sets 8/4/7/9 of 10 (joint/late/native/single).
 - `e43a53d8c60e21349029dee7a938d7f56f346afc` · ph10 portable_three **pass** (test) visible/blank/joint/late/native/single full 30/0/29/12/30/30 of 32, exact 126/0/125/101/126/126 of 128, both 62/0/61/38/62/62 of 64; swapped reverse sets 29/12/30/30 of 32 (joint/late/native/single).
 - `e44f13fe3efcc00208506da4c3d99f400a977955` · pf10 portable_four **pass** (test) visible/blank/joint/late/native/single full 31/0/31/4/31/30 of 32, exact 127/0/127/85/127/126 of 128, both 63/0/63/28/63/62 of 64; swapped reverse sets 31/4/31/30 of 32 (joint/late/native/single).
+
+### Cycle 10 — hostile review and scope
+
+`overnight/portable_audit.py --check` replays the dev selection, both verdicts, strict free-run prefixes, paired table outcomes, swaps, route and every parity record. All 15,772 panel IDs through this point are distinct. No cache. No new weights. No failed run was promoted.
+
+* Two: visible lost one on the first token and two on the second, all outside the table, affecting three separate dev sets. No held-out data scored; this is not evidence that short spans are harder.
+* Three: the joint donor passed by the narrowest possible full-set margin (29/32); it lost one set relative to native/text. Its three first errors were outside the table. Four: same 31/32 full sets as native and text, but the joint miss was a tie at token three. Identical accuracy is not identical logits: at each width joint matched text on 127/128 decision sequences, zero complete score traces.
+* Swapping alone exchanged the outputs, not an independent replication; blank began with the placeholder throughout. Joint beat late on 17 and 27 paired sets, losing none. Late lost 18 and 12 sequences specifically at the second step. This is consistent with the early site allowing downstream processing of a contiguous sequence, not evidence for a particular circuit. Donor-internal sequence context is not established as necessary: joint vs single lost one set on three and won one on four. Width, vocabulary sample and selected prompt can co-vary; the previous text failures still count. No inference of a speedup, compression or a learned writer for spans.
+
+**Synthesis.** We can supply multiple hidden values and copy selected short spans under a narrow prefix. That does not show that model outputs, rather than supplied values, can reliably drive later calls. Test that distinction directly.
