@@ -34,7 +34,7 @@ Training used 3,072 1-token + 3,072 2-token English words (128 val each) predict
 
 - **Completion format:** The passing visible lookup used matching-line completion with an assistant prefix (`- <key>:` / `- item:`), because two earlier natural-language diverse-word layouts failed their 90% per-cell visible gates (`66/128` & `72/128`; `88/128` & `103/128`) and were correctly gated out with zero fitting.
 - **Uncached 1-step BF16 SDPA:** Cached multi-token generation and multi-word structured facts (>2 tokens) remain open next steps.
-- Checkpoint provenance: `slot.pt` SHA-256 `c9b0634dc395a622027a29aaa76ee237ee6feadafcfa4643614180a097577086` (589,920 learned parameters; architecture and training routine in [`internals/slot_writer.py`](../../internals/slot_writer.py)).
+- **Checkpoint bundled (needs a refit for new setups):** Exported tensor-only checkpoint lives at [`internals/weights/native_slot_writer.safetensors`](../../internals/weights/native_slot_writer.safetensors) (converted from `slot.pt`, source SHA-256 `c9b0634dc395a622027a29aaa76ee237ee6feadafcfa4643614180a097577086`, 589,920 learned parameters + calibration buffers; loader `load_slot_writer()` in [`internals/checkpoints.py`](../../internals/checkpoints.py)). Because its ridge-calibrated affine skip and MLP target the exact block-2 residual space of `LFM3-1.7B` revision `f72dfe953f534820b0cbbbff63b003fd2d43ced5` on 1–2 token words, **it needs a refit** (`fit_slot_writer` in [`internals/slot_writer.py`](../../internals/slot_writer.py), ~2 seconds on GPU) for any other backbone revision, target layer, or multi-word/domain vocabulary.
 
 ## Replay offline
 

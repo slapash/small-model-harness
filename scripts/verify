@@ -30,7 +30,7 @@ def run(folder, *args):
 
 
 def check_weights(seen):
-    """Validate all six safetensors artifacts without importing Torch."""
+    """Validate all seven safetensors artifacts without importing Torch."""
     root = 'internals/weights'
     index = f'{root}/manifest.json'
     assert index in seen, 'Missing weight manifest digest'
@@ -39,6 +39,7 @@ def check_weights(seen):
         'rank16_fact_encoder',
         'e3r_writer',
         'r1_reader',
+        'native_slot_writer',
         'receiver_text17',
         'receiver_mixed17',
         'receiver_mixed41',
@@ -56,16 +57,17 @@ def check_weights(seen):
         assert {k: v['shape'] for k, v in header.items()} == entry['tensors'], path
         want_dtype = entry.get('dtype', 'F32')
         elem_bytes = DTYPE_BYTES[want_dtype]
+        buffers = {'q_mean', 'c_mean'} | set(entry.get('buffers', ()))
         cursor = params = 0
         for key, tensor in sorted(header.items(), key=lambda item: item[1]['data_offsets']):
             count = math.prod(tensor['shape'])
             assert tensor['dtype'] == want_dtype and count > 0, (path, key, tensor['dtype'])
             assert tensor['data_offsets'] == [cursor, cursor + elem_bytes * count], path
             cursor += elem_bytes * count
-            if key not in {'q_mean', 'c_mean'}:
+            if key not in buffers:
                 params += count
         assert params == entry['parameters'] and cursor + 8 + length == len(data), path
-    print('PASS 6 checkpoints (3 F32 heads + 3 BF16 receiver LoRAs): shapes, dtypes and byte ranges')
+    print('PASS 7 checkpoints (4 F32 heads/writers + 3 BF16 receiver LoRAs): shapes, dtypes and byte ranges')
 
 
 def check_arithmetic_followups():

@@ -7,7 +7,7 @@ import torch
 from transformers import Lfm3Config, Lfm3ForCausalLM
 
 from . import kv_native as native
-from .checkpoints import load_encoder, load_reader, load_receiver_lora, load_writer
+from .checkpoints import load_encoder, load_reader, load_receiver_lora, load_slot_writer, load_writer
 from .slot_patch import capture_slot, nearest_signature, swap_slot, write_slot
 from .slot_writer import NativeSlotWriter, expand_slot, fit_slot_writer, insert_span, nearest_l2, vocab_cosine
 from .decode import generate_with_taps
@@ -325,3 +325,7 @@ class InternalsTest(unittest.TestCase):
         vid, vgap = vocab_cosine(torch.tensor([[1.0, 0.0]]), torch.tensor([[1.0, 0.0], [0.0, 1.0]]))
         self.assertEqual(vid.tolist(), [0])
         self.assertGreater(vgap.item(), 0.0)
+        loaded = load_slot_writer()
+        y_loaded = loaded(torch.randn(2, 2, 2048))
+        self.assertEqual(tuple(y_loaded.shape), (2, 2, 2048))
+        self.assertTrue(torch.isfinite(y_loaded).all())

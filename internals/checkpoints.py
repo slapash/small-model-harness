@@ -10,6 +10,7 @@ from safetensors.torch import load
 from .gated_kv import Writer
 from .reader import Reader
 from .residual import Rank16FactEncoder
+from .slot_writer import NativeSlotWriter
 
 WEIGHTS = Path(__file__).parent / "weights"
 
@@ -44,6 +45,11 @@ def load_encoder(device="cpu"):
 
 def load_writer(device="cpu"):
     return _restore("e3r_writer", Writer(2048, 128, 6, 4, 4, 128), device)
+
+
+def load_slot_writer(device="cpu"):
+    """Load the 590K open-vocab native-slot writer (calibrated for LFM3-1.7B rev f72dfe95; needs refit for other backbones/layers)."""
+    return _restore("native_slot_writer", NativeSlotWriter(hidden_size=2048, width=96), device)
 
 
 def load_receiver_lora(name, device="cpu"):

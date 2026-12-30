@@ -1953,5 +1953,63 @@
         8
       ]
     }
+  },
+  "native_slot_writer": {
+    "source": "slot.pt",
+    "source_sha256": "c9b0634dc395a622027a29aaa76ee237ee6feadafcfa4643614180a097577086",
+    "sha256": "a038a79e8d55178f5d69f3375494259d455c7cac7c16d26b99ee558f9a385367",
+    "dtype": "F32",
+    "parameters": 589920,
+    "buffers": [
+      "gain",
+      "lag",
+      "mu",
+      "prev",
+      "s",
+      "scale",
+      "target"
+    ],
+    "needs_refit": true,
+    "tensors": {
+      "gain": [
+        2,
+        2048
+      ],
+      "lag": [
+        2,
+        2048
+      ],
+      "mu": [
+        2,
+        2048
+      ],
+      "net.0.bias": [
+        96
+      ],
+      "net.0.weight": [
+        96,
+        4096
+      ],
+      "net.2.weight": [
+        2048,
+        96
+      ],
+      "prev": [
+        2,
+        2048
+      ],
+      "s": [
+        2,
+        1
+      ],
+      "scale": [
+        2,
+        1
+      ],
+      "target": [
+        2,
+        2048
+      ]
+    }
   }
 }

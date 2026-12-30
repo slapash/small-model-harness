@@ -6,7 +6,7 @@ This repository consolidates our research into **four clear top-level buckets** 
 
 - **[`working/`](working/README.md)** — Verified positive mechanisms and baselines (open-vocabulary native-slot writer, native-slot lookup circuit, deterministic dispatch/tool rules, cap-triggered WTQ fallback, ordinary ARC LoRA, fixed-length KV prefill causality).
 - **[`fails/`](fails/README.md)** — Preserved failures, negative results, and methodological traps (E3R open-vocab collapse & 2-way probe illusion, unvalidated `slot_trace` prompts, DORY-2 loop LoRA on ARC, B2 span-reader regression, cached KV parity & B4 encoder, saturated `w2` surgery & Fieldkit transfer, blind arithmetic review).
-- **[`internals/`](internals/README.md)** — Optional PyTorch package (`taps`, `probe`, `reader`, `kv_native`, `gated_kv`, `residual`, `slot_patch`, `slot_writer`) plus **6 verified auxiliary checkpoints** ([manifest](internals/weights/manifest.json)).
+- **[`internals/`](internals/README.md)** — Optional PyTorch package (`taps`, `probe`, `reader`, `kv_native`, `gated_kv`, `residual`, `slot_patch`, `slot_writer`) plus **7 verified auxiliary checkpoints** ([manifest](internals/weights/manifest.json)).
 - **[`history/`](history/README.md)** — Chronological archive of earlier graph, probe, Switchboard, and receipt studies.
 
 ## Research Guide: What Works vs. What Failed
@@ -58,6 +58,6 @@ If you want to push this work forward, the highest-leverage open problems are:
 
 ## Repository Policy & Provenance
 
-- Contains selected code, synthetic examples, compact sanitized evidence, and six auxiliary `.safetensors` checkpoints (`r1_reader`, `e3r_writer`, `rank16_fact_encoder`, `receiver_text17`, `receiver_mixed17`, `receiver_mixed41`).
+- Contains selected code, synthetic examples, compact sanitized evidence, and seven auxiliary `.safetensors` checkpoints (`r1_reader`, `e3r_writer`, `rank16_fact_encoder`, `native_slot_writer` — **needs a refit** for other backbones/layers/domains — plus `receiver_text17`, `receiver_mixed17`, `receiver_mixed41`).
 - **No conversation logs, base-model weights, or third-party benchmark corpora** (e.g., WikiTableQuestions or ARC text) are redistributed.
 - [MIT](LICENSE) covers original code and documentation; referenced external models and datasets retain their own licenses.
