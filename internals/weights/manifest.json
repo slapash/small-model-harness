@@ -2011,5 +2011,63 @@
         2048
       ]
     }
+  },
+  "universal_slot_writer_b2": {
+    "source": "universal_slot_writer_b2.safetensors",
+    "source_sha256": "10c77d23929e9763f606eb404113842f00ff6c195a02034087c8f610ea005f66",
+    "sha256": "10c77d23929e9763f606eb404113842f00ff6c195a02034087c8f610ea005f66",
+    "dtype": "F32",
+    "parameters": 589920,
+    "buffers": [
+      "gain",
+      "lag",
+      "mu",
+      "prev",
+      "s",
+      "scale",
+      "target"
+    ],
+    "needs_refit": true,
+    "tensors": {
+      "gain": [
+        2,
+        2048
+      ],
+      "lag": [
+        2,
+        2048
+      ],
+      "mu": [
+        2,
+        2048
+      ],
+      "net.0.bias": [
+        96
+      ],
+      "net.0.weight": [
+        96,
+        4096
+      ],
+      "net.2.weight": [
+        2048,
+        96
+      ],
+      "prev": [
+        2,
+        2048
+      ],
+      "s": [
+        2,
+        1
+      ],
+      "scale": [
+        2,
+        1
+      ],
+      "target": [
+        2,
+        2048
+      ]
+    }
   }
 }

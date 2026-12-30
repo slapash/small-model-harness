@@ -13,6 +13,7 @@ __pycache__/
 !/internals/weights/e3r_writer.safetensors
 !/internals/weights/r1_reader.safetensors
 !/internals/weights/native_slot_writer.safetensors
+!/internals/weights/universal_slot_writer_b2.safetensors
 !/internals/weights/receiver_text17.safetensors
 !/internals/weights/receiver_mixed17.safetensors
 !/internals/weights/receiver_mixed41.safetensors

@@ -40,6 +40,7 @@ def check_weights(seen):
         'e3r_writer',
         'r1_reader',
         'native_slot_writer',
+        'universal_slot_writer_b2',
         'receiver_text17',
         'receiver_mixed17',
         'receiver_mixed41',
@@ -67,7 +68,7 @@ def check_weights(seen):
             if key not in buffers:
                 params += count
         assert params == entry['parameters'] and cursor + 8 + length == len(data), path
-    print('PASS 7 checkpoints (4 F32 heads/writers + 3 BF16 receiver LoRAs): shapes, dtypes and byte ranges')
+    print('PASS 8 checkpoints (5 F32 heads/writers + 3 BF16 receiver LoRAs): shapes, dtypes and byte ranges')
 
 
 def check_arithmetic_followups():

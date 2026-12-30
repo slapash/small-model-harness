@@ -59,6 +59,20 @@ def replay():
     pv = edge["print_var_defined_check"]
     assert pv["visible"]["both"] == 24 and pv["native"]["both"] == 18 and pv["writer"]["both"] == 0
 
+    # Verify universal mixed-symbol writer fix run (block 0 & block 2, ' A'/' B'/' X'/' Y' held out)
+    uf = json.loads((ROOT / "universal_fix_report.json").read_text(encoding="utf-8"))["tests"]
+    uch = uf["two_step_latent_chain"]
+    assert uch["block0"]["oracle_writer_stage2"]["both"] == 128
+    assert uch["block0"]["soft_latent_chain"]["both"] == 127 and uch["block0"]["wrong_soft_chain"]["reverse"] == 127
+    assert uch["block2"]["hard_latent_chain"]["both"] == 128 and uch["block2"]["soft_latent_chain"]["both"] == 125
+    ucode = uf["code_print_var"]
+    assert ucode["selected_form"] == "defined_list_print" and ucode["visible"]["both"] == 31
+    assert ucode["writer_b2"]["both"] == 29 and ucode["wrong_b2"]["reverse"] == 29
+    assert ucode["writer_b0"]["both"] == 28 and ucode["wrong_b0"]["reverse"] == 28
+    assert uf["check2_nl_nonregression"]["writer_b2"]["both"] == 54
+    assert uf["same_suffix_2tok_nonregression"]["writer_1slot_b2"]["both"] == 101
+    assert uf["same_suffix_2tok_nonregression"]["writer_2slot_b2"]["both"] == 128
+
     return {
         "check_2_fresh_pairs_of_64": b["check_2_fresh"]["both"],
         "stage2_16_dev_of_8": bc["stage2_16_dev"]["correct"],
@@ -87,6 +101,16 @@ def replay():
         "edge_cached_echo_and_tok_matches": [cm["writer_echo_hits"], cm["writer_total_token_matches"], cm["visible_total_token_matches"]],
         "edge_chain_oracle_writer_stage2": ch["oracle_writer_stage2"]["both"],
         "edge_print_var_vis_nat_wr_of_32": [pv["visible"]["both"], pv["native"]["both"], pv["writer"]["both"]],
+        "universal_chain_b0_soft_and_b2_hard_soft": [
+            uch["block0"]["soft_latent_chain"]["both"],
+            uch["block2"]["hard_latent_chain"]["both"],
+            uch["block2"]["soft_latent_chain"]["both"],
+        ],
+        "universal_code_print_vis_b0_b2_of_32": [
+            ucode["visible"]["both"],
+            ucode["writer_b0"]["both"],
+            ucode["writer_b2"]["both"],
+        ],
     }
 
 

@@ -41,7 +41,23 @@ Tested the **exact same frozen 590K checkpoint** (zero retraining, zero receiver
 | **Unseen NL `check-2` Yes/No** (no assistant prefill, 64 pairs) | 63/64 | 61/64 | 0 / 2 (`affine = 0`) | **54/64** | 54/64 | **Pass** — transfers outside completion format |
 | **Cached multi-token free generation** (8 unseen words × 12 steps) | **8/8** echo (`94/96` cache match) | — | **0/8** blank | **8/8** echo (**`95/96`** cache match) | — | **Pass** — stock-equivalent hybrid cache parity (`max diff 0.516` vs stock `0.492`) |
 | **2-step latent chaining** (`lookup → stage2-16`, 128 pairs) | 128/128 (`step1 = 126/128`) | — | 0 | **0/128** (`oracle_writer_stage2 = 0`) | 0 | **Fail (OOD symbol gap)** — writer trained only on lowercase 4–11-char words, never `' A'`/`' B'` |
-| **Code `print( var )` defined check** (32 pairs) | 24/32 (75%) | 18/32 | 0 / 0 | **0/32** | 0 | **Fail (code-context shift)** — `print(` conv context differs from prose `"The object is "` prefix |
+| **Code `print( var )` defined check** (32 pairs) | 24/32 (75%) | 18/32 | 0 / 0 | **0/32** | 0 | **Fail (code-context shift)** — fixed below |
+
+## 5. Universal Mixed-Symbol Refit (`universal_fix_report.json` — Fixes Both Failures!)
+
+Refitting `NativeSlotWriter` (`589,920` params, ~2s on T4) on **6,703 mixed tokens** (lowercase words + 559 diverse capitals, digits, and short code identifiers, **strictly holding out `' A'`, `' B'`, `' X'`, `' Y'` and all 112 test words**) plus a gated `print( var )` prompt (`defined_list_print`, `16/16` dev → `31/32` held-out test visible) fixed **both** failures with zero regression:
+
+| Benchmark (strictly held-out words & `' A'`/`' B'`/`' X'`/`' Y'`) | Old lowercase writer | Universal **block 0** | Universal **block 2** (`universal_slot_writer_b2.safetensors`) | Visible ceiling |
+|---|---:|---:|---:|---:|
+| **2-step `hard` latent chaining** (`lookup → stage2`, 128 pairs) | 0/128 | 126/128 | **128/128 (100%)** | 128/128 |
+| **2-step `soft` continuous chaining** (`softmax(z1)@W_emb → writer`, 128 pairs) | 0/128 | **127/128 (99.2%)** | **125/128 (97.7%)** | 128/128 |
+| **Code `print( var )` defined check** (16 unseen var pairs = 32 pairs) | 0/32 | 28/32 (87.5%) | **29/32 (90.6%, 29/32 rev)** | 31/32 |
+| **Unseen NL `check-2` Yes/No** (no prefill, 64 pairs) | 54/64 | 52/64 | **54/64 (84.4%)** | 63/64 |
+| **Same-suffix 2-tok → 1 slot** (`worthless`/`hapless`, 128 pairs) | 101/128 | 70/128 | **101/128 (78.9%)** | 128/128 |
+| **Same-suffix 2-tok → 2 slots** (128 pairs) | 128/128 | **128/128** | **128/128 (100%)** | 128/128 |
+
+- **Mechanistic insight:** Block 2 dominates 2-token→1-slot compression (`101/128` vs block 0 `70/128`) because blocks 0–2 short-conv layers fuse prefix + suffix into the final token; absolute slot replacement outperforms neutral-relative `delta` at block 2 (`29/32` vs `0/32` on code linting; `125/128` vs `0/128` on soft chaining), whereas block 0 supports both absolute (`127/128`) and delta (`125/128`).
+- Bundled universal checkpoint: [`internals/weights/universal_slot_writer_b2.safetensors`](../../internals/weights/universal_slot_writer_b2.safetensors) (`load_universal_slot_writer()`, SHA-256 `10c77d23929e9763f606eb404113842f00ff6c195a02034087c8f610ea005f66`, **needs a refit** for other backbones/layers).
 
 ## Scope & Caveats
 

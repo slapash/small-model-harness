@@ -52,6 +52,11 @@ def load_slot_writer(device="cpu"):
     return _restore("native_slot_writer", NativeSlotWriter(hidden_size=2048, width=96), device)
 
 
+def load_universal_slot_writer(device="cpu"):
+    """Load the 590K mixed-symbol universal block-2 slot writer (needs refit for other backbones/layers)."""
+    return _restore("universal_slot_writer_b2", NativeSlotWriter(hidden_size=2048, width=96), device)
+
+
 def load_receiver_lora(name, device="cpu"):
     """Load one of the rank-8 FFN receiver LoRA state dicts (BF16 tensors)."""
     if name not in {"receiver_text17", "receiver_mixed17", "receiver_mixed41"}:

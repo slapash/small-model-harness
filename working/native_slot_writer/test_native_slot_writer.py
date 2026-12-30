@@ -20,6 +20,8 @@ class NativeSlotWriterTests(unittest.TestCase):
         self.assertEqual(out["edge_cached_echo_and_tok_matches"], [8, 95, 94])
         self.assertEqual(out["edge_chain_oracle_writer_stage2"], 0)
         self.assertEqual(out["edge_print_var_vis_nat_wr_of_32"], [24, 18, 0])
+        self.assertEqual(out["universal_chain_b0_soft_and_b2_hard_soft"], [127, 128, 125])
+        self.assertEqual(out["universal_code_print_vis_b0_b2_of_32"], [31, 28, 29])
 
 
 if __name__ == "__main__":
