@@ -1,0 +1,563 @@
+{
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "rows": [
+    {
+      "kind": "sandbox",
+      "index": 45,
+      "n": 16,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.38
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 92,
+      "n": 16,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.417
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 147,
+      "n": 16,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.413
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 194,
+      "n": 16,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.444
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 249,
+      "n": 16,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 320,
+      "n": 16,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.507
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 377,
+      "n": 16,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.479
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 437,
+      "n": 16,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.556
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 613,
+      "n": 16,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      }
+    },
+    {
+      "kind": "sandbox",
+      "index": 670,
+      "n": 16,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.0
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_0",
+      "n": 1,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 5.49
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 3.558
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_1",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 2.53
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_2",
+      "n": 1,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 8.13
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 8.228
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_3",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.002
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.002
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 4.906
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_4",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 4.574
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_5",
+      "n": 1,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 5.749
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_6",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 4.181
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_7",
+      "n": 1,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 3.87
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_8",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 2.699
+      }
+    },
+    {
+      "kind": "simple",
+      "index": "simple_python_9",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "stock": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 2.818
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": "irrelevance_0",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 7.677
+      },
+      "stock": {
+        "solved": false,
+        "invalid": false,
+        "abstained": false,
+        "s": 3.433
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": "irrelevance_1",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.342
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 7.588
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": "irrelevance_2",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.322
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 7.71
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": "irrelevance_3",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.338
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 7.818
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": "irrelevance_4",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 7.689
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": "irrelevance_5",
+      "n": 1,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.503
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 7.696
+      }
+    }
+  ]
+}

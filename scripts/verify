@@ -272,6 +272,8 @@ def main():
     check_consolidated_working_and_fails()
     if args.full:
         run('.', '-m', 'unittest', 'lfm_runtime.test_runtime', 'lfm_runtime.test_replay', 'lfm_runtime.test_ledger', 'lfm_runtime.personal.test_personal')
+        run('.', '-m', 'unittest', 'discover', '-s', 'lfm_runtime/agency', '-t', '.')
+        run('.', '-m', 'lfm_runtime.agency.audit')
         print(run('.', '-m', 'lfm_runtime.replay'))
         print(run('.', '-m', 'lfm_runtime.ledger_replay'))
         run('working/tools_dev', 'check.py')

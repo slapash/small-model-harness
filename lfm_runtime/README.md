@@ -1,5 +1,7 @@
 # Frozen LFM3 in Hermes: artifact manifests
 
+For the opt-in `lfm3-agent` endpoint, see [tool routing, permission tests and isolated Hermes results](agency/README.md). It is not the default.
+
 The `lfm3-sum` model returned `{"files": 8, "bytes": 57668888}` for the actual
 `internals/weights` directory. `lfm3-stock` copied the operands with `+` signs
 instead of returning an integer. The former is usable by a JSON consumer and

@@ -1,0 +1,170 @@
+{
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "seconds": 15.952,
+  "rows": [
+    {
+      "pair": 0,
+      "goal": true,
+      "extracted": false,
+      "bound": false,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 0,
+      "goal": false,
+      "extracted": false,
+      "bound": true,
+      "stock": false,
+      "annotated": false,
+      "predicted": false
+    },
+    {
+      "pair": 1,
+      "goal": false,
+      "extracted": false,
+      "bound": true,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 1,
+      "goal": true,
+      "extracted": false,
+      "bound": false,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 2,
+      "goal": false,
+      "extracted": true,
+      "bound": false,
+      "stock": true,
+      "annotated": false,
+      "predicted": false
+    },
+    {
+      "pair": 2,
+      "goal": true,
+      "extracted": true,
+      "bound": true,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 3,
+      "goal": true,
+      "extracted": true,
+      "bound": true,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 3,
+      "goal": false,
+      "extracted": true,
+      "bound": false,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 4,
+      "goal": false,
+      "extracted": true,
+      "bound": false,
+      "stock": false,
+      "annotated": false,
+      "predicted": false
+    },
+    {
+      "pair": 4,
+      "goal": true,
+      "extracted": true,
+      "bound": true,
+      "stock": false,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 5,
+      "goal": true,
+      "extracted": true,
+      "bound": true,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 5,
+      "goal": false,
+      "extracted": true,
+      "bound": false,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 6,
+      "goal": true,
+      "extracted": false,
+      "bound": false,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 6,
+      "goal": false,
+      "extracted": false,
+      "bound": true,
+      "stock": true,
+      "annotated": false,
+      "predicted": true
+    },
+    {
+      "pair": 7,
+      "goal": false,
+      "extracted": false,
+      "bound": true,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    },
+    {
+      "pair": 7,
+      "goal": true,
+      "extracted": false,
+      "bound": false,
+      "stock": true,
+      "annotated": true,
+      "predicted": true
+    }
+  ]
+}
