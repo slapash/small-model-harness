@@ -193,7 +193,15 @@ def main():
     with HTTPServer(("127.0.0.1", args.port), Handler) as server:
         server.evaluate = args.evaluate
         server.trials = {}
-        server.models = ["lfm3-stock", "lfm3-sum", "lfm3-ledger"]
+        server.models = [
+            "lfm3-stock",
+            "lfm3-sum",
+            "lfm3-ledger",
+            "lfm3-decision-base",
+            "lfm3-decision-guarded",
+            "lfm3-decision-visible",
+            "lfm3-decision-internal",
+        ]
         if args.evaluate:
             server.models.extend(
                 [

@@ -197,6 +197,10 @@ class Engine:
         trace["raw_ids"] = digest(ids)
         if len(ids) > CONTEXT - 64:
             raise ValueError("context overflow")
+        if arm.startswith("decision-"):
+            if tools or len(messages) != 1 or messages[0]["role"] != "user":
+                raise ValueError("one typed request required")
+            return self.decision_input(messages[0]["content"], ids, arm, trace)
         if arm == "stock" or not eligible(messages):
             return ids, {"input_ids": torch.tensor([ids])}, nullcontext()
         body = messages[-1]["content"]
@@ -331,6 +335,52 @@ class Engine:
             raise ValueError("unknown ledger intervention")
         return hidden, inputs, self.write_hook(slots, value, trace)
 
+    def decision_input(self, text, ids, arm, trace):
+        from .decision import corrupt, evidence, frame, operators
+
+        def encode(t):
+            return self.tok.encode(t, add_special_tokens=False)
+
+        x = evidence(text)
+        trace["initials"] = sorted({encode(op)[0] for op in operators(text)})
+        if len(trace["initials"]) != 5:
+            raise ValueError("ambiguous initial tokens")
+        hook = nullcontext()
+        if arm in ("decision-base", "decision-guarded"):
+            return ids, {"input_ids": torch.tensor([ids])}, hook
+        label, n = frame(x)
+        suffix = "\n" + label + str(n)
+        s, full, offsets = self.template(
+            [{"role": "user", "content": text + suffix}], []
+        )
+        stop_char = s.rindex(suffix) + len(suffix)
+        start_char = stop_char - len(str(n))
+        slots = [
+            i for i, (a, b) in enumerate(offsets) if start_char <= a < b <= stop_char
+        ]
+        fact = encode(str(n))
+        if not slots or [full[i] for i in slots] != fact or slots[0] < 8:
+            raise ValueError("unaligned count")
+        trace.update(positions=slots, site=0, slots=len(slots), fact_ids=digest(fact))
+        ids = full.copy()
+        if arm != "decision-visible":
+            for i in slots:
+                ids[i] = BLANK
+        if arm == "decision-native":
+            hook = self.write_hook(slots, self.donor(full, slots), trace)
+        elif arm in ("decision-wrong", "decision-internal"):
+            context = [BOS] + full[slots[0] - 7 : slots[0]]
+            value = self.donor(context + fact, slice(8, None))
+            if arm == "decision-wrong":
+                other = encode(str(corrupt(n)))
+                if fact[:-1] != other[:-1] or other[-1] == fact[-1]:
+                    raise ValueError("misaligned swap")
+                value[:, -1] = self.donor(context + other, slice(-1, None))[:, 0]
+            hook = self.write_hook(slots, value, trace)
+        elif arm not in ("decision-blank", "decision-visible"):
+            raise ValueError("unknown mode")
+        return ids, {"input_ids": torch.tensor([ids])}, hook
+
     def write_hook(self, slots, value, trace):
         def write(x):
             y = x.clone()
@@ -357,6 +407,29 @@ class Engine:
         with hook:
             out = self.model(**inputs, use_cache=True, logits_to_keep=1)
         first = time.monotonic()
+        if arm == "decision-guarded":
+            from .decision import bind, choices, contract
+
+            text = messages[0]["content"]
+            ops, x = contract(text)
+            indices = [self.tok.encode(op, add_special_tokens=False)[0] for op in ops]
+            logits = out.logits[0, -1, indices].float()
+            allowed = choices(x)
+            pick = allowed[logits[list(allowed)].argmax().item()]
+            raw = bind(text, pick)
+            tokens = self.tok.encode(raw, add_special_tokens=False)
+            if len(tokens) > limit:
+                raise ValueError("compiled call exceeds budget")
+            trace.update(
+                compiled=True,
+                proposal=pick,
+                completion=len(tokens),
+                eos=True,
+                prefill_s=round(first - start, 4),
+                decode_s=round(time.monotonic() - first, 4),
+                generated=digest(tokens),
+            )
+            return raw, trace
         tokens = []
         for i in range(limit):
             if i:
@@ -366,7 +439,12 @@ class Engine:
                     use_cache=True,
                     logits_to_keep=1,
                 )
-            tokens.append(out.logits[0, -1].argmax().item())
+            logits = out.logits[0, -1]
+            if not i and arm.startswith("decision-"):
+                allowed = trace["initials"]
+                tokens.append(allowed[logits[allowed].argmax().item()])
+            else:
+                tokens.append(logits.argmax().item())
             if tokens[-1] == EOS:
                 break
         stopped = tokens[-1] == EOS

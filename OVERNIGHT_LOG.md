@@ -343,3 +343,13 @@ Same frozen revision, greedy CPU BF16 SDPA and preflight. Isolated read-only Her
 - R4: both old manifest miscounts corrected, with count-only reversals. R5: inclusive under/over/equal exact; strict equality stopped at invalid visible output. Repeated tool calls are failures, not completed blank controls.
 - R6 design frozen at `ff0edb7`; 42 records across six tasks on five directories. Ledger, literal and native 6/6; sum 4/6 (two miscounts); stock 0/6 (four tool repeats, one invalid answer, one numerical error). Both one-byte decisions correct and reversible; sum also solved both. Swaps 5/6; full controls 2/6; strict numeric win 1/6. No advantage over text established.
 - Non-evaluation smoke reproduced the paired decisions. Replay with `python3 -B -m lfm_runtime.ledger_replay`; see `lfm_runtime/LEDGER.md` for the full denominator and limitations. No promotion of strict policy or live profile changes.
+
+## A–D · Real local decisions before adaptation (active)
+
+A: Mine only verified, sanitized session work units from both local stores. Seal later disjoint projects, check references, measure stock on development.
+B: One Engine, explicit guarded modes, conventional text vs internal evidence, no evaluator fields. Require visible/blank/wrong/native controls, no-op preflight and matched comparisons.
+C: Choose a repair from dev failures only; compete with deterministic checks. Freeze before testing.
+D: Separate behavioral LoRA only if verified residual failures. No automatic promotion; check unfamiliar schemas and safety. No cloud, no destructive command replay, no profile or main changes.
+Scope: lfm_runtime, verify, reports. Raw/private records outside Git; local bounded CPU. Gate: scripts/verify --full plus fresh isolated runtime smoke.
+
+Development: 1/18 stock, 4/18 constrained, 5/18 visible, 9/18 guarded with 9 abstentions. Deterministic binding alone 18/18: there is no system residual on these examples. Run only a diagnostic rank-two residual adapter on the frozen schema-role readout to test the 9 residual *model* errors. Fit once to 36 verified structural targets (seed 42, 120 full-batch Adam steps, lr .01). No test tuning or weight export. Compare to the unmodified proposals with exactly the same mask and guard, and to binding alone. Require strict wins over both with no newly unsafe positive proposal or unsupported release. Renamed verbs are a lexical shift, not arbitrary tool schema transfer. Held latent controls evaluated only where visible is correct; report coverage and missed cases.
