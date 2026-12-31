@@ -271,7 +271,7 @@ def main():
     check_receipts()
     check_consolidated_working_and_fails()
     if args.full:
-        run('.', '-m', 'unittest', 'lfm_runtime.test_runtime', 'lfm_runtime.test_replay', 'lfm_runtime.test_ledger')
+        run('.', '-m', 'unittest', 'lfm_runtime.test_runtime', 'lfm_runtime.test_replay', 'lfm_runtime.test_ledger', 'lfm_runtime.personal.test_personal')
         print(run('.', '-m', 'lfm_runtime.replay'))
         print(run('.', '-m', 'lfm_runtime.ledger_replay'))
         run('working/tools_dev', 'check.py')

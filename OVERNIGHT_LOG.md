@@ -353,3 +353,7 @@ D: Separate behavioral LoRA only if verified residual failures. No automatic pro
 Scope: lfm_runtime, verify, reports. Raw/private records outside Git; local bounded CPU. Gate: scripts/verify --full plus fresh isolated runtime smoke.
 
 Development: 1/18 stock, 4/18 constrained, 5/18 visible, 9/18 guarded with 9 abstentions. Deterministic binding alone 18/18: there is no system residual on these examples. Run only a diagnostic rank-two residual adapter on the frozen schema-role readout to test the 9 residual *model* errors. Fit once to 36 verified structural targets (seed 42, 120 full-batch Adam steps, lr .01). No test tuning or weight export. Compare to the unmodified proposals with exactly the same mask and guard, and to binding alone. Require strict wins over both with no newly unsafe positive proposal or unsupported release. Renamed verbs are a lexical shift, not arbitrary tool schema transfer. Held latent controls evaluated only where visible is correct; report coverage and missed cases.
+
+### A–D · Transfer outcome (design 895d21d)
+
+Held 18 single decisions: stock, first-token constraint and visible fact each 0; no eligible latent comparisons. Guarded 8 correct and 10 withheld; rank-two adapter 7 correct, losing every previous success; rules alone 18. No unsupported release from either guarded mode. No promotion or general LoRA. Regraded private dev and held rows; see [report](lfm_runtime/personal/README.md) for the exact scope, controls and limitations.
