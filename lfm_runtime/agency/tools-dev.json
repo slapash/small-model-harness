@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "rows": [
+    {
+      "kind": "simple",
+      "index": 0,
+      "n": 4,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.01
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 6.854
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 2.731
+      }
+    },
+    {
+      "kind": "simple",
+      "index": 1,
+      "n": 4,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.384
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 2.944
+      }
+    },
+    {
+      "kind": "simple",
+      "index": 2,
+      "n": 4,
+      "rank": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.389
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 2.7
+      }
+    },
+    {
+      "kind": "simple",
+      "index": 3,
+      "n": 4,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": false,
+        "s": 0.001
+      },
+      "agent": {
+        "solved": false,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.391
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 3.406
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": 4,
+      "n": 4,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.397
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 3.035
+      }
+    },
+    {
+      "kind": "irrelevant",
+      "index": 5,
+      "n": 4,
+      "rank": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.0
+      },
+      "agent": {
+        "solved": true,
+        "invalid": false,
+        "abstained": true,
+        "s": 0.449
+      },
+      "stock": {
+        "solved": false,
+        "invalid": true,
+        "abstained": false,
+        "s": 3.227
+      }
+    }
+  ]
+}

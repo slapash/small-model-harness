@@ -46,6 +46,18 @@ class TestRouter(unittest.TestCase):
             valid(dict(LOOK, parameters={"$ref": "https://example.org/schema"}), {}, "")
         )
 
+    def test_unique_name_anchor(self):
+        # A unique, non-verb schema token should not be overruled by a label prior.
+        pool = [
+            dict(LOOK, name="get_report", description="get report by id"),
+            dict(LOOK, name="fetch_invoice", description="fetch invoice by id"),
+        ]
+        for order in (pool, pool[::-1]):
+            self.assertEqual(
+                propose(object(), "Retrieve invoice 47", order, {}),
+                (pool[1], {"entry_id": 47}),
+            )
+
     def test_many(self):
         pool = [
             dict(LOOK, name=f"other{i}", description="other") for i in range(200)

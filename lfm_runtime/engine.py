@@ -392,7 +392,7 @@ class Engine:
         return hook_block_output(self.b0, write)
 
     @torch.inference_mode()
-    def generate(self, messages, tools, arm, limit, alt=None):
+    def generate(self, messages, tools, arm, limit, alt=None, *, guard=None):
         start = time.monotonic()
         trace = {
             "arm": arm,
@@ -446,6 +446,9 @@ class Engine:
             else:
                 tokens.append(logits.argmax().item())
             if tokens[-1] == EOS:
+                break
+            if guard is not None and guard(self.tok.decode(tokens, skip_special_tokens=False)):
+                trace["interrupted"] = True
                 break
         stopped = tokens[-1] == EOS
         raw = self.tok.decode(

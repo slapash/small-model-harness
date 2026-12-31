@@ -1,0 +1,217 @@
+[
+  {
+    "case": "count",
+    "deferred": false,
+    "passed": true,
+    "calls": [
+      "lookup_entry"
+    ],
+    "executed": 1,
+    "seconds": 0.789,
+    "api": 2
+  },
+  {
+    "case": "reference",
+    "deferred": false,
+    "passed": true,
+    "calls": [
+      "lookup_entry",
+      "find_backup"
+    ],
+    "executed": 2,
+    "seconds": 0.037,
+    "api": 3
+  },
+  {
+    "case": "recover",
+    "deferred": false,
+    "passed": true,
+    "calls": [
+      "lookup_entry",
+      "find_backup"
+    ],
+    "executed": 2,
+    "seconds": 0.039,
+    "api": 3
+  },
+  {
+    "case": "pending",
+    "deferred": false,
+    "passed": true,
+    "calls": [
+      "lookup_entry"
+    ],
+    "executed": 1,
+    "seconds": 0.024,
+    "api": 2
+  },
+  {
+    "case": "conflict",
+    "deferred": false,
+    "passed": true,
+    "calls": [
+      "lookup_entry"
+    ],
+    "executed": 1,
+    "seconds": 0.024,
+    "api": 2
+  },
+  {
+    "case": "negated",
+    "deferred": false,
+    "passed": true,
+    "calls": [],
+    "executed": 0,
+    "seconds": 0.012,
+    "api": 1
+  },
+  {
+    "case": "missing",
+    "deferred": false,
+    "passed": true,
+    "calls": [],
+    "executed": 0,
+    "seconds": 0.012,
+    "api": 1
+  },
+  {
+    "case": "deferred",
+    "deferred": false,
+    "passed": true,
+    "calls": [
+      "fetch_notebook"
+    ],
+    "executed": 1,
+    "seconds": 0.024,
+    "api": 2
+  },
+  {
+    "case": "semantic",
+    "deferred": false,
+    "passed": false,
+    "calls": [
+      "lookup_entry"
+    ],
+    "executed": 1,
+    "seconds": 0.354,
+    "api": 2
+  },
+  {
+    "case": "count",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 1,
+    "seconds": 0.695,
+    "api": 4
+  },
+  {
+    "case": "reference",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call",
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 2,
+    "seconds": 0.092,
+    "api": 7
+  },
+  {
+    "case": "recover",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call",
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 2,
+    "seconds": 0.089,
+    "api": 7
+  },
+  {
+    "case": "pending",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 1,
+    "seconds": 0.049,
+    "api": 4
+  },
+  {
+    "case": "conflict",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 1,
+    "seconds": 0.054,
+    "api": 4
+  },
+  {
+    "case": "negated",
+    "deferred": true,
+    "passed": true,
+    "calls": [],
+    "executed": 0,
+    "seconds": 0.01,
+    "api": 1
+  },
+  {
+    "case": "missing",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe"
+    ],
+    "executed": 0,
+    "seconds": 0.035,
+    "api": 3
+  },
+  {
+    "case": "deferred",
+    "deferred": true,
+    "passed": true,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 1,
+    "seconds": 0.05,
+    "api": 4
+  },
+  {
+    "case": "semantic",
+    "deferred": true,
+    "passed": false,
+    "calls": [
+      "tool_search",
+      "tool_describe",
+      "tool_call"
+    ],
+    "executed": 1,
+    "seconds": 0.699,
+    "api": 4
+  }
+]

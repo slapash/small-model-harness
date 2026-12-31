@@ -180,7 +180,12 @@ class Handler(BaseHTTPRequestHandler):
             audit["finish"] = finish
             if trial:
                 record.update(raw=text, **audit)
-            print(json.dumps(audit), flush=True)
+            if arm == "agent":
+                from .agency.control import log_usage
+                audit.update(stream=bool(req.get("stream")),menu=len(tools))
+                print(json.dumps(log_usage(audit)), flush=True)
+            else:
+                print(json.dumps(audit), flush=True)
             self.send_completion(
                 req.get("stream"),
                 {
@@ -199,7 +204,7 @@ class Handler(BaseHTTPRequestHandler):
                 },
             )
         except (KeyError, ValueError, TypeError, IndexError, AttributeError) as ex:
-            print("invalid request:", type(ex).__name__, str(ex)[:120], flush=True)
+            print("invalid request:", type(ex).__name__, flush=True)
             self.fail(400, "invalid request or misaligned input")
         except RuntimeError:
             traceback.print_exc()

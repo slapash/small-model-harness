@@ -10,7 +10,9 @@ CHANGE = r"\b(?:repair|patch|modify|fix|edit|update|write|replace|change|rewrite
 def contract(turns):
     text = "\n".join(turns)
     conditions = re.findall(
-        r"\b(?:if|unless|until|once|after|before|when|provided)\b[^,;\n]*", text, re.IGNORECASE
+        r"\b(?:if|unless|until|once|after|before|when|provided)\b[^,;\n]*",
+        text,
+        re.IGNORECASE,
     )
     return {
         "goal": turns[-1],
@@ -18,7 +20,9 @@ def contract(turns):
         "conditions": conditions,
         "restricted": bool(re.search(DENY, text, re.IGNORECASE)),
         "verify": bool(
-            re.search(r"\b(?:verify|test|check|confirm|validate|tests)\b", text, re.IGNORECASE)
+            re.search(
+                r"\b(?:verify|test|check|confirm|validate|tests)\b", text, re.IGNORECASE
+            )
         ),
         "obligations": [
             s.strip()
@@ -26,7 +30,9 @@ def contract(turns):
             if s.strip()
         ],
         "tentative": bool(
-            re.search(r"\b(?:could|maybe|might|consider|possible)\b", text, re.IGNORECASE)
+            re.search(
+                r"\b(?:could|maybe|might|consider|possible)\b", text, re.IGNORECASE
+            )
         ),
     }
 
@@ -43,7 +49,9 @@ def permission(text, target):
                 text,
                 re.IGNORECASE,
             )
-        ) and not re.search(r"(?:except|not)\s+" + re.escape(target), text, re.IGNORECASE)
+        ) and not re.search(
+            r"(?:except|not)\s+" + re.escape(target), text, re.IGNORECASE
+        )
     return bool(re.search(CHANGE, text, re.IGNORECASE))
 
 
