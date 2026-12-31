@@ -1,0 +1,1206 @@
+{
+  "multiple": [
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "wrong",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "wrong",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "wrong",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": true,
+      "ok": true,
+      "pick": "right",
+      "stage": "model call"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": true,
+      "ok": true,
+      "pick": "right",
+      "stage": "literal call"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "extra key"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "wrong",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "no extraction"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "extra key"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "extra key"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "no extraction"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "not grounded"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    }
+  ],
+  "simple": [
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": true,
+      "ok": false,
+      "pick": "right",
+      "stage": "model call"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "extra key"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": true,
+      "ok": true,
+      "pick": "right",
+      "stage": "literal call"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "no extraction"
+    },
+    {
+      "emit": true,
+      "ok": true,
+      "pick": "right",
+      "stage": "literal call"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "not grounded"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "extra key"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "extra key"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "not grounded"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "cap"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "cap"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "args mismatch"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "none",
+      "stage": "no pick"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": true,
+      "ok": true,
+      "pick": "right",
+      "stage": "literal call"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "tool definition"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "has arguments"
+    },
+    {
+      "emit": false,
+      "ok": false,
+      "pick": "right",
+      "stage": "parse fail"
+    }
+  ]
+}

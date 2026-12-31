@@ -1,5 +1,7 @@
 # Frozen LFM3 in Hermes: what the agent can actually do
 
+**Larger follow-up:** the [Field v1 report and offline checks](../../fails/field_v1/README.md) cover a separate T4 run. On 300 fresh BFCL component questions, the router scored 86 versus 252 for stock and 103 for rules. The CPU results below are the earlier pilot.
+
 **Decision: keep `lfm3-agent` opt-in. Do not use the permission reader to authorize edits.** The experimental endpoint can find a deferred tool, bind arguments, carry the result into a second call and check a requested calculation. That worked in isolated Hermes. It is not evidence of general tool competence. On ordinary unseen calls stock LFM3 was more accurate, and neither router resumed reliably after a clarification.
 
 No RL, base-weight changes or live profile changes. The base is LFM3-1.7B, revision `f72dfe953f534820b0cbbbff63b003fd2d43ced5`, 1,728,801,536 parameters, zero trainable. Runs used CPU BF16 SDPA, six threads, Torch 2.16.0+cpu, Transformers 5.24.1, greedy decoding, thinking off. The readout is fitted separately; no new weights are shipped. Snapshot boundaries: `db1e513` permission probe, `2129611` routing and public component scorer, `45ca6c6` transfer probes. No tuning on the reported test scores. Retire those items for future model selection.

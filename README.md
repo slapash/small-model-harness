@@ -4,6 +4,8 @@
 
 [Count and quota follow-up](lfm_runtime/LEDGER.md) compares typed facts, plain text, the earlier sum and stock on held-out repository listings.
 
+[Session-derived decisions](lfm_runtime/personal/README.md) favored rules (18/18) over the guarded model (8/18) and the rejected adapter (7/18). The [Hermes router](lfm_runtime/agency/README.md) remains opt-in: on a [300-question BFCL v4 component panel](fails/field_v1/README.md), stock LFM3 scored 252, rules 103 and the router 86.
+
 Can a small language model (`LFM3-1.7B` and compact peers) become substantially more reliable through deterministic harnesses, internal-state interventions, or lightweight adapters—without hiding failures or inflating benchmarks? The unit of success is **a correct task outcome**, not a legal tool call, a lower distillation loss, or a plausible critique.
 
 This repository consolidates our research into **five clear top-level buckets** so other researchers can inspect what works, learn from what failed, reuse the PyTorch intervention primitives, and verify every saved number offline:
@@ -32,7 +34,7 @@ This repository consolidates our research into **five clear top-level buckets** 
 
 ## Try It Offline
 
-Use Python 3.11+ and Git. **No model download, API key, GPU, or external package installation is required** for the commands below:
+Use Python 3.11+ and Git. The inventory example and `python3 -B scripts/verify` use the standard library. The full suite also checks the tool router, which requires `jsonschema`. After installing the verification dependencies, the tests run offline without a model download, API key or GPU.
 
 ```sh
 git clone https://github.com/slapash/small-model-harness.git
@@ -41,11 +43,14 @@ cd small-model-harness
 # 1. Try the deterministic inventory policy on a hand-supplied proposal:
 printf '%s\n' '{"proposal":{"raw":"check(lake)","reason":"stop"},"catalog":["lake","oak"],"stock":{"lake":9,"oak":40},"quantity":7,"reserve":2}' | python3 -B working/dispatch/apply_policy.py
 
-# 2. Verify all SHA-256 digests, checkpoint headers, working/ replays, and fails/ replays:
+# 2. Set up the full suite once, then replay the saved evidence offline:
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements-verify.txt
 python3 -B scripts/verify --full
 ```
 
-A green `scripts/verify --full` run confirms that every bundled artifact and saved result checks out offline—**including all archived failures**. It does not rerun GPU inference or training.
+A green `scripts/verify --full` run verifies the listed digests and saved-result checks, **including archived failures**. It does not rerun inference, training or private-data grading.
 
 ## What Changed the Result? (Paired Inventory Dispatch)
 

@@ -1,0 +1,2 @@
+# For scripts/verify --full (the tool router checks schemas).
+jsonschema==4.26.0

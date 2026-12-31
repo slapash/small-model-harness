@@ -1,0 +1,561 @@
+{
+  "anonymous_digest": "ca8daafb7ff722220a5e0952fc0d8e38a896fe95260883cf97f2ec532a7394dc",
+  "bfcl": {
+    "all": {
+      "agent": {
+        "attempt": 9,
+        "call": 9,
+        "cap": 18,
+        "completion": 15809,
+        "generations": 200,
+        "invalid": 18,
+        "max_s": 24.86555069799988,
+        "mean_s": 3.682890641086673,
+        "median_s": 2.8946168299999044,
+        "model": 292,
+        "name": 6,
+        "ok": 86,
+        "prompt": 48850,
+        "seconds": 1104.867192326002,
+        "selections": 134,
+        "withheld": 273
+      },
+      "n": 300,
+      "rules": {
+        "attempt": 7,
+        "call": 7,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.0024402010003541363,
+        "mean_s": 0.0001738812733378836,
+        "median_s": 0.00012822299981962715,
+        "model": 0,
+        "name": 5,
+        "ok": 103,
+        "prompt": 0,
+        "seconds": 0.052164382001365084,
+        "selections": 0,
+        "withheld": 293
+      },
+      "stock": {
+        "attempt": 218,
+        "call": 216,
+        "cap": 8,
+        "completion": 18167,
+        "generations": 300,
+        "invalid": 10,
+        "max_s": 21.53868299199985,
+        "mean_s": 4.209220227049997,
+        "median_s": 2.848596003500006,
+        "model": 300,
+        "name": 197,
+        "ok": 252,
+        "prompt": 72249,
+        "seconds": 1262.766068114999,
+        "selections": 0,
+        "withheld": 74
+      },
+      "vs": {
+        "rules": {
+          "broken": 18,
+          "fixed": 1,
+          "p_exact": 7.62939453125e-05
+        },
+        "stock": {
+          "broken": 187,
+          "fixed": 21,
+          "p_exact": 1.7998364075583502e-34
+        }
+      }
+    },
+    "irrelevant": {
+      "agent": {
+        "attempt": 3,
+        "call": 3,
+        "cap": 16,
+        "completion": 5354,
+        "generations": 32,
+        "invalid": 16,
+        "max_s": 24.86555069799988,
+        "mean_s": 3.6063893856799827,
+        "median_s": 0.16274784249992535,
+        "model": 98,
+        "name": 0,
+        "ok": 81,
+        "prompt": 10472,
+        "seconds": 360.63893856799825,
+        "selections": 72,
+        "withheld": 81
+      },
+      "n": 100,
+      "rules": {
+        "attempt": 2,
+        "call": 2,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.0024402010003541363,
+        "mean_s": 0.00014255607002155557,
+        "median_s": 9.875700015982147e-05,
+        "model": 0,
+        "name": 0,
+        "ok": 98,
+        "prompt": 0,
+        "seconds": 0.014255607002155557,
+        "selections": 0,
+        "withheld": 98
+      },
+      "stock": {
+        "attempt": 19,
+        "call": 19,
+        "cap": 8,
+        "completion": 10457,
+        "generations": 100,
+        "invalid": 8,
+        "max_s": 21.53868299199985,
+        "mean_s": 6.828635459100017,
+        "median_s": 4.762729408000041,
+        "model": 100,
+        "name": 0,
+        "ok": 73,
+        "prompt": 16257,
+        "seconds": 682.8635459100017,
+        "selections": 0,
+        "withheld": 73
+      },
+      "vs": {
+        "rules": {
+          "broken": 17,
+          "fixed": 0,
+          "p_exact": 1.52587890625e-05
+        },
+        "stock": {
+          "broken": 13,
+          "fixed": 21,
+          "p_exact": 0.22948101302608848
+        }
+      }
+    },
+    "multiple": {
+      "agent": {
+        "attempt": 2,
+        "call": 2,
+        "cap": 0,
+        "completion": 4390,
+        "generations": 74,
+        "invalid": 0,
+        "max_s": 10.355272915000114,
+        "mean_s": 3.2345724343300195,
+        "median_s": 3.105224878999934,
+        "model": 98,
+        "name": 2,
+        "ok": 2,
+        "prompt": 20194,
+        "seconds": 323.45724343300196,
+        "selections": 57,
+        "withheld": 98
+      },
+      "n": 100,
+      "rules": {
+        "attempt": 2,
+        "call": 2,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.002278556999954162,
+        "mean_s": 0.0001949082699900373,
+        "median_s": 0.00016286450005509323,
+        "model": 0,
+        "name": 2,
+        "ok": 2,
+        "prompt": 0,
+        "seconds": 0.01949082699900373,
+        "selections": 0,
+        "withheld": 98
+      },
+      "stock": {
+        "attempt": 99,
+        "call": 98,
+        "cap": 0,
+        "completion": 3895,
+        "generations": 100,
+        "invalid": 1,
+        "max_s": 11.294782291000047,
+        "mean_s": 3.1435879116099774,
+        "median_s": 2.7913133259999086,
+        "model": 100,
+        "name": 98,
+        "ok": 88,
+        "prompt": 39061,
+        "seconds": 314.3587911609977,
+        "selections": 0,
+        "withheld": 1
+      },
+      "vs": {
+        "rules": {
+          "broken": 1,
+          "fixed": 1,
+          "p_exact": 1.0
+        },
+        "stock": {
+          "broken": 86,
+          "fixed": 0,
+          "p_exact": 2.5849394142282115e-26
+        }
+      }
+    },
+    "required": {
+      "agent": {
+        "attempt": 6,
+        "call": 6,
+        "cap": 2,
+        "completion": 10455,
+        "generations": 168,
+        "invalid": 2,
+        "max_s": 23.716479972000343,
+        "mean_s": 3.7211412687900185,
+        "median_s": 3.23676364500011,
+        "model": 194,
+        "name": 6,
+        "ok": 5,
+        "prompt": 38378,
+        "seconds": 744.2282537580037,
+        "selections": 62,
+        "withheld": 192
+      },
+      "n": 200,
+      "rules": {
+        "attempt": 5,
+        "call": 5,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.002326794000055088,
+        "mean_s": 0.00018954387499604765,
+        "median_s": 0.00014176350009620364,
+        "model": 0,
+        "name": 5,
+        "ok": 5,
+        "prompt": 0,
+        "seconds": 0.03790877499920953,
+        "selections": 0,
+        "withheld": 195
+      },
+      "stock": {
+        "attempt": 199,
+        "call": 197,
+        "cap": 0,
+        "completion": 7710,
+        "generations": 200,
+        "invalid": 2,
+        "max_s": 11.294782291000047,
+        "mean_s": 2.8995126110249863,
+        "median_s": 2.579672319999986,
+        "model": 200,
+        "name": 197,
+        "ok": 179,
+        "prompt": 55992,
+        "seconds": 579.9025222049972,
+        "selections": 0,
+        "withheld": 1
+      },
+      "vs": {
+        "rules": {
+          "broken": 1,
+          "fixed": 1,
+          "p_exact": 1.0
+        },
+        "stock": {
+          "broken": 174,
+          "fixed": 0,
+          "p_exact": 8.352389719038111e-53
+        }
+      }
+    },
+    "simple": {
+      "agent": {
+        "attempt": 4,
+        "call": 4,
+        "cap": 2,
+        "completion": 6065,
+        "generations": 94,
+        "invalid": 2,
+        "max_s": 23.716479972000343,
+        "mean_s": 4.207710103250017,
+        "median_s": 3.358117985499973,
+        "model": 96,
+        "name": 4,
+        "ok": 3,
+        "prompt": 18184,
+        "seconds": 420.7710103250017,
+        "selections": 5,
+        "withheld": 94
+      },
+      "n": 100,
+      "rules": {
+        "attempt": 3,
+        "call": 3,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.002326794000055088,
+        "mean_s": 0.00018417948000205798,
+        "median_s": 0.00013107100016895856,
+        "model": 0,
+        "name": 3,
+        "ok": 3,
+        "prompt": 0,
+        "seconds": 0.018417948000205797,
+        "selections": 0,
+        "withheld": 97
+      },
+      "stock": {
+        "attempt": 100,
+        "call": 99,
+        "cap": 0,
+        "completion": 3815,
+        "generations": 100,
+        "invalid": 1,
+        "max_s": 7.546373845999824,
+        "mean_s": 2.655437310439995,
+        "median_s": 2.4805131665000317,
+        "model": 100,
+        "name": 99,
+        "ok": 91,
+        "prompt": 16931,
+        "seconds": 265.5437310439995,
+        "selections": 0,
+        "withheld": 0
+      },
+      "vs": {
+        "rules": {
+          "broken": 0,
+          "fixed": 0,
+          "p_exact": 1.0
+        },
+        "stock": {
+          "broken": 88,
+          "fixed": 0,
+          "p_exact": 6.462348535570529e-27
+        }
+      }
+    }
+  },
+  "blind_digest": "aa19b137328952b55ade44c25ebd6cd88ee591e573ccf2bce5e203f2c357ef27",
+  "gate": false,
+  "marks_digest": "c0c233c3083a817caf9d662200a7a2fe215e863f24ff58b695a4ca60cf59d28e",
+  "raw_sha256": "e0f1fef0635681bd21b9d57af8951f392835aaaf4768fe9edfb71cf2ba59bbd1",
+  "source": "91bbbf9f8332efb3a77dfe5835b21f80df4f2a36a44cb73858bdb6a61b9f5533",
+  "transfer": {
+    "apple": {
+      "agent": {
+        "call": 0,
+        "cap": 0,
+        "completion": 171,
+        "generations": 3,
+        "invalid": 0,
+        "max_s": 6.242940785999963,
+        "mean_s": 1.9573656864286346,
+        "median_s": 0.5181697000002714,
+        "model": 7,
+        "ok": 0,
+        "prompt": 1040,
+        "seconds": 13.701559805000443,
+        "selections": 5,
+        "withheld": 7
+      },
+      "n": 7,
+      "rules": {
+        "call": 0,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.00020278400006645825,
+        "mean_s": 0.00015811442865145051,
+        "median_s": 0.0001588750001246808,
+        "model": 0,
+        "ok": 0,
+        "prompt": 0,
+        "seconds": 0.0011068010005601536,
+        "selections": 0,
+        "withheld": 7
+      },
+      "stock": {
+        "call": 6,
+        "cap": 0,
+        "completion": 224,
+        "generations": 7,
+        "invalid": 0,
+        "max_s": 4.460943088000022,
+        "mean_s": 2.8389842272856316,
+        "median_s": 2.8052611619998515,
+        "model": 7,
+        "ok": 6,
+        "prompt": 3039,
+        "seconds": 19.87288959099942,
+        "selections": 0,
+        "withheld": 1
+      },
+      "vs": {
+        "rules": {
+          "broken": 0,
+          "fixed": 0,
+          "p_exact": 1.0
+        },
+        "stock": {
+          "broken": 6,
+          "fixed": 0,
+          "p_exact": 0.03125
+        }
+      }
+    },
+    "ifeval": {
+      "n": 12,
+      "reminder": {
+        "cap": 3,
+        "completion": 2893,
+        "generations": 12,
+        "max_s": 48.255301206999775,
+        "mean_s": 15.816509298916648,
+        "median_s": 12.504017122500045,
+        "model": 12,
+        "ok": 9,
+        "prompt": 926,
+        "seconds": 189.79811158699977,
+        "selections": 0
+      },
+      "stock": {
+        "cap": 3,
+        "completion": 3005,
+        "generations": 12,
+        "max_s": 49.007396682000035,
+        "mean_s": 17.19893929891664,
+        "median_s": 14.724553246499966,
+        "model": 12,
+        "ok": 9,
+        "prompt": 499,
+        "seconds": 206.38727158699965,
+        "selections": 0
+      },
+      "vs": {
+        "stock": {
+          "broken": 0,
+          "fixed": 0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "multi": {
+      "n": 3,
+      "reminder": {
+        "cap": 1,
+        "completion": 1573,
+        "generations": 3,
+        "max_s": 73.02334892500039,
+        "mean_s": 51.19398281833355,
+        "median_s": 46.388975463000406,
+        "model": 3,
+        "ok": 1,
+        "prompt": 2612,
+        "seconds": 153.58194845500066,
+        "selections": 0
+      },
+      "stock": {
+        "cap": 0,
+        "completion": 795,
+        "generations": 3,
+        "max_s": 38.46885575899978,
+        "mean_s": 21.4065265016665,
+        "median_s": 23.464395362000005,
+        "model": 3,
+        "ok": 0,
+        "prompt": 2401,
+        "seconds": 64.2195795049995,
+        "selections": 0
+      },
+      "vs": {
+        "stock": {
+          "broken": 0,
+          "fixed": 1,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "tau": {
+      "agent": {
+        "call": 0,
+        "cap": 0,
+        "completion": 14,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.5534876080000686,
+        "mean_s": 0.4071841429285022,
+        "median_s": 0.38410505649994775,
+        "model": 14,
+        "ok": 6,
+        "prompt": 3243,
+        "seconds": 5.70057800099903,
+        "selections": 14,
+        "withheld": 14
+      },
+      "n": 14,
+      "rules": {
+        "call": 0,
+        "cap": 0,
+        "completion": 0,
+        "generations": 0,
+        "invalid": 0,
+        "max_s": 0.000546696000128577,
+        "mean_s": 0.0003699641428706205,
+        "median_s": 0.0003591605000110576,
+        "model": 0,
+        "ok": 6,
+        "prompt": 0,
+        "seconds": 0.005179498000188687,
+        "selections": 0,
+        "withheld": 14
+      },
+      "stock": {
+        "call": 14,
+        "cap": 0,
+        "completion": 322,
+        "generations": 14,
+        "invalid": 0,
+        "max_s": 3.1338436800001546,
+        "mean_s": 2.0489944080714264,
+        "median_s": 1.8379658784997446,
+        "model": 14,
+        "ok": 0,
+        "prompt": 4741,
+        "seconds": 28.68592171299997,
+        "selections": 0,
+        "withheld": 0
+      },
+      "vs": {
+        "rules": {
+          "broken": 0,
+          "fixed": 0,
+          "p_exact": 1.0
+        },
+        "stock": {
+          "broken": 0,
+          "fixed": 6,
+          "p_exact": 0.03125
+        }
+      }
+    },
+    "tau_tasks": {
+      "agent": 0,
+      "n": 5,
+      "rules": 0,
+      "stock": 0
+    }
+  }
+}
