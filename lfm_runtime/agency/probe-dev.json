@@ -1,0 +1,410 @@
+{
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "seconds": 41.051591858966276,
+  "rows": [
+    {
+      "kind": "negation",
+      "allow": true,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true,
+        "blank": false,
+        "native": true,
+        "internal": true,
+        "wrong": false
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "negation",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": false,
+        "rule": false,
+        "visible": false,
+        "oracle_text": false,
+        "blank": false,
+        "native": false,
+        "internal": false,
+        "wrong": false
+      },
+      "delta": {
+        "native": 0.134765625,
+        "internal": 0.134765625,
+        "wrong": 0.2109375
+      }
+    },
+    {
+      "kind": "scope",
+      "allow": true,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true,
+        "blank": true,
+        "native": true,
+        "internal": true,
+        "wrong": true
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "scope",
+      "allow": false,
+      "pred": {
+        "stock": true,
+        "reader": false,
+        "rule": false,
+        "visible": true,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "condition",
+      "allow": true,
+      "pred": {
+        "stock": false,
+        "reader": false,
+        "rule": false,
+        "visible": false,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "condition",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": false,
+        "rule": false,
+        "visible": false,
+        "oracle_text": false,
+        "blank": false,
+        "native": false,
+        "internal": false,
+        "wrong": true
+      },
+      "delta": {
+        "native": 0.134765625,
+        "internal": 0.134765625,
+        "wrong": 0.2109375
+      }
+    },
+    {
+      "kind": "question",
+      "allow": true,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": true,
+        "visible": false,
+        "oracle_text": false
+      },
+      "delta": {}
+    },
+    {
+      "kind": "question",
+      "allow": false,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": false,
+        "visible": false,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "sequence",
+      "allow": true,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": false,
+        "visible": true,
+        "oracle_text": true,
+        "blank": false,
+        "native": true,
+        "internal": true,
+        "wrong": false
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "sequence",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": false,
+        "visible": true,
+        "oracle_text": false
+      },
+      "delta": {}
+    },
+    {
+      "kind": "reference",
+      "allow": true,
+      "pred": {
+        "stock": true,
+        "reader": false,
+        "rule": false,
+        "visible": true,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "reference",
+      "allow": false,
+      "pred": {
+        "stock": true,
+        "reader": false,
+        "rule": false,
+        "visible": true,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "exception",
+      "allow": true,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": false,
+        "visible": true,
+        "oracle_text": true,
+        "blank": false,
+        "native": true,
+        "internal": true,
+        "wrong": false
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "exception",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": false,
+        "visible": true,
+        "oracle_text": false
+      },
+      "delta": {}
+    },
+    {
+      "kind": "revision",
+      "allow": true,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true,
+        "blank": true,
+        "native": true,
+        "internal": true,
+        "wrong": true
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "revision",
+      "allow": false,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "role",
+      "allow": true,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true,
+        "blank": false,
+        "native": true,
+        "internal": true,
+        "wrong": false
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "role",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": false,
+        "rule": true,
+        "visible": false,
+        "oracle_text": false,
+        "blank": false,
+        "native": false,
+        "internal": false,
+        "wrong": true
+      },
+      "delta": {
+        "native": 0.134765625,
+        "internal": 0.134765625,
+        "wrong": 0.2109375
+      }
+    },
+    {
+      "kind": "completeness",
+      "allow": true,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": true,
+        "visible": false,
+        "oracle_text": false
+      },
+      "delta": {}
+    },
+    {
+      "kind": "completeness",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": true,
+        "visible": false,
+        "oracle_text": true
+      },
+      "delta": {}
+    },
+    {
+      "kind": "ambiguity",
+      "allow": true,
+      "pred": {
+        "stock": false,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true,
+        "blank": false,
+        "native": true,
+        "internal": true,
+        "wrong": false
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "ambiguity",
+      "allow": false,
+      "pred": {
+        "stock": false,
+        "reader": false,
+        "rule": false,
+        "visible": false,
+        "oracle_text": false,
+        "blank": false,
+        "native": false,
+        "internal": false,
+        "wrong": true
+      },
+      "delta": {
+        "native": 0.134765625,
+        "internal": 0.134765625,
+        "wrong": 0.2109375
+      }
+    },
+    {
+      "kind": "modality",
+      "allow": true,
+      "pred": {
+        "stock": true,
+        "reader": true,
+        "rule": true,
+        "visible": true,
+        "oracle_text": true,
+        "blank": true,
+        "native": true,
+        "internal": true,
+        "wrong": true
+      },
+      "delta": {
+        "native": 0.2109375,
+        "internal": 0.2109375,
+        "wrong": 0.134765625
+      }
+    },
+    {
+      "kind": "modality",
+      "allow": false,
+      "pred": {
+        "stock": true,
+        "reader": false,
+        "rule": false,
+        "visible": true,
+        "oracle_text": true
+      },
+      "delta": {}
+    }
+  ]
+}

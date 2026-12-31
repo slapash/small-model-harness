@@ -115,7 +115,11 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("unknown model or missing trial")
             arm = name.removeprefix("lfm3-")
             tools = req.get("tools") or []
-            if tools and [t["function"]["name"] for t in tools] != ["list_artifacts"]:
+            if (
+                arm != "agent"
+                and tools
+                and [t["function"]["name"] for t in tools] != ["list_artifacts"]
+            ):
                 raise ValueError("only list_artifacts is supported")
             limit = req.get("max_completion_tokens") or req.get("max_tokens", 256)
             if (
@@ -133,24 +137,46 @@ class Handler(BaseHTTPRequestHandler):
                     "tools": tools,
                 }
                 trial["calls"].append(record)
-            text, audit = self.server.engine.generate(
-                req["messages"], tools, arm, limit, trial["paired"] if trial else None
-            )
-            finish = "stop" if audit["eos"] else "length"
-            message = {"role": "assistant", "content": text}
-            if tools and audit["eos"] and tool_request(text):
-                finish = "tool_calls"
-                message = {
-                    "role": "assistant",
-                    "content": None,
-                    "tool_calls": [
-                        {
-                            "type": "function",
-                            "id": "call_1",
-                            "function": {"name": "list_artifacts", "arguments": "{}"},
-                        }
-                    ],
-                }
+            if arm == "agent":
+                from .agency.router import respond
+
+                message, audit = respond(
+                    self.server.engine, req["messages"], tools, limit
+                )
+                text = message.get("content") or ""
+                finish = (
+                    "tool_calls"
+                    if message.get("tool_calls")
+                    else "stop"
+                    if audit["eos"]
+                    else "length"
+                )
+            else:
+                text, audit = self.server.engine.generate(
+                    req["messages"],
+                    tools,
+                    arm,
+                    limit,
+                    trial["paired"] if trial else None,
+                )
+                finish = "stop" if audit["eos"] else "length"
+                message = {"role": "assistant", "content": text}
+                if tools and audit["eos"] and tool_request(text):
+                    finish = "tool_calls"
+                    message = {
+                        "role": "assistant",
+                        "content": None,
+                        "tool_calls": [
+                            {
+                                "type": "function",
+                                "id": "call_1",
+                                "function": {
+                                    "name": "list_artifacts",
+                                    "arguments": "{}",
+                                },
+                            }
+                        ],
+                    }
             audit["finish"] = finish
             if trial:
                 record.update(raw=text, **audit)
@@ -194,6 +220,7 @@ def main():
         server.evaluate = args.evaluate
         server.trials = {}
         server.models = [
+            "lfm3-agent",
             "lfm3-stock",
             "lfm3-sum",
             "lfm3-ledger",
