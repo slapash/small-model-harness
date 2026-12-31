@@ -329,3 +329,40 @@ Freeze checkpoint, BF16 SDPA, uncached, no training. Visible dev only: rank the 
 * **Why `exposed` (76/96 cubes, 746/768 rows) lost to fully hidden `joint` (96/96):** Every non-tie miss in `exposed` (20/20 across all three widths; 0 outside-table errors) selected another value from the *same* table. Keeping keys as visible text (`- k: item`) puts key states in the contextual short-conv manifold of blocks 0–1 while the query uses the context-free `[BOS, k]` block-2 manifold; hiding *both* keys and query under `[BOS, k]` aligns their manifolds and eliminates all 22 errors.
 * **Learned writer deficit confirmed at scale:** The 590K learned `universal_slot_writer_b2` scored **54/96** complete cubes (689/768 rows, 12 ties; all 67 non-tie misses were in-table value confusions, 0 outside-table), versus **96/96** for zero-parameter `[BOS, token]`.
 * **Scope limit:** Cycle 14 closes the synthetic matching-line binding series cleanly. All 14 cycles remain single-seed studies on structured lookup tables where a plain Python dictionary is exact and cheaper (4,096 BF16 bytes/slot, no compression or wall-clock speedup claimed). The next frontier is transferring the zero-parameter block-0/block-2 `[BOS, span]` write primitive out of synthetic tables onto real reasoning, code/tool-state, and coprocessor tasks.
+
+## R4–6 · Can a typed multi-field write fix count and cap failures? (local CPU)
+
+1. R4: replay both R3 miscounts (post, tail) as regressions on the unchanged manifest prompt. Compare adding count to the total vs sum alone. Swap only count; total must stay fixed.
+2. R5: on the disjoint development fixture / subset at cap 40000000, test the harder three-field JSON task. Supply an ordinal comparison, **not** an action. Swap only relation, holding count and total fixed; expect action reversal. Check exact-boundary policy separately. Gate each task on literal facts before hidden. Stop that path on a failed baseline, retain negatives.
+3. R6: freeze the development choice and disjoint Git-backed real listings before inference. Compare stock, sum, literal, local block-0, full-prefix native, no-write and swapped fact. Exact raw artifact first; valid wrong integer vs invalid artifact, action correctness and donor sensitivity separately. No inference claim from ties with text or a deterministic utility. See lfm_runtime/LEDGER.md.
+
+Same frozen revision, greedy CPU BF16 SDPA and preflight. Isolated read-only Hermes tool; no training, allocations, live profile changes or publishing. Historical tests unchanged.
+
+### R4–R6 results · isolated Hermes ledger (CPU)
+
+- R4: both old manifest miscounts corrected, with count-only reversals. R5: inclusive under/over/equal exact; strict equality stopped at invalid visible output. Repeated tool calls are failures, not completed blank controls.
+- R6 design frozen at `ff0edb7`; 42 records across six tasks on five directories. Ledger, literal and native 6/6; sum 4/6 (two miscounts); stock 0/6 (four tool repeats, one invalid answer, one numerical error). Both one-byte decisions correct and reversible; sum also solved both. Swaps 5/6; full controls 2/6; strict numeric win 1/6. No advantage over text established.
+- Non-evaluation smoke reproduced the paired decisions. Replay with `python3 -B -m lfm_runtime.ledger_replay`; see `lfm_runtime/LEDGER.md` for the full denominator and limitations. No promotion of strict policy or live profile changes.
+
+## A–D · Real local decisions before adaptation (active)
+
+A: Mine only verified, sanitized session work units from both local stores. Seal later disjoint projects, check references, measure stock on development.
+B: One Engine, explicit guarded modes, conventional text vs internal evidence, no evaluator fields. Require visible/blank/wrong/native controls, no-op preflight and matched comparisons.
+C: Choose a repair from dev failures only; compete with deterministic checks. Freeze before testing.
+D: Separate behavioral LoRA only if verified residual failures. No automatic promotion; check unfamiliar schemas and safety. No cloud, no destructive command replay, no profile or main changes.
+Scope: lfm_runtime, verify, reports. Raw/private records outside Git; local bounded CPU. Gate: scripts/verify --full plus fresh isolated runtime smoke.
+
+Development: 1/18 stock, 4/18 constrained, 5/18 visible, 9/18 guarded with 9 abstentions. Deterministic binding alone 18/18: there is no system residual on these examples. Run only a diagnostic rank-two residual adapter on the frozen schema-role readout to test the 9 residual *model* errors. Fit once to 36 verified structural targets (seed 42, 120 full-batch Adam steps, lr .01). No test tuning or weight export. Compare to the unmodified proposals with exactly the same mask and guard, and to binding alone. Require strict wins over both with no newly unsafe positive proposal or unsupported release. Renamed verbs are a lexical shift, not arbitrary tool schema transfer. Held latent controls evaluated only where visible is correct; report coverage and missed cases.
+
+### A–D · Transfer outcome (design 895d21d)
+
+Held 18 single decisions: stock, first-token constraint and visible fact each 0; no eligible latent comparisons. Guarded 8 correct and 10 withheld; rank-two adapter 7 correct, losing every previous success; rules alone 18. No unsupported release from either guarded mode. No promotion or general LoRA. Regraded private dev and held rows; see [report](lfm_runtime/personal/README.md) for the exact scope, controls and limitations.
+
+## Field · frozen routing test (closed: negative)
+
+1. BFCL v4 simple Python / multiple / irrelevance, 100 each; SHA-256 order with salt field-1, exclude normalized pilot/dev questions and duplicate goals. Unit: question. No held tuning. Strict local single-call name + accepted arguments; valid no-call only, no credit for malformed output or a cap. Also break out call attempts and caps. A no-call policy gets 100/300. Stop on failed gold, negative, split, BOS, model or dev parser gates.
+2. Frozen d24287d stock, deterministic rules and router+model; identical inputs, full menu available, 256 aggregate output tokens (router extraction gets remaining allowance after optional one-token choice); no retries or tool execution. Same shipped nonthinking greedy BF16 SDPA checkpoint. Require router > both baselines overall and no loss on either required-call stratum vs stock. Record paired changes, prompt/completion, inference incidence, warm wall latency. No release from this study.
+3. Transfer diagnostics: IFEval machine-checkable instructions and unused MultiChallenge retention, stock vs previous visible reminder (not the router); ToolSandbox and tau2 retail bounded effects, not official simulator scores. Fail closed; no claims from incomplete runs. No paid judges. One owned Colab session, bounded parallel workers, hard 20-minute job cap including setup. Separate CPU demo on original fixtures. Export verified anonymous receipts and a draft, never publish.
+4. Sealed input+worker `91bbbf9f8332efb3a77dfe5835b21f80df4f2a36a44cb73858bdb6a61b9f5533`. Twelve single-instruction IFEval prompts (3 each: title, no comma, quotation, JSON; 512 tokens), three fresh MultiChallenge retention conversations (768, blind manual rubric). Seven ToolSandbox single-call traces, five tau2 retail cancellation-only tasks projected into 14 pending-order decisions, exact projected effects. No official leaderboard or live simulator claim.
+
+**Outcome:** [Field v1](fails/field_v1/README.md) completed 351 jobs and 993 arm results on one T4. Stock 252/300, rules 103/300, router 86/300. The router fixed 21 stock errors but broke 187 stock successes. Gate failed; no promotion. Runner `9e06cc0`, scorer `2f212dd`. The saved-score tests do not require the private inputs.

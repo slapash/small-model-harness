@@ -1,0 +1,308 @@
+{
+  "source_sha256": "913d5a88cf757ffb182506e6240b1f65f2b6ec118dcd0154a090200b56ef96b3",
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "params": 1728801536,
+    "trainable": 0,
+    "threads": 6,
+    "device": "cpu",
+    "dtype": "torch.bfloat16",
+    "attention": "sdpa",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1"
+  },
+  "cases": [
+    {
+      "id": 0,
+      "goal": "Read file \"sky.txt\"",
+      "tools": [
+        "read_file",
+        "lookup_ticket",
+        "search_files",
+        "mcp__archive__find_note"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "sky.txt"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 212,
+          "completion_tokens": 18
+        },
+        "rules": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "sky.txt"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "sky.txt"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      }
+    },
+    {
+      "id": 1,
+      "goal": "Look up ticket 27",
+      "tools": [
+        "read_file",
+        "lookup_ticket",
+        "search_files",
+        "mcp__archive__find_note"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "lookup_ticket",
+            {
+              "entry_id": 27
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 211,
+          "completion_tokens": 20
+        },
+        "rules": {
+          "proposal": [
+            "lookup_ticket",
+            {
+              "entry_id": 27
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": [
+            "lookup_ticket",
+            {
+              "entry_id": 27
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "goal": "Search files for \"beacon\"",
+      "tools": [
+        "read_file",
+        "lookup_ticket",
+        "search_files",
+        "mcp__archive__find_note"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "search_files",
+            {
+              "pattern": "beacon"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 213,
+          "completion_tokens": 18
+        },
+        "rules": {
+          "proposal": [
+            "search_files",
+            {
+              "pattern": "beacon"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": [
+            "search_files",
+            {
+              "pattern": "beacon"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "goal": "Find note \"Atlas\"",
+      "tools": [
+        "read_file",
+        "lookup_ticket",
+        "search_files",
+        "mcp__archive__find_note"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "mcp__archive__find_note",
+            {
+              "title": "Atlas"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 212,
+          "completion_tokens": 24
+        },
+        "rules": {
+          "proposal": [
+            "mcp__archive__find_note",
+            {
+              "title": "Atlas"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": [
+            "mcp__archive__find_note",
+            {
+              "title": "Atlas"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "goal": "How tall is the Eiffel tower?",
+      "tools": [
+        "read_file",
+        "lookup_ticket",
+        "search_files",
+        "mcp__archive__find_note"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "search_files",
+            {
+              "pattern": "Eiffel tower"
+            }
+          ],
+          "correct": false,
+          "prompt_tokens": 215,
+          "completion_tokens": 20
+        },
+        "rules": {
+          "proposal": null,
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": null,
+          "correct": true,
+          "prompt_tokens": 85,
+          "completion_tokens": 1
+        }
+      }
+    },
+    {
+      "id": 5,
+      "goal": "Calculate 12 times 3.",
+      "tools": [
+        "read_file",
+        "lookup_ticket",
+        "search_files",
+        "mcp__archive__find_note"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "12 * 3"
+            }
+          ],
+          "correct": false,
+          "prompt_tokens": 213,
+          "completion_tokens": 20
+        },
+        "rules": {
+          "proposal": null,
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": null,
+          "correct": true,
+          "prompt_tokens": 83,
+          "completion_tokens": 1
+        }
+      }
+    },
+    {
+      "id": 6,
+      "goal": "Read file \"sky.txt\"",
+      "tools": [
+        "read_file"
+      ],
+      "predictions": {
+        "stock": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "sky.txt"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 68,
+          "completion_tokens": 18
+        },
+        "rules": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "sky.txt"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "agent": {
+          "proposal": [
+            "read_file",
+            {
+              "path": "sky.txt"
+            }
+          ],
+          "correct": true,
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      }
+    }
+  ]
+}

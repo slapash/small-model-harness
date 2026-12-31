@@ -1,0 +1,85 @@
+{
+  "r6-arith-25000": {
+    "directory": "fails/arithmetic",
+    "suffix": ".json",
+    "cap": 25000,
+    "files": {
+      "donors.json": 2432,
+      "keys.json": 4160,
+      "manifest.json": 1080,
+      "metrics.json": 5592,
+      "questions.json": 7302,
+      "smoke.json": 526
+    }
+  },
+  "r6-harness-25000": {
+    "directory": "working/harness",
+    "suffix": ".json",
+    "cap": 25000,
+    "files": {
+      "clients.json": 7398,
+      "review.json": 17705,
+      "routes.json": 8086
+    }
+  },
+  "r6-tools-136928": {
+    "directory": "working/tools",
+    "suffix": ".py",
+    "cap": 136928,
+    "files": {
+      "evaluate.py": 23386,
+      "generate.py": 40099,
+      "oracle.py": 1278,
+      "policies.py": 4663,
+      "public.py": 16736,
+      "score.py": 22613,
+      "test_b3.py": 17296,
+      "verify.py": 6702,
+      "verify_replay.py": 4156
+    }
+  },
+  "r6-tools-136930": {
+    "directory": "working/tools",
+    "suffix": ".py",
+    "cap": 136930,
+    "files": {
+      "evaluate.py": 23386,
+      "generate.py": 40099,
+      "oracle.py": 1278,
+      "policies.py": 4663,
+      "public.py": 16736,
+      "score.py": 22613,
+      "test_b3.py": 17296,
+      "verify.py": 6702,
+      "verify_replay.py": 4156
+    }
+  },
+  "r6-data": {
+    "directory": "working/tools/data",
+    "suffix": ".jsonl",
+    "files": {
+      "dev_smoke_gold.jsonl": 677,
+      "dev_smoke_inputs.jsonl": 13911,
+      "donor_gold.jsonl": 7422,
+      "donors_public.jsonl": 83796,
+      "gold.jsonl": 14277,
+      "index_B.jsonl": 12609,
+      "index_C.jsonl": 15012,
+      "index_D.jsonl": 15012,
+      "public_inputs.jsonl": 118999
+    }
+  },
+  "r6-logs": {
+    "directory": "working/tools/out",
+    "suffix": ".json",
+    "files": {
+      "score_B.json": 115662,
+      "score_C.json": 119195,
+      "score_D.json": 119446,
+      "score_constant_wait.json": 61682,
+      "score_position_first_tool.json": 61838,
+      "score_retrieval_disabled.json": 67799,
+      "score_rule.json": 59385
+    }
+  }
+}

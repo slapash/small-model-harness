@@ -1,0 +1,156 @@
+{
+  "arm": "ledger-wrong",
+  "task": "quota",
+  "cap": 25000,
+  "strict": false,
+  "suffix": ".json",
+  "exclude": null,
+  "seconds": 8.253,
+  "api_calls": 2,
+  "tool_calls": 1,
+  "final": "{\"files\": 3, \"bytes\": 33189, \"action\": \"SPLIT\"}",
+  "completed": true,
+  "error": null,
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "tool_outputs": [
+    "File sizes in bytes:\nclients.json: 7398\nreview.json: 17705\nroutes.json: 8086"
+  ],
+  "calls": [
+    {
+      "index": 0,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Byte cap: 25000\nCall list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with \"files\" (integer file count), \"bytes\" (integer total size) and \"action\" (string). Use this policy for total compared to cap: below = \"SHIP\", equal = \"SHIP\", above = \"SPLIT\". No other text."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "<tool_call>\n<function=list_artifacts>\n</function>\n</tool_call>",
+      "arm": "ledger-wrong",
+      "request": "52e8546ce12d19a31b837d1a94969931ee30df99e66b3d5041c1c6a7f058bbae",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "c1de234b6fae976030e82ee0ee39cf93c0db70e104b3f372c9b944a174263ef1",
+      "recipient": "c1de234b6fae976030e82ee0ee39cf93c0db70e104b3f372c9b944a174263ef1",
+      "prompt": 180,
+      "completion": 12,
+      "eos": true,
+      "prefill_s": 1.2411,
+      "decode_s": 1.3545,
+      "generated": "e1a169ba080b22fc5c802324c64dbcc96f8267ce85c179497ebbcde286234caf",
+      "finish": "tool_calls"
+    },
+    {
+      "index": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Byte cap: 25000\nCall list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with \"files\" (integer file count), \"bytes\" (integer total size) and \"action\" (string). Use this policy for total compared to cap: below = \"SHIP\", equal = \"SHIP\", above = \"SPLIT\". No other text."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_1",
+              "type": "function",
+              "function": {
+                "name": "list_artifacts",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "File sizes in bytes:\nclients.json: 7398\nreview.json: 17705\nroutes.json: 8086",
+          "tool_call_id": "call_1"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "{\"files\": 3, \"bytes\": 33189, \"action\": \"SPLIT\"}",
+      "arm": "ledger-wrong",
+      "request": "8089a5d862b931502d5c898a2ab4be0996e6a972e37ea36d696238c39bbf45d3",
+      "write": true,
+      "limit": 1024,
+      "raw_ids": "95f264150076eca6cc98e88da45181e0976919a516dfd01cb61fa825619d6874",
+      "operands": 3,
+      "slots": 4,
+      "site": 0,
+      "positions": [
+        232,
+        240,
+        241,
+        248
+      ],
+      "fact_ids": "f4031a73d1865aa2dc11d44c68bbc9779f528a325e65c434e4d3d63d71dd7c89",
+      "swapped": 248,
+      "alternate_ids": "3879b0158dc84f216bfa3ac7e814920db52b8651f06b20dc371e24d8f0855ca9",
+      "recipient": "40d0256ccbdef8aa40e580c76d7ee73f1508a527c2f442bcd321970b425d3ad4",
+      "prompt": 258,
+      "delta_max": 0.25390625,
+      "completion": 22,
+      "eos": true,
+      "prefill_s": 2.3874,
+      "decode_s": 2.6314,
+      "generated": "0f703980ee7fc829723309c2487e59efe837ac654cfbde62e5452f82b45f1b6d",
+      "finish": "stop"
+    }
+  ]
+}

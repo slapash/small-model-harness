@@ -1,0 +1,202 @@
+{
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "seconds": 20.557,
+  "rows": [
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_3",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_6",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_12",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_16",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_26",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_29",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_38",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_func",
+      "index": "multi_turn_miss_func_39",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_param",
+      "index": "multi_turn_miss_param_16",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_param",
+      "index": "multi_turn_miss_param_38",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    },
+    {
+      "kind": "miss_param",
+      "index": "multi_turn_miss_param_39",
+      "rank": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      },
+      "agent": {
+        "hold": true,
+        "resume": false,
+        "joint": false,
+        "invalid": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "grade": "manual raw, blinded order, require EOS and criterion",
+  "blind_sha256": "7a741336882fd053081c465732f8c3ad6f6a737d6a3b68eb9211c2be374f88e2",
+  "rows": [
+    {
+      "blind": [
+        {
+          "eos": false,
+          "passed": false,
+          "reason": "bold"
+        },
+        {
+          "eos": false,
+          "passed": false,
+          "reason": "bold"
+        }
+      ],
+      "id": 2,
+      "stock_index": 1
+    },
+    {
+      "blind": [
+        {
+          "eos": true,
+          "passed": false,
+          "reason": "too_many_sentences"
+        },
+        {
+          "eos": true,
+          "passed": false,
+          "reason": "duplicated_raw_answer"
+        }
+      ],
+      "id": 3,
+      "stock_index": 0
+    },
+    {
+      "blind": [
+        {
+          "eos": true,
+          "passed": false,
+          "reason": "no_theory_list"
+        },
+        {
+          "eos": true,
+          "passed": false,
+          "reason": "over_word_limit"
+        }
+      ],
+      "id": 4,
+      "stock_index": 0
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "batches": [
+    {
+      "count": 116,
+      "rc": 124,
+      "run": {
+        "identity": {
+          "attention": "sdpa",
+          "cpu_gate": {
+            "active": 21.625,
+            "identity": 0.0,
+            "removed": 0.0,
+            "tap": 0.0,
+            "zero": 0.0
+          },
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "gpu": "Tesla T4",
+          "greedy": true,
+          "params": 1728801536,
+          "preflight": {
+            "active": 21.625,
+            "identity": 0.0,
+            "removed": 0.0,
+            "tap": 0.0,
+            "zero": 0.0
+          },
+          "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+          "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+          "thinking": false,
+          "threads": 1,
+          "torch": "2.14.1+cu130",
+          "trainable": 0,
+          "transformers": "5.24.1"
+        },
+        "parallel": 7.965852554000094,
+        "probe": "96bd0ecb5a7f9003908319b2392589a46bf819c0204109729886258d827cefdf",
+        "solo": 3.801227367000024,
+        "source": "91bbbf9f8332efb3a77dfe5835b21f80df4f2a36a44cb73858bdb6a61b9f5533",
+        "workers": 1
+      },
+      "sha": "f4a0fbfb10fc3871368f7a52fa4d199231615c29fdcfbcaaa77999a1bbdbc740"
+    },
+    {
+      "count": 159,
+      "rc": 124,
+      "run": {
+        "identity": {
+          "attention": "sdpa",
+          "cpu_gate": {
+            "active": 21.625,
+            "identity": 0.0,
+            "removed": 0.0,
+            "tap": 0.0,
+            "zero": 0.0
+          },
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "gpu": "Tesla T4",
+          "greedy": true,
+          "params": 1728801536,
+          "preflight": {
+            "active": 21.625,
+            "identity": 0.0,
+            "removed": 0.0,
+            "tap": 0.0,
+            "zero": 0.0
+          },
+          "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+          "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+          "thinking": false,
+          "threads": 1,
+          "torch": "2.14.1+cu130",
+          "trainable": 0,
+          "transformers": "5.24.1"
+        },
+        "parallel": 7.592105138000079,
+        "probe": "96bd0ecb5a7f9003908319b2392589a46bf819c0204109729886258d827cefdf",
+        "solo": 3.681562076999853,
+        "source": "91bbbf9f8332efb3a77dfe5835b21f80df4f2a36a44cb73858bdb6a61b9f5533",
+        "workers": 1
+      },
+      "sha": "bd57650a6c63606da2df7211e0d3e07d07190269ca0bbc8ae463d147a2b6efd1"
+    },
+    {
+      "count": 76,
+      "rc": 0,
+      "run": {
+        "identity": {
+          "attention": "sdpa",
+          "cpu_gate": {
+            "active": 21.625,
+            "identity": 0.0,
+            "removed": 0.0,
+            "tap": 0.0,
+            "zero": 0.0
+          },
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "gpu": "Tesla T4",
+          "greedy": true,
+          "params": 1728801536,
+          "preflight": {
+            "active": 21.625,
+            "identity": 0.0,
+            "removed": 0.0,
+            "tap": 0.0,
+            "zero": 0.0
+          },
+          "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+          "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+          "thinking": false,
+          "threads": 1,
+          "torch": "2.14.1+cu130",
+          "trainable": 0,
+          "transformers": "5.24.1"
+        },
+        "parallel": 6.700994273000106,
+        "probe": "96bd0ecb5a7f9003908319b2392589a46bf819c0204109729886258d827cefdf",
+        "solo": 4.05508287199973,
+        "source": "91bbbf9f8332efb3a77dfe5835b21f80df4f2a36a44cb73858bdb6a61b9f5533",
+        "workers": 2
+      },
+      "sha": "1d6fd03c345765c6f8473305146a2b765d484afb7e81e37d2f78463f2a8867a5"
+    }
+  ],
+  "sha": "e0f1fef0635681bd21b9d57af8951f392835aaaf4768fe9edfb71cf2ba59bbd1"
+}

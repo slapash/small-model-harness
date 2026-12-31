@@ -1,0 +1,154 @@
+{
+  "arm": "ledger-blank",
+  "task": "quota",
+  "cap": 40000000,
+  "strict": false,
+  "suffix": ".safetensors",
+  "exclude": "alpha.bin.safetensors",
+  "seconds": 7.667,
+  "api_calls": 3,
+  "tool_calls": 1,
+  "final": "custom rejected this request as malformed, so the model didn't answer. Start a clean session with /new or switch models with /model; if it keeps happening, run `hermes doctor`.\n\nProvider said: HTTP 400: trial request budget exhausted",
+  "completed": false,
+  "error": "HTTP 400: trial request budget exhausted",
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "tool_outputs": [
+    "File sizes in bytes:\nbeta.bin.safetensors: 9785129\ndelta.bin.safetensors: 8576852\nepsilon.bin.safetensors: 3407819\neta.bin.safetensors: 591522\ngamma.bin.safetensors: 6317314\ntheta.bin.safetensors: 2318769\nzeta.bin.safetensors: 6903671"
+  ],
+  "calls": [
+    {
+      "index": 0,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Byte cap: 40000000\nCall list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with \"files\" (integer file count), \"bytes\" (integer total size) and \"action\" (string). Use this policy for total compared to cap: below = \"SHIP\", equal = \"SHIP\", above = \"SPLIT\". No other text."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "<tool_call>\n<function=list_artifacts>\n</function>\n</tool_call>",
+      "arm": "ledger-blank",
+      "request": "d4f43e449cbd5fee8f35626de104bd3069eb5369e3befc8349b34e1f663700aa",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "c412b3c60ccbf42c0aca6d45937cc1f8ffbf413845454c8f8b844518e3a0a071",
+      "recipient": "c412b3c60ccbf42c0aca6d45937cc1f8ffbf413845454c8f8b844518e3a0a071",
+      "prompt": 181,
+      "completion": 12,
+      "eos": true,
+      "prefill_s": 1.3135,
+      "decode_s": 1.4288,
+      "generated": "e1a169ba080b22fc5c802324c64dbcc96f8267ce85c179497ebbcde286234caf",
+      "finish": "tool_calls"
+    },
+    {
+      "index": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Byte cap: 40000000\nCall list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with \"files\" (integer file count), \"bytes\" (integer total size) and \"action\" (string). Use this policy for total compared to cap: below = \"SHIP\", equal = \"SHIP\", above = \"SPLIT\". No other text."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_1",
+              "type": "function",
+              "function": {
+                "name": "list_artifacts",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "File sizes in bytes:\nbeta.bin.safetensors: 9785129\ndelta.bin.safetensors: 8576852\nepsilon.bin.safetensors: 3407819\neta.bin.safetensors: 591522\ngamma.bin.safetensors: 6317314\ntheta.bin.safetensors: 2318769\nzeta.bin.safetensors: 6903671",
+          "tool_call_id": "call_1"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "<tool_call>\n<function=list_artifacts>\n</function>\n</tool_call>",
+      "arm": "ledger-blank",
+      "request": "750e5efeec2a51fbe1ee4ed1d975ef29ff134b772ddcb22d1b135457c3c9da71",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "d3ebdd5775fddc0492b911d2e27f60a5e4f0af04e8a420a8c1e4d26b9f33ca6b",
+      "operands": 7,
+      "slots": 5,
+      "site": 0,
+      "positions": [
+        300,
+        308,
+        309,
+        310,
+        317
+      ],
+      "fact_ids": "7eb2021b146657a77775626484ac558cb30d99315230fca99af415c6259ec196",
+      "recipient": "7e0d5ff2bdcbec658fc7c09ad0e46df39db6ec43afa32cf63174ef24a7b7238e",
+      "prompt": 327,
+      "completion": 12,
+      "eos": true,
+      "prefill_s": 2.8365,
+      "decode_s": 1.4235,
+      "generated": "e1a169ba080b22fc5c802324c64dbcc96f8267ce85c179497ebbcde286234caf",
+      "finish": "tool_calls"
+    }
+  ]
+}

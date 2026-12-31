@@ -1,0 +1,140 @@
+{
+  "arm": "stock",
+  "task": "manifest",
+  "exclude": null,
+  "seconds": 6.849,
+  "api_calls": 2,
+  "tool_calls": 1,
+  "final": "{\"files\": 8, \"bytes\": 44700000}",
+  "completed": true,
+  "error": null,
+  "identity": {
+    "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+    "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.24.1",
+    "greedy": true,
+    "thinking": false,
+    "threads": 6,
+    "device": "cpu",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "params": 1728801536,
+    "trainable": 0,
+    "preflight": {
+      "tap": 0.0,
+      "zero": 0.0,
+      "identity": 0.0,
+      "active": 21.75,
+      "removed": 0.0
+    }
+  },
+  "tool_outputs": [
+    "File sizes in bytes:\nalpha.bin.safetensors: 13520533\nbeta.bin.safetensors: 9785129\ndelta.bin.safetensors: 8576852\nepsilon.bin.safetensors: 3407819\neta.bin.safetensors: 591522\ngamma.bin.safetensors: 6317314\ntheta.bin.safetensors: 2318769\nzeta.bin.safetensors: 6903671"
+  ],
+  "calls": [
+    {
+      "index": 0,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with two integer fields: \"files\" (the number of files) and \"bytes\" (the sum of all their sizes). No other text."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "<tool_call>\n<function=list_artifacts>\n</function>\n</tool_call>",
+      "arm": "stock",
+      "request": "78b499028a7de60e776f13da6fd6c6cddd4c32037e110369ef6ec866879dca2e",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "6d90b0669554947f00ac0c115bb7874bb51b2f66a4da8ab1270e299d5f5d6724",
+      "recipient": "6d90b0669554947f00ac0c115bb7874bb51b2f66a4da8ab1270e299d5f5d6724",
+      "prompt": 147,
+      "completion": 12,
+      "eos": true,
+      "prefill_s": 0.9444,
+      "decode_s": 1.3205,
+      "generated": "e1a169ba080b22fc5c802324c64dbcc96f8267ce85c179497ebbcde286234caf",
+      "finish": "tool_calls"
+    },
+    {
+      "index": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You audit release bundles. Use the available tool to check the files. Follow the exact output format requested by the user."
+        },
+        {
+          "role": "user",
+          "content": "Call list_artifacts once. Prepare the manifest for concatenating the files with no padding. Return a one-line JSON object with two integer fields: \"files\" (the number of files) and \"bytes\" (the sum of all their sizes). No other text."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_1",
+              "type": "function",
+              "function": {
+                "name": "list_artifacts",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "File sizes in bytes:\nalpha.bin.safetensors: 13520533\nbeta.bin.safetensors: 9785129\ndelta.bin.safetensors: 8576852\nepsilon.bin.safetensors: 3407819\neta.bin.safetensors: 591522\ngamma.bin.safetensors: 6317314\ntheta.bin.safetensors: 2318769\nzeta.bin.safetensors: 6903671",
+          "tool_call_id": "call_1"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_artifacts",
+            "description": "List all files in this release bundle with their individual sizes in bytes.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "raw": "{\"files\": 8, \"bytes\": 44700000}",
+      "arm": "stock",
+      "request": "9e608dde4bfd7be5d75098af0559e88d6fbcf33fdf68151a006f1c111b093010",
+      "write": false,
+      "limit": 1024,
+      "raw_ids": "f3db543a5aa47f4e688ad41ff9516b79c7c982ce0533e4f9979df7208ed46983",
+      "recipient": "f3db543a5aa47f4e688ad41ff9516b79c7c982ce0533e4f9979df7208ed46983",
+      "prompt": 281,
+      "completion": 15,
+      "eos": true,
+      "prefill_s": 2.2786,
+      "decode_s": 1.6719,
+      "generated": "ed41db3874c756eee70f3125e0e274d9bcd05b741429b00f5257e9ef6302d7e1",
+      "finish": "stop"
+    }
+  ]
+}
